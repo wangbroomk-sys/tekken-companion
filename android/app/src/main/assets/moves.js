@@ -36,7 +36,7 @@ const personal = name => (MOVES[name] || []).filter(m => seenCount(name, m.c) > 
 
 const FILTERS = [
   ["all","Todos",() => true],
-  ["seen","Vistos por mim",m => seenCount(state.char.name, m.c) > 0],
+  ["seen","👁 Vistos",m => seenCount(state.char.name, m.c) > 0],
   ["p10","Castigável -10",m => punishable(m,10)],
   ["p12","-12 ou pior",m => punishable(m,12)],
   ["p15","-15 ou pior",m => punishable(m,15)],
@@ -59,8 +59,8 @@ const chips = m => levels(m).map(t => `<span class="lv ${levelOf(t)}">${esc(t)}<
 
 // Clip da Wavu Wiki tocado no próprio cartão; sem clip, abre o okizeme com a notação copiada.
 const clipBox = (name, m) => m.vu
-  ? `<div><button class="chip" data-clip="${esc(m.vu)}">▶ Clip</button></div>`
-  : `<div><span class="muted">Sem clip </span><button class="chip" data-oki="${esc(name)}" data-cmd="${esc(m.c || "")}">Abrir no okizeme</button></div>`;
+  ? `<div><button class="chip" data-clip="${esc(m.vu)}" aria-label="Ver clip" title="Ver clip">▶</button></div>`
+  : `<div><button class="chip" data-oki="${esc(name)}" data-cmd="${esc(m.c || "")}" aria-label="Sem clip: abrir no okizeme" title="Sem clip: abrir no okizeme">🔗 okizeme</button></div>`;
 
 function toggleClip(button){
   const box = button.parentElement, open = box.querySelector(".clip");
@@ -80,7 +80,40 @@ function openOkizeme(name, cmd){
 
 // "Vi na luta": marca directamente na movelist; os vistos alimentam a lista personalizada e os fluxos.
 const seenButtons = (name, m) => { const n = seenCount(name, m.c);
-  return `<div class="seenrow"><button class="chip ${n ? "on" : ""}" data-hit="${esc(m.c)}" data-of="${esc(name)}">${n ? `Visto ×${n} (+1)` : "Vi na luta"}</button>${n ? `<button class="chip" data-unhit="${esc(m.c)}" data-of="${esc(name)}">−1</button>` : ""}</div>`; };
+  return `<div class="seenrow"><button class="chip ${n ? "on" : ""}" data-hit="${esc(m.c)}" data-of="${esc(name)}" aria-label="Vi na luta" title="Vi na luta (+1)">👁 ${n ? "×" + n : "+"}</button>${n ? `<button class="chip" data-unhit="${esc(m.c)}" data-of="${esc(name)}" aria-label="Tirar um" title="Tirar um">−</button>` : ""}</div>`; };
+
+// Startup de cada hit da string, como o jogo mostra (o 2.º conta desde que o anterior toca). O último a negrito.
+function startHtml(m){
+  const sa = (m.sa || "").split(",").map(x => x.trim());
+  if (sa.length < 2) return esc(m.s || "-");
+  return sa.map((x, i) => i === sa.length - 1 ? `<b>${esc(x || "?")}</b>` : esc(x || "?")).join(" · ");
+}
+
+// Resumo da defesa, sempre visível no cartão: baixar, gap/jail, parry/power crush do meu personagem e sidestep.
+function defBadges(name, m){
+  const g = gapInfo(m), out = [], b = (cls, text, tip) => out.push(`<span class="badge ${cls}"${tip ? ` title="${esc(tip)}"` : ""}>${text}</span>`);
+  const multi = levels(m).length > 1, lv = hitLevel(m);
+  if (multi) {
+    if (g.n !== null) b(g.est ? "y" : g.n >= 10 ? "g" : "", `${g.est ? "≈" : ""}gap ${g.n}F`, `Interrompes com i${g.n} ou mais rápido`);
+    else if (g.jail) b(g.est ? "y" : "b", `${g.est ? "≈" : ""}jail`, "Não há buraco antes deste golpe");
+    else if (g.atk) b("b", "jail a ataques");
+  }
+  if (lv === "h" || lv === "th") {
+    const d = multi ? duckVerdict(m, g) : null;
+    if (!multi) b("", "high: agacha");
+    else if (d) b(d.ok ? (d.guess ? "y" : "g") : "b", d.ok ? (d.guess ? "baixa?" : "baixa ✓") : "baixar ✗", d.text);
+  } else if (lv === "l") b("", "low");
+  const mine = myChar();
+  if (mine && g.H !== null) {
+    const defs = defCache[mine] || (defCache[mine] = defenses(mine));
+    defs.map(o => [o, check(m, g, o)]).filter(([, r]) => r && r.ok).forEach(([o, r]) => b(r.guess ? "y" : "g", `${esc(o.label)}${r.guess ? "?" : " ✓"}`, `${o.c}: ${r.text}`));
+  }
+  if (typeof stepCell === "function") {
+    if (hasNote(m, /homing/i)) b("b", "homing");
+    else ["SSL", "SSR"].forEach(s => { const [v, why] = stepCell(name, m, s); if (v === "✓" || v === "✗") b(v === "✓" ? "g" : "b", `${s} ${v}`, why); });
+  }
+  return out.length ? `<span class="badges">${out.join("")}</span>` : "";
+}
 
 // Este golpe (linha de string) dá para baixar, ou cabe um parry/sabaki/power crush do meu personagem?
 const defCache = {};
@@ -172,7 +205,8 @@ function moveCard(name, m, i){
     <button class="mv" data-move="${i}">
       <span class="row"><strong>${esc(m.c || "?")}</strong><span>${chips(m)}</span></span>
       ${m.n ? `<span class="muted">${esc(m.n)}</span>` : ""}
-      <span class="frames"><span>Start ${esc(m.s || "-")}</span><span class="${colour}">Block ${state.mode === "opp" ? blockHtml(m) : esc(m.b || "-")}</span><span>Hit ${esc(m.h || "-")}</span></span>
+      <span class="frames"><span>Start ${startHtml(m)}</span><span class="${colour}">Block ${state.mode === "opp" ? blockHtml(m) : esc(m.b || "-")}</span><span>Hit ${esc(m.h || "-")}</span></span>
+      ${state.mode === "opp" ? defBadges(name, m) : ""}
       ${tag ? `<span class="tag">${TAGS[tag]}</span>` : ""}${hasNote(m,/homing/i) ? '<span class="tag">Homing</span>' : ""}
     </button>${state.mode === "opp" ? seenButtons(name, m) : ""}${detail}</div>`;
 }
@@ -216,14 +250,15 @@ function renderVsSearch(){
   if (!q) { box.innerHTML = ""; return; }
   const list = searchMoves(state.char.name, q).slice(0, 8);
   box.innerHTML = list.length ? list.map(([m]) => `<div class="tip"><div class="row"><strong>${esc(m.c)}</strong><span>${chips(m)}</span></div>
-      <div class="frames"><span>Start ${esc(m.s || "-")}</span><span>Block ${blockHtml(m)}</span><span>Hit ${esc(m.h || "-")}</span></div>
-      <div>${quickVerdict(m)}</div><button class="chip" data-see="${esc(m.c)}">Ver golpe</button></div>`).join("")
+      <div class="frames"><span>Start ${startHtml(m)}</span><span>Block ${blockHtml(m)}</span><span>Hit ${esc(m.h || "-")}</span></div>
+      ${defBadges(state.char.name, m)}
+      <div>${quickVerdict(m)}</div><button class="chip" data-see="${esc(m.c)}" aria-label="Ver golpe" title="Ver golpe">🔍</button></div>`).join("")
     : '<div class="muted">Nenhum golpe com esse input.</div>';
 }
 
 const movesShell = c => !(MOVES[c.name] || []).length ? '<div class="box muted">Sem dados importados.</div>' :
   `<input type="text" id="msearch" placeholder="Procurar (ex.: db1, f4, df+1)" aria-label="Procurar golpe" value="${esc(moveState.query)}">
-  <div class="filters">${FILTERS.map(([id,label]) => `<button data-filter="${id}" class="${moveState.filter===id?"on":""}">${label}</button>`).join("")}</div>
+  <div class="filters">${FILTERS.filter(([id]) => id !== "seen" || seenOnly()).map(([id,label]) => `<button data-filter="${id}" class="${moveState.filter===id?"on":""}">${label}</button>`).join("")}</div>
   <div id="mlist"></div>
   <p class="muted">Dados: Wavu Wiki, importados em ${esc(DATA_META.date)}. O tracking está incompleto na fonte. Castigos calculados só por frames, sem alcance.</p>`;
 

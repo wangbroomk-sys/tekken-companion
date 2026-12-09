@@ -7,6 +7,8 @@ const SIDES = {
 const CHARS = Object.entries(SIDES).flatMap(([side,names]) => names.map(name => ({name,side})))
   .sort((a,b) => a.name.localeCompare(b.name))
   .map((c,i) => ({...c, hue:(i*47)%360}));
+// Ícones dos separadores (o texto fica pequeno por baixo).
+const ICONS = {chars:"👤", stats:"📈", progress:"⚔️", vs:"🆚", defense:"🛡️", punish:"👊", flows:"🔀", moves:"📜", guide:"📖", matchups:"🎯"};
 const SIDE_TEXT = {SSR:"Em geral, sidestep para a direita (SSR).",SSL:"Em geral, sidestep para a esquerda (SSL).",SSC:"Depende da posição: normalmente foge-se para longe do peito.","?":"Sem informação no chart."};
 const REPLIES = ["Jab","SSL","SSR","Defender","Duck"];
 const KEY = "tekken-companion-v1";
@@ -135,8 +137,8 @@ function render(){
   const strip = document.getElementById("strip");
   strip.hidden = !c;
   if (c) strip.innerHTML = stripHtml(c);
-  document.querySelector("nav").innerHTML = (c ? charTabs(c) : [["progress","Lutas"],["stats","Evolução"],["chars","Personagens"]])
-    .map(([id,label]) => `<button data-${c ? "sub" : "tab"}="${id}" class="${(c ? state.sub : state.tab) === id ? "on" : ""}">${label}</button>`).join("");
+  document.querySelector("nav").innerHTML = (c ? charTabs(c) : [["chars","Personagens"],["stats","Evolução"],["progress","Lutas"]])
+    .map(([id,label]) => `<button data-${c ? "sub" : "tab"}="${id}" class="${(c ? state.sub : state.tab) === id ? "on" : ""}" aria-label="${label}"><span class="ic">${ICONS[id] || "•"}</span>${label}</button>`).join("");
 
   const star = document.getElementById("star");
   star.hidden = !(c && mine);
@@ -246,6 +248,8 @@ document.addEventListener("click", e => {
   }
   if (b.id === "sonly") {
     localStorage.setItem(ONLY, seenOnly() ? "0" : "1"); state.root = null; state.node = null;
+    // o filtro "Vistos" só existe com o interruptor ligado
+    moveState.filter = seenOnly() ? "seen" : moveState.filter === "seen" ? "all" : moveState.filter;
     const scroll = view.scrollTop; render(); view.scrollTop = scroll; return;
   }
   if (d.hit || d.unhit) {
@@ -293,11 +297,8 @@ document.addEventListener("click", e => {
   }
   render(); view.scrollTop = keep ? scroll : 0;
 });
-// Ao abrir: se já há Tekken ID, vai directo às lutas e actualiza a base pelo Wavu Wank.
-if (hasBridge() && myId()) {
-  state.tab = "progress";
-  syncWavu();
-}
+// Ao abrir: começa na escolha de personagem; com Tekken ID, actualiza as lutas em fundo pelo Wavu Wank.
+if (hasBridge() && myId()) syncWavu();
 // Com as lutas ou a evolução abertas, actualiza de 5 em 5 minutos (uma página de ~30 KB).
 setInterval(() => {
   if (document.visibilityState === "visible" && !state.char && ["progress","stats"].includes(state.tab) && hasBridge() && myId()) syncWavu();

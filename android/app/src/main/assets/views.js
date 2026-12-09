@@ -26,7 +26,7 @@ function stripHtml(c){
   const n = personal(c.name).length, on = seenOnly();
   return (opp ? `<div class="weak"><span class="arrow">${ARROWS[c.side][0]}</span><div><b>Fraco a ${weak}</b>
       <small>${c.side === "SSC" ? "Depende da posição. " : ""}Chart de @mezerdie.${guideOf(c.name)?.weak ? ` Guia TekkenDocs: fraco a ${guideOf(c.name).weak}.` : ""} ${ssl + ssr ? `Golpes que apanham SSL: ${ssl}, SSR: ${ssr}, ` : "A fonte não tem tracking deste personagem. "}homing: ${hom} (dados incompletos).</small></div></div>` : "") +
-    `<div class="row2"><button data-tab="progress">Lutas</button>${typeof Updates !== "undefined" ? `<button data-pick="${slug(c.name)}">Retrato</button>` : ""}${opp ? `<button id="sonly" class="${on ? "on" : ""}">Só os que vi: ${on ? "ligado" : "desligado"} (${n})</button>` : ""}</div>`;
+    `<div class="row2"><button data-tab="progress" aria-label="As minhas lutas" title="As minhas lutas">⚔️ <small>Lutas</small></button>${typeof Updates !== "undefined" ? `<button data-pick="${slug(c.name)}" aria-label="Escolher retrato" title="Escolher retrato">🖼️</button>` : ""}${opp ? `<button id="sonly" class="${on ? "on" : ""}" aria-label="Só os golpes que vi" title="Só os golpes que vi: ${on ? "ligado" : "desligado"}">👁 <small>${on ? "ligado" : "desligado"} · ${n}</small></button>` : ""}</div>`;
 }
 
 const lowText = m => `Start ${esc(m.s || "-")}, block ${state.mode === "opp" ? blockHtml(m) : esc(m.b || "-")}, hit ${esc(m.h || "-")}`;
@@ -59,7 +59,7 @@ function vsView(c){
     <div class="tiles four">${tiles.map(([label,list,colour],i) =>
       `<button data-tile="${i}" class="${state.tile===i?"on":""}"><span class="big ${colour}">${list.length}</span>${label}</button>`).join("")}</div>
     ${body || empty(seenOnly() ? "Nenhum dos golpes que marcaste entra nesta lista. Marca golpes em Golpes › Vi na luta, ou desliga o filtro." : "A fonte não tem entradas para isto.")}
-    <h2>Golpes habituais dele</h2>${habits(c.name)}`;
+    ${topMoves(c)}${antiStrats(c)}`;
 }
 
 // Degraus seguidos com o mesmo castigo juntam-se num só.
@@ -96,7 +96,7 @@ function punishCard(m){
     <div class="frames"><span>Start ${esc(m.s || "-")}</span><span>Block ${blockHtml(m)}</span><span>Hit ${esc(m.h || "-")}</span></div>
     <div style="margin-top:6px">${punishText(m)}</div>
     <div class="muted" style="margin-top:6px">${esc(gap)}</div>${defText}
-    <button class="chip" data-see="${esc(m.c)}">Ver na movelist</button></div>`;
+    <button class="chip" data-see="${esc(m.c)}" aria-label="Ver na movelist" title="Ver na movelist">🔍</button></div>`;
 }
 
 function punishView(c){
@@ -170,7 +170,7 @@ function nodeAnswer(t, i, isRoot){
     ${noteList(m, /whiffs vs|homing/i).map(x => `<div class="muted">${esc(x)}</div>`).join("")}
     ${kids.length ? `<div style="margin-top:6px">Depois de ${esc(m.c)}: o jab interrompe <b class="y">${out} de ${kids.length}</b> opções${unknown ? ` (${unknown} sem informação)` : ""}.</div>` : ""}
     ${clipBox(state.char.name, m)}
-    <button class="chip" data-see="${esc(m.c)}">Ver na movelist</button></div>`;
+    <button class="chip" data-see="${esc(m.c)}" aria-label="Ver na movelist" title="Ver na movelist">🔍</button></div>`;
 }
 
 function branch(t, i, isRoot){

@@ -1,0 +1,6905 @@
+{
+ "alisa": {
+  "top": [
+   {
+    "raw": "1 (and extensions)",
+    "cmds": [
+     "1",
+     "1,2",
+     "1,2,d+2"
+    ],
+    "why": "Jab com alcance enorme; a extensão 1,2,D+2 carregada é segura.",
+    "beat": "Alta: baixar ou castigar com jab rápido."
+   },
+   {
+    "raw": "F+2 (and F2,1 extension)",
+    "cmds": [
+     "f+2",
+     "f+2,1"
+    ],
+    "why": "Poke médio i17, -4 no bloqueio e +7 no acerto; entra em DES com 1+2 ou termina com 1 sem jail.",
+    "beat": "Fica a -4 no bloqueio, por isso podes responder depois de defender."
+   },
+   {
+    "raw": "B+1",
+    "cmds": [
+     "b+1"
+    ],
+    "why": "Poke médio i15 com alcance, esmaga altos; fica a +8 no acerto em FC.",
+    "beat": "É -5 no bloqueio; castiga com algo rápido e aproveita a falha de alcance."
+   },
+   {
+    "raw": "UF+2",
+    "cmds": [
+     "uf+2"
+    ],
+    "why": "Heat engager alto, homing, i16, longo alcance; entra em DES forçado a -2 no bloqueio.",
+    "beat": "Alto: baixar evita-o."
+   },
+   {
+    "raw": "4",
+    "cmds": [
+     "4"
+    ],
+    "why": "Alto homing i13; no acerto dá +14, em CH derruba (+38) e é -5 no bloqueio.",
+    "beat": "Alto e -5: baixa ou castiga depois de defender."
+   },
+   {
+    "raw": "DES B2,1",
+    "cmds": [
+     "DES.b+2,1",
+     "DES.b+2"
+    ],
+    "why": "Médio homing i18 que quebra o chão, spike; a 2ª hit deixa-a a -12 no bloqueio.",
+    "beat": "Se completar a string é -12: castiga."
+   },
+   {
+    "raw": "D4, 1+2",
+    "cmds": [
+     "d+4",
+     "d+4,1+2"
+    ],
+    "why": "Baixo i17 com tracking ligeiro; jail a 0 no bloqueio e CH garante as duas hits.",
+    "beat": "Baixo: defende agachado; D4 sozinho é -12 no bloqueio."
+   },
+   {
+    "raw": "B1+2",
+    "cmds": [
+     "b+1+2"
+    ],
+    "why": "Power crush médio com ótimo tracking; +8 para DES forçado, -13 no bloqueio.",
+    "beat": "É -13 no bloqueio: castiga."
+   },
+   {
+    "raw": "DF4",
+    "cmds": [
+     "df+4"
+    ],
+    "why": "Poke médio i12, -7 no bloqueio, com empurrão que ajuda a castigar ao alcance máximo.",
+    "beat": "-7 no bloqueio: castiga."
+   },
+   {
+    "raw": "DBT F2,2",
+    "cmds": [
+     "DBT.f+2,2",
+     "DBT.f+2"
+    ],
+    "why": "Varrimento Dual Boot; a 1ª hit é baixa, tracking, -12 no bloqueio; a 2ª é -33.",
+    "beat": "Baixo e muito castigável no bloqueio (-12 / -33)."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "B3+4",
+    "cmds": [
+     "b+3+4"
+    ],
+    "how": "Opção de pânico a -17 no bloqueio: lança sempre."
+   },
+   {
+    "raw": "DF1,4",
+    "cmds": [
+     "df+1,4"
+    ],
+    "how": "Dois médios, -11 no bloqueio; castiga sempre, a 2ª hit é perigosa em CH."
+   },
+   {
+    "raw": "3,2",
+    "cmds": [
+     "3,2"
+    ],
+    "how": "Alto-médio: baixa e lança, sobretudo depois de um castigo falhado."
+   },
+   {
+    "raw": "B4,4",
+    "cmds": [
+     "b+4,4",
+     "b+4"
+    ],
+    "how": "String completa -37, ou -19 se for para Boot; B4 sozinho é -13 em CH launcher. Trabalha uma opção que bata as duas."
+   },
+   {
+    "raw": "1,1",
+    "cmds": [
+     "1,1"
+    ],
+    "how": "Jab sem jail, -3 para DES no bloqueio; baixa e lança."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "B1,1+2",
+    "cmds": [
+     "b+1,1+2"
+    ],
+    "how": "Duas hits atrasadas, a última dá launch em CH. Interrompe com golpe rápido, faz step depois da 2ª, ou castiga a última com i16 ou mais rápido."
+   },
+   {
+    "raw": "2,3,3",
+    "cmds": [
+     "2,3,3"
+    ],
+    "how": "Se carregares na 3ª hit levas CH launch. Cuidado com a última hit ao tentar castigar as duas primeiras."
+   },
+   {
+    "raw": "B3+4, 3+4",
+    "cmds": [
+     "b+3+4",
+     "b+3+4,3+4"
+    ],
+    "how": "+6 no bloqueio depois da string completa. Bate-se flutuando-a ou movendo-te para qualquer lado depois da 1ª hit."
+   },
+   {
+    "raw": "F,F+3,4,4",
+    "cmds": [
+     "f,f+3,4,4"
+    ],
+    "how": "-10 no bloqueio quando terminada; a 2ª hit pode cancelar para DES a muito minus. Castiga."
+   },
+   {
+    "raw": "FUFT 1+2, 3",
+    "cmds": [
+     "FUFT.1+2,3"
+    ],
+    "how": "Opção de wake-up lenta e linear, -10 no bloqueio; castiga."
+   },
+   {
+    "raw": "WS1,2,3",
+    "cmds": [
+     "ws1,2,3"
+    ],
+    "how": "Médio-alto-médio, -10: baixa e lança na 2ª hit."
+   },
+   {
+    "raw": "CLK D+3",
+    "cmds": [
+     "CLK.d+3"
+    ],
+    "how": "Baixo i30, -12 que lança; interrompe com poke pequeno ou power crush depois de WS+3."
+   }
+  ],
+  "counter": [
+   "Baixa de vez em quando: muitos dos melhores golpes dela no neutro são altos ou baixos.",
+   "Fica perto: ela quer espaço para os golpes de maior recompensa.",
+   "Deixa buracos na pressão por causa das opções de pânico e movimento dela; usa mais homings.",
+   "Contra DES e DBT roda as defesas: power crush, hopkick, jabs pequenos, movimento; contra DBT usa jabs simples e evita heat burst.",
+   "Pouco dano e quase sem oki: ela tem dificuldade em recuperar de desvantagem de vida."
+  ]
+ },
+ "azucena": {
+  "top": [
+   {
+    "raw": "1 (with extensions)",
+    "cmds": [
+     "1",
+     "1,2",
+     "1,1"
+    ],
+    "why": "1,2 é um punish i10 que dá wallsplat de longe; 1,1 prepara pressão de LIB.",
+    "beat": "Alta: baixa ou castiga com jab."
+   },
+   {
+    "raw": "df+1,4",
+    "cmds": [
+     "df+1,4"
+    ],
+    "why": "String de poke segura e com jail, a favorita dela no neutro; -7 no bloqueio, +4 no acerto.",
+    "beat": "Dá para evitar com SWL, mesmo quando ela fica em vantagem."
+   },
+   {
+    "raw": "uf3+4",
+    "cmds": [
+     "uf+3+4"
+    ],
+    "why": "Salto para LIB; +8 no acerto e +4 no bloqueio, podendo seguir para BT.",
+    "beat": ""
+   },
+   {
+    "raw": "LIB.d+3",
+    "cmds": [
+     "LIB.d+3"
+    ],
+    "why": "Baixo lento que esmaga altos, derruba e dá splat; +2 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "1+2",
+    "cmds": [
+     "1+2"
+    ],
+    "why": "Alto i15 que esmaga altos a partir de 8F; em acerto normal dá spin; -8 no bloqueio.",
+    "beat": "Alto e -8: castiga."
+   },
+   {
+    "raw": "WS 1",
+    "cmds": [
+     "ws1"
+    ],
+    "why": "Poke médio i13, seguro, CH launcher; +6 no acerto.",
+    "beat": ""
+   },
+   {
+    "raw": "d+1",
+    "cmds": [
+     "d+1"
+    ],
+    "why": "Cotovelo médio seguro que lança em CH; +4 no bloqueio, +7 no acerto.",
+    "beat": ""
+   },
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "why": "Baixo pseudo-homing que a leva para BT depois.",
+    "beat": ""
+   },
+   {
+    "raw": "LIB.2",
+    "cmds": [
+     "LIB.2"
+    ],
+    "why": "Poke médio i14 seguro (-8); protege contra rage art e armor; força sit-down a +21.",
+    "beat": "-8 no bloqueio."
+   },
+   {
+    "raw": "BT.1+2",
+    "cmds": [
+     "BT.1+2"
+    ],
+    "why": "Launcher rápido em CH, i14; com db+3 cria frame trap contra jabs.",
+    "beat": "-11 no bloqueio."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "WR.3,2",
+    "cmds": [
+     "WR.3,2",
+     "f,F,F+3,2"
+    ],
+    "how": "Linear: faz sidestep para castigar ou jab quando ela avança. Depois de bloquear fica a +2 em stance; jab agachado protege contra muitas opções."
+   },
+   {
+    "raw": "df+1,4,1 | df+1,4,1~2",
+    "cmds": [
+     "df+1,4,1",
+     "df+1,4,1~2"
+    ],
+    "how": "A 3ª hit baixa-se, mas há a variante 1~2; SSR para defesa evita ambas."
+   },
+   {
+    "raw": "3,3",
+    "cmds": [
+     "3,3"
+    ],
+    "how": "A 2ª hit pode ser evitada baixando se não for punish certo."
+   },
+   {
+    "raw": "df+4,1",
+    "cmds": [
+     "df+4,1"
+    ],
+    "how": "Tornado dela; se castigares mal, baixa a 2ª hit."
+   },
+   {
+    "raw": "f+3,2",
+    "cmds": [
+     "f+3,2"
+    ],
+    "how": "A 2ª hit baixa-se, mas na S2 ela pode fazer f+3,4 médio."
+   },
+   {
+    "raw": "WS+4,1,3",
+    "cmds": [
+     "ws+4,1,3"
+    ],
+    "how": "Médio-alto-médio; baixa a 2ª hit e castiga depressa para a 3ª falhar; -13."
+   },
+   {
+    "raw": "db1+2",
+    "cmds": [
+     "db+1+2"
+    ],
+    "how": "Uppercut que esmaga altos; -21 no bloqueio: lança sempre."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "db+3, BT.1+2",
+    "cmds": [
+     "db+3",
+     "BT.1+2"
+    ],
+    "how": "Sequência que lança se trocares com jab. Espera e castiga se ela abusar."
+   },
+   {
+    "raw": "1,1 on hit, LIB.2",
+    "cmds": [
+     "1,1",
+     "LIB.2"
+    ],
+    "how": "Não se contra com armor; só com sabaki."
+   },
+   {
+    "raw": "ws+4,1, LIB.2",
+    "cmds": [
+     "ws+4,1",
+     "LIB.2"
+    ],
+    "how": "Mesma vantagem de frames que 1,1; não dá armor, só sabaki."
+   },
+   {
+    "raw": "f+3,2",
+    "cmds": [
+     "f+3,2"
+    ],
+    "how": "A 2ª hit pode ser baixada; ela cobre com f+3,4 na S2."
+   },
+   {
+    "raw": "d+1+2",
+    "cmds": [
+     "d+1+2"
+    ],
+    "how": "Agarrão baixo i25 que se quebra segurando para baixo (db, d ou df)."
+   }
+  ],
+  "counter": [
+   "Joga agressivo de perto: o neutro dela é fraco e o dano vem de punishes e counter hits.",
+   "Anda para a esquerda (SWL): df+1,4 e 2,1 falham mesmo com ela em vantagem.",
+   "Vigia o backswing blow que ela pode usar fora da pressão.",
+   "Fraqueza: golpes fora de stance sem tracking e heat mais fraco depois da S3."
+  ]
+ },
+ "devil-jin": {
+  "top": [
+   {
+    "raw": "1",
+    "cmds": [
+     "1"
+    ],
+    "why": "Jab genérico seguro que o deixa em plus no bloqueio e +8 no acerto.",
+    "beat": ""
+   },
+   {
+    "raw": "1,1,2",
+    "cmds": [
+     "1,1,2"
+    ],
+    "why": "Punish i10 também usado para pressão; as duas primeiras hits são altas e sem bom tracking.",
+    "beat": "1,1 é -1 no bloqueio; sobe a 3ª hit pode ser baixada ou sidestepada."
+   },
+   {
+    "raw": "b+1+2",
+    "cmds": [
+     "b+1+2"
+    ],
+    "why": "Seguro (+3 no bloqueio) e lento; em CH derruba e garante b+4.",
+    "beat": ""
+   },
+   {
+    "raw": "f,n,d,df:2",
+    "cmds": [
+     "f,n,d,df+2",
+     "EWGF"
+    ],
+    "why": "EWGF: ótimo keepout e whiff punish; bom no bloqueio.",
+    "beat": "Baixa à distância para o fazer falhar e castiga o whiff; mantém pressão de perto."
+   },
+   {
+    "raw": "f,f+2",
+    "cmds": [
+     "f,f+2"
+    ],
+    "why": "Médio rápido e seguro que derruba, wallsplat e quebra varanda; em cima do bloqueio fica em grande desvantagem.",
+    "beat": "Fraco tracking: faz sidestep ou interrompe; depois do bloqueio usa counter hit."
+   },
+   {
+    "raw": "b,f+2",
+    "cmds": [
+     "b,f+2"
+    ],
+    "why": "String com bom tracking nos dois lados e alcance; o 2º hit ameaça.",
+    "beat": "A 3ª hit pode ser sidestepada."
+   },
+   {
+    "raw": "u/f+4",
+    "cmds": [
+     "uf+4"
+    ],
+    "why": "Médio rápido e seguro que esmaga baixos, wallsplat e entra em Heat.",
+    "beat": "Tracking só para a direita dele: SSR; depois do bloqueio, counter hit."
+   },
+   {
+    "raw": "f,n,d,DF+4,1+2",
+    "cmds": [
+     "f,n,d,df+4,1+2"
+    ],
+    "why": "Hellsweep: quase invisível e é ameaça constante de launch.",
+    "beat": "Sidestep para a direita dele e baixa; no bloqueio lança sempre."
+   },
+   {
+    "raw": "b+4",
+    "cmds": [
+     "b+4"
+    ],
+    "why": "Médio seguro, CH leva a combo e acerta no chão; lento e vulnerável a sidestep.",
+    "beat": "Lento: sidestep."
+   },
+   {
+    "raw": "d/f+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Médio seguro, CH garante MCR.2,2 e b+4; boa em scrambles.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "f,n,d,df:2",
+    "cmds": [
+     "f,n,d,df+2",
+     "EWGF"
+    ],
+    "how": "Os jogadores usam timings fixos: fica fora do alcance, isca e castiga o whiff; dash para baixar funciona."
+   },
+   {
+    "raw": "f,f+2",
+    "cmds": [
+     "f,f+2"
+    ],
+    "how": "Tracking fraco e fácil de sidestepar em timing imediato; depois do bloqueio usa counter hit."
+   },
+   {
+    "raw": "u/f+4",
+    "cmds": [
+     "uf+4"
+    ],
+    "how": "Segue para a direita dele mas não para a esquerda: SSR; -8 no bloqueio, usa counter hit depois."
+   },
+   {
+    "raw": "u/f+1",
+    "cmds": [
+     "uf+1"
+    ],
+    "how": "Aprende o alcance; podes baixar a certas distâncias. No bloqueio só flutuas com jab se esperares MCR.1."
+   },
+   {
+    "raw": "Hellsweep",
+    "cmds": [
+     "f,n,d,df+4"
+    ],
+    "how": "Sem tracking para a direita dele; faz sidestep para a direita e baixa logo. No bloqueio, castiga."
+   },
+   {
+    "raw": "1,1,2",
+    "cmds": [
+     "1,1,2"
+    ],
+    "how": "Usado como pânico: baixa ou sidestepa a 3ª hit, mas respeita 1,1 (-1)."
+   },
+   {
+    "raw": "d/b+1+2",
+    "cmds": [
+     "db+1+2"
+    ],
+    "how": "Carregado é guard break que garante 1,1,2, linear e fácil de sidestepar; se for largado cedo dá CH."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "EWGF on block",
+    "cmds": [
+     "f,n,d,df+2",
+     "uf+1"
+    ],
+    "how": "Depois do bloqueio segue com u/f+1, que apanha quem se mexe."
+   },
+   {
+    "raw": "b,f+2,1,2",
+    "cmds": [
+     "b,f+2,1,2"
+    ],
+    "how": "A 2ª e 3ª hits podem ser atrasadas; sidestepa a 3ª e não carregues quando ele atrasa."
+   },
+   {
+    "raw": "u/f+1",
+    "cmds": [
+     "uf+1"
+    ],
+    "how": "Seguir com MCR.1+2, que é alto imparável e passa power crushes; baixa para o evitar."
+   },
+   {
+    "raw": "Full screen away f+3, MCR.2,2",
+    "cmds": [
+     "f+3",
+     "MCR.2,2"
+    ],
+    "how": "Fecha a distância de longe; apanha quem se mexe."
+   },
+   {
+    "raw": "Full charge d/b+1+2",
+    "cmds": [
+     "db+1+2"
+    ],
+    "how": "Guard break que garante 1,1,2; linear, sidestepa."
+   }
+  ],
+  "counter": [
+   "Mantém o controlo e a pressão: ele vive de ritmo e fica em perigo quando é pressionado.",
+   "Aprende para que lado cada golpe tem tracking, porque muitos são lineares.",
+   "Joga de forma sólida: ele frustra-se e acaba a fazer hellsweep.",
+   "Força-o a jogar do lado fraco, onde falha wavedash e elétricos."
+  ]
+ },
+ "feng": {
+  "top": [
+   {
+    "raw": "1 (plus extensions)",
+    "cmds": [
+     "1",
+     "1,3",
+     "1,1"
+    ],
+    "why": "Jabs com mind game: 1,3 não tem jail e 1,1 é CH launcher alto-médio.",
+    "beat": "Se baixares 1,3 lanças-o (-5)."
+   },
+   {
+    "raw": "B4 (plus extensions)",
+    "cmds": [
+     "b+4",
+     "b+4,2"
+    ],
+    "why": "Poke médio pseudo-homing i12, muito consistente, mas -10 no bloqueio.",
+    "beat": "Castiga B4 (-10); a 2ª hit alta pode baixar-se."
+   },
+   {
+    "raw": "DF1",
+    "cmds": [
+     "df+1"
+    ],
+    "why": "Poke médio i14, 0 no bloqueio; fácil de sidestepar à esquerda.",
+    "beat": "SSL."
+   },
+   {
+    "raw": "B1",
+    "cmds": [
+     "b+1"
+    ],
+    "why": "Anti-retaliação i10, -12 no bloqueio; em CH dá shoulder.",
+    "beat": "Castiga no bloqueio."
+   },
+   {
+    "raw": "F2,1,2",
+    "cmds": [
+     "f+2,1,2"
+    ],
+    "why": "String média hit-confirmável que apanha o lado fraco; no bloqueio é -19.",
+    "beat": "-19 no bloqueio: lança."
+   },
+   {
+    "raw": "DF4",
+    "cmds": [
+     "df+4"
+    ],
+    "why": "Poke i15 de médio alcance; extensão alta (DF4,3) dá wallsplat e a média (DF4,2) é -11.",
+    "beat": "DF4,3 pode ser baixado."
+   },
+   {
+    "raw": "CD 1+2 (QCF+1+2)",
+    "cmds": [
+     "CD.1+2",
+     "qcf+1+2"
+    ],
+    "why": "Ferramenta de aproximação a partir da sombra; 0 no bloqueio, força-te a agachar.",
+    "beat": ""
+   },
+   {
+    "raw": "B3",
+    "cmds": [
+     "b+3"
+    ],
+    "why": "Pressão de alcance médio/longo, lento (i23) e linear; +4 no bloqueio.",
+    "beat": "Linear: sidestep."
+   },
+   {
+    "raw": "FF4",
+    "cmds": [
+     "f,f+4"
+    ],
+    "why": "Lento (i18), pune quem anda de lado; -15 no bloqueio e a extensão FF4,3 é -14.",
+    "beat": "-15 no bloqueio: lança."
+   },
+   {
+    "raw": "FF2",
+    "cmds": [
+     "f,f+2"
+    ],
+    "why": "Heat engager i18 de longo alcance, -9 no bloqueio, wallsplat.",
+    "beat": "-9 no bloqueio: castiga."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "1,3",
+    "cmds": [
+     "1,3"
+    ],
+    "how": "Em vez de jab simples: baixa-se e é -5."
+   },
+   {
+    "raw": "B4,2",
+    "cmds": [
+     "b+4,2"
+    ],
+    "how": "B4 é -10 e a 2ª hit pode baixar-se; castiga sempre exceto se estiveres no muro."
+   },
+   {
+    "raw": "DB3",
+    "cmds": [
+     "db+3"
+    ],
+    "how": "Baixo preferido a meio alcance, -15 no bloqueio: castiga."
+   },
+   {
+    "raw": "SS4 | DF3 (mix)",
+    "cmds": [
+     "ss+4",
+     "df+3"
+    ],
+    "how": "Podes sempre fazer backdash para evitar o launch limpo de SS4 depois das preparações."
+   },
+   {
+    "raw": "FF4,3",
+    "cmds": [
+     "f,f+4,3"
+    ],
+    "how": "A 1ª hit é -15; lança uma vez para criar mind game."
+   },
+   {
+    "raw": "FC DF4",
+    "cmds": [
+     "FC.df+4"
+    ],
+    "how": "Castigo i14 garantido contra o baixo; BT não é garantido porque podes interromper com jab agachado."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "F4,2",
+    "cmds": [
+     "f+4,2"
+    ],
+    "how": "-14 no bloqueio, mas punish i10 em pânico falha."
+   },
+   {
+    "raw": "FC DF4 -> BT mix",
+    "cmds": [
+     "FC.df+4"
+    ],
+    "how": "Podes fazer option select do BT mix com jab agachado."
+   },
+   {
+    "raw": "DF4,3 -> F3+4",
+    "cmds": [
+     "df+4,3",
+     "f+3+4"
+    ],
+    "how": "Retaliar com jab 1,2 leva launch."
+   }
+  ],
+  "counter": [
+   "SSL: ele só tem poucos golpes que seguem para a tua esquerda (B4, DB3, WS2).",
+   "Backdash e baixa a meio alcance: ele fica obrigado a dash ou golpes de médio alcance arriscados.",
+   "Usa cotovelos, joelhos ou throws contra as opções de pânico dele (STC, 1+2).",
+   "Paciência: ele faz UF2 em fim de round e UB1 em pânico.",
+   "Fraqueza: sofre a médio alcance e tem de entrar em várias interações."
+  ]
+ },
+ "jin": {
+  "top": [
+   {
+    "raw": "f,F+2",
+    "cmds": [
+     "f,f+2"
+    ],
+    "why": "Heat engager médio seguro (-8) com bom alcance; wallsplat e wallbreak.",
+    "beat": "Linear: sidestep."
+   },
+   {
+    "raw": "db+4",
+    "cmds": [
+     "db+4"
+    ],
+    "why": "Baixo de dano; +3 no acerto, -13 no bloqueio.",
+    "beat": "-13 no bloqueio: castiga."
+   },
+   {
+    "raw": "2,1,4",
+    "cmds": [
+     "2,1,4",
+     "2,1,4~4"
+    ],
+    "why": "Alto-médio-médio; a 3ª hit em CH empurra para longe; 2,1,4~4 acaba em baixo.",
+    "beat": "Na S2 fica -10: castiga; sidestepa a última hit se atrasada."
+   },
+   {
+    "raw": "f,f,F+3",
+    "cmds": [
+     "f,f,f+3"
+    ],
+    "why": "Corrida 3 com acesso a ZEN; +6 no bloqueio, wallsplat.",
+    "beat": ""
+   },
+   {
+    "raw": "CD.df:2",
+    "cmds": [
+     "CD.df+2",
+     "df+2"
+    ],
+    "why": "Elétrico: launcher seguro que esmaga altos.",
+    "beat": ""
+   },
+   {
+    "raw": "f+4",
+    "cmds": [
+     "f+4"
+    ],
+    "why": "Médio seguro CH launcher; pode ir para ZEN.",
+    "beat": "-8 no bloqueio."
+   },
+   {
+    "raw": "d+4",
+    "cmds": [
+     "d+4"
+    ],
+    "why": "Baixo rápido que esmaga altos, -12 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "2,4",
+    "cmds": [
+     "2,4"
+    ],
+    "why": "Melhor punish de pé; pode ir para ZEN.",
+    "beat": "Na S2 é -13: se falhar o timing, castiga."
+   },
+   {
+    "raw": "uf+2",
+    "cmds": [
+     "uf+2"
+    ],
+    "why": "Evasivo; derruba em CH e é -10 no bloqueio.",
+    "beat": "-10 no bloqueio: castiga; sidestep para a direita."
+   },
+   {
+    "raw": "ZEN.3+4",
+    "cmds": [
+     "ZEN.3+4"
+    ],
+    "why": "Pressão forte e wallsplat; +9~+15 no bloqueio.",
+    "beat": "Alto e lento: baixa, sidestep ou sidewalk."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "uf+4",
+    "cmds": [
+     "uf+4"
+    ],
+    "how": "Hopkick que esmaga baixos; -13 no bloqueio: castiga."
+   },
+   {
+    "raw": "1,2,3",
+    "cmds": [
+     "1,2,3"
+    ],
+    "how": "Sidestepa ou interrompe a 3ª hit; ele alterna com 1,2,4 ou 1,2,1."
+   },
+   {
+    "raw": "d+2",
+    "cmds": [
+     "d+2"
+    ],
+    "how": "Baixo -14 no bloqueio e fácil de reagir; prefere low parry."
+   },
+   {
+    "raw": "ZEN.u+1",
+    "cmds": [
+     "ZEN.u+1"
+    ],
+    "how": "Pânico -16 no bloqueio: lança."
+   },
+   {
+    "raw": "uf+2",
+    "cmds": [
+     "uf+2"
+    ],
+    "how": "Armadilha de frames; sidestepa para a direita; é -10 na S2."
+   },
+   {
+    "raw": "2,1 | 2,1,4",
+    "cmds": [
+     "2,1",
+     "2,1,4"
+    ],
+    "how": "Sê paciente: se terminar a string podes castigar; o baixo é lento e castigável; -10 na S2."
+   },
+   {
+    "raw": "f,F+2",
+    "cmds": [
+     "f,f+2"
+    ],
+    "how": "Linear: faz sidestep."
+   },
+   {
+    "raw": "2,4",
+    "cmds": [
+     "2,4"
+    ],
+    "how": "Na S2 já não é seguro: se falhar o timing, castiga."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "db+4 into 1,2",
+    "cmds": [
+     "db+4",
+     "1,2"
+    ],
+    "how": "Jab é sempre garantido se o oponente pressionar."
+   },
+   {
+    "raw": "At the wall: H.2+3,4 into df+1,4",
+    "cmds": [
+     "H.2+3,4",
+     "df+1,4"
+    ],
+    "how": "Se o heat smash for bloqueado no muro, df+1,4 garante wallsplat contra heat burst."
+   },
+   {
+    "raw": "ZEN.3+4,df",
+    "cmds": [
+     "ZEN.3+4"
+    ],
+    "how": "Pode ser baixado, sidestepado ou sidewalkado."
+   },
+   {
+    "raw": "1,2,3 into uf+2",
+    "cmds": [
+     "1,2,3",
+     "uf+2"
+    ],
+    "how": "Armadilha clássica contra quem ataca depois de bloquear 1,2,3."
+   }
+  ],
+  "counter": [
+   "Não dês espaço: ele volta ao round com pressão.",
+   "Sidestep e sidewalk: ele é bastante linear (ff+2, d+2, f+4 e ZEN).",
+   "No muro, sê paciente com os ZEN lentos; reage com jab, sidewalk ou sidestep.",
+   "Fraqueza: sofre com sidestep, sidewalk e agachar; ZEN lento."
+  ]
+ },
+ "kunimitsu": {
+  "top": [
+   {
+    "raw": "1 (Jab with extensions)",
+    "cmds": [
+     "1",
+     "1,1",
+     "1,1,2",
+     "1,1,4"
+    ],
+    "why": "Jab forte com extensões; 1,1 é seguro, alto-médio e plus no acerto, pode ir para Katon.",
+    "beat": "1,1,2 e 1,1,4 podem ser sidestepados para a direita na última hit."
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1",
+     "df+1,2",
+     "df+1,2,2"
+    ],
+    "why": "Poke médio de check; extensão atrasável para armadilha.",
+    "beat": "2ª hit atrasável: se esperas, evita df+1,2,2."
+   },
+   {
+    "raw": "hFC.1+2",
+    "cmds": [
+     "hFC.1+2"
+    ],
+    "why": "Baixo chave; no acerto fica +5 para BT.",
+    "beat": ""
+   },
+   {
+    "raw": "d+1+2",
+    "cmds": [
+     "d+1+2"
+    ],
+    "why": "Baixo giratório que passa sob altos; não se pode low parry; 0 no acerto e -14 no bloqueio.",
+    "beat": "Sidestep para a tua esquerda evita ws+1 e ws+4; -14: castiga."
+   },
+   {
+    "raw": "SET.1+2",
+    "cmds": [
+     "SET.1+2"
+    ],
+    "why": "Heat engager de dois giros, difícil de sidestepar; seguro no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "SET.2",
+    "cmds": [
+     "SET.2"
+    ],
+    "why": "Corte rápido e seguro que lança em CH; +8 no acerto.",
+    "beat": ""
+   },
+   {
+    "raw": "d+1",
+    "cmds": [
+     "d+1"
+    ],
+    "why": "Corte que a deixa agachada; +6 no acerto.",
+    "beat": "Usar ws4 é arriscado por causa de ws+2,1; terás de adivinhar."
+   },
+   {
+    "raw": "BT.1+2",
+    "cmds": [
+     "BT.1+2"
+    ],
+    "why": "Corte giratório seguro; -2 no bloqueio e com distância.",
+    "beat": ""
+   },
+   {
+    "raw": "f+4",
+    "cmds": [
+     "f+4"
+    ],
+    "why": "Joelho seguro que passa para SET ao segurar para a frente.",
+    "beat": ""
+   },
+   {
+    "raw": "ws2",
+    "cmds": [
+     "ws2",
+     "ws2,1"
+    ],
+    "why": "Corte horizontal seguro e difícil de sidestepar; ws+2,1 é heat engager atrasável.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "3,4",
+    "cmds": [
+     "3,4"
+    ],
+    "how": "A 1ª e a 2ª hit baixam-se; baixa depois de bloquear a 1ª (Yoshimitsu pode flash a 2ª)."
+   },
+   {
+    "raw": "db+2,4,2",
+    "cmds": [
+     "db+2,4,2"
+    ],
+    "how": "A 3ª hit é segura mas interrompe-se com i17 depois da 2ª."
+   },
+   {
+    "raw": "1,2,2",
+    "cmds": [
+     "1,2,2"
+    ],
+    "how": "Se usada mal como punish, a última hit baixa-se; cuidado com 1,2,4 que acerta quem baixa."
+   },
+   {
+    "raw": "SET.1,2,2",
+    "cmds": [
+     "SET.1,2,2"
+    ],
+    "how": "A 2ª hit baixa-se e a 3ª sidestepa-se para a direita; ela atrasa a 2ª para estragar o timing."
+   },
+   {
+    "raw": "BT.1,4",
+    "cmds": [
+     "BT.1,4"
+    ],
+    "how": "A 1ª e a 2ª hit são altas e baixam-se."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "1",
+    "cmds": [
+     "1",
+     "1,1,2",
+     "1,1,4",
+     "1,1,1"
+    ],
+    "how": "1,1,2 e 1,1,4 batem retaliação; sidestepa para a direita e defende. Ela usa 1,1,1 para contrariar."
+   },
+   {
+    "raw": "u+2",
+    "cmds": [
+     "u+2"
+    ],
+    "how": "Baixo saltado lento (i35); ela pode cancelar; hopkick bate-o."
+   },
+   {
+    "raw": "d+1+2",
+    "cmds": [
+     "d+1+2"
+    ],
+    "how": "Neutro no acerto; sidestep para a tua esquerda evita ws+1 e ws+4."
+   },
+   {
+    "raw": "d+1",
+    "cmds": [
+     "d+1"
+    ],
+    "how": "Força-te a interagir; ws4 é arriscado por causa de ws+2,1."
+   },
+   {
+    "raw": "df+1,2",
+    "cmds": [
+     "df+1,2",
+     "df+1,2,2"
+    ],
+    "how": "A 2ª hit é muito atrasável; podes castigar com i10 mas df+1,2,2 pune; com lança de 14F espera pela 3ª hit."
+   }
+  ],
+  "counter": [
+   "SSL no neutro: lida com os pokes chave dela.",
+   "SSR contra SET e KAT: depois de 2,2 e 1,1 evitas as opções de KAT.",
+   "Desafia SET com df+2 na aproximação, de preferência seguro.",
+   "Fraqueza: tem dificuldade em prevenir movimento (perto segue para a direita, longe para a esquerda)."
+  ]
+ },
+ "leo": {
+  "top": [
+   {
+    "raw": "f+2",
+    "cmds": [
+     "f+2",
+     "f+2,4"
+    ],
+    "why": "Médio i14 que segue o lado fraco; +6 no acerto, 0 no bloqueio; extensões f2,4 com jail.",
+    "beat": ""
+   },
+   {
+    "raw": "db+2,4",
+    "cmds": [
+     "db+2,4"
+    ],
+    "why": "Heat engager médio-alto, hit-confirmável, alcance 2.5; -9~-7 no bloqueio.",
+    "beat": "A 2ª hit pode ser baixada."
+   },
+   {
+    "raw": "uf+2,1",
+    "cmds": [
+     "uf+2,1"
+    ],
+    "why": "Launcher seguro em acerto normal; heat burst conecta.",
+    "beat": "Sidestep para a direita na 2ª hit; -8~-7."
+   },
+   {
+    "raw": "qcf+1",
+    "cmds": [
+     "qcf+1"
+    ],
+    "why": "Baixo pseudo-homing; -13 no bloqueio, +11 em CH garante ws4,1+2.",
+    "beat": "-13: castiga."
+   },
+   {
+    "raw": "Bok 3+4",
+    "cmds": [
+     "BOK.3+4"
+    ],
+    "why": "Baixo mais rápido (i16) com ótimo tracking; -13 no bloqueio.",
+    "beat": "-13 no bloqueio."
+   },
+   {
+    "raw": "df+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Launcher com tracking situacional; segue os dois lados quando está a +5.",
+    "beat": "-13~-12 no bloqueio."
+   },
+   {
+    "raw": "df+2+3",
+    "cmds": [
+     "df+2+3"
+    ],
+    "why": "Baixo que esmaga altos; CH launcher, -12 no bloqueio.",
+    "beat": "-12 no bloqueio."
+   },
+   {
+    "raw": "b+1+4",
+    "cmds": [
+     "b+1+4"
+    ],
+    "why": "+14 em CH e +15 contra power crush; -12~-10 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "Bok 2",
+    "cmds": [
+     "BOK.2"
+    ],
+    "why": "Launcher médio seguro e evasivo; -9 no bloqueio.",
+    "beat": "-9 no bloqueio."
+   },
+   {
+    "raw": "qcf+2,1",
+    "cmds": [
+     "qcf+2,1"
+    ],
+    "why": "Médio-médio de aproximação que dá crumple em CH; difícil de sidestepar; -6 no bloqueio.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "b+1,4",
+    "cmds": [
+     "b+1,4"
+    ],
+    "how": "Sidestep para a esquerda na 2ª hit."
+   },
+   {
+    "raw": "Heat Smash on block",
+    "cmds": [
+     "H.heat smash"
+    ],
+    "how": "Não precisas de baixar nem interromper; o único baixo é qcf+1 (17 de dano)."
+   },
+   {
+    "raw": "uf+2,1",
+    "cmds": [
+     "uf+2,1"
+    ],
+    "how": "Sidestep para a direita na 2ª hit."
+   },
+   {
+    "raw": "ws3,1~D (BOK)",
+    "cmds": [
+     "ws3,1~D",
+     "BOK"
+    ],
+    "how": "O mix é falso: d+4 genérico bate todas as opções e passa por baixo de BOK 3."
+   },
+   {
+    "raw": "db+2,4",
+    "cmds": [
+     "db+2,4"
+    ],
+    "how": "Médio-alto: baixa."
+   },
+   {
+    "raw": "1,2,1",
+    "cmds": [
+     "1,2,1"
+    ],
+    "how": "A 3ª hit do 1,2 é sempre alta ou baixa: baixa ou low parry e castiga com WS."
+   },
+   {
+    "raw": "d+1+2 (BOK)",
+    "cmds": [
+     "BOK.d+1+2",
+     "d+1+2"
+    ],
+    "how": "Usa médios verdadeiros que a acertem em BOK; ex. Kazuya f,f+4."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "ws1,4",
+    "cmds": [
+     "ws1,4"
+    ],
+    "how": "Poke médio para baixo; -12~-11 no bloqueio."
+   },
+   {
+    "raw": "b+1,1+2~D > BOK.2",
+    "cmds": [
+     "b+1,1+2",
+     "BOK.2"
+    ],
+    "how": "Mata checks altos."
+   },
+   {
+    "raw": "b+1,1+2~D > BOK.1+2",
+    "cmds": [
+     "b+1,1+2",
+     "BOK.1+2"
+    ],
+    "how": "Faz armor contra checks médios."
+   },
+   {
+    "raw": "b+1,4 KNK on block",
+    "cmds": [
+     "b+1,4",
+     "KNK.2",
+     "KNK.3",
+     "KNK.4"
+    ],
+    "how": "Vai direto a um mix KNK de 50/50; podes SSL entre; KNK 2 CH launcher alto é respeitado."
+   },
+   {
+    "raw": "df+2+3 > FC.df+3",
+    "cmds": [
+     "df+2+3",
+     "FC.df+3"
+    ],
+    "how": "Dois baixos seguidos para muito dano."
+   },
+   {
+    "raw": "KNK.2 on block > f+2+3",
+    "cmds": [
+     "KNK.2",
+     "f+2+3"
+    ],
+    "how": "Se o muro está à esquerda, este golpe evasivo dá wallsplat contra golpes sem SSR."
+   }
+  ],
+  "counter": [
+   "SSR: muitos golpes altos e médios seguros dela falham só com isso.",
+   "Sê paciente e não dês counter hits: ela acaba a usar baixos arriscados ou médios lentos.",
+   "Fraqueza: sem heat engager de uma hit e depende de tracking lento que se interrompe com golpes rápidos."
+  ]
+ },
+ "miary-zo": {
+  "top": [
+   {
+    "raw": "1 (with extensions)",
+    "cmds": [
+     "1",
+     "1,1,2",
+     "1,2,2"
+    ],
+    "why": "Jab com 1,1,2 como punish i10 para Morengy (MOR); 1,2,2 é frame trap.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1 (with extensions)",
+    "cmds": [
+     "df+1",
+     "df+1,1",
+     "df+1,4"
+    ],
+    "why": "Check médio i13; df1,1 entra em MOR e df1,4 é joelho que pega CH.",
+    "beat": "A 2ª hit alta baixa-se; cuidado com df1,4 médio."
+   },
+   {
+    "raw": "df+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Launcher seguro que não lança agachados; bom para whiff punish.",
+    "beat": "Previsível: backdash, SSR ou lança."
+   },
+   {
+    "raw": "f,f2,2",
+    "cmds": [
+     "f,f+2,2"
+    ],
+    "why": "Multi-hit seguro tipo demon paw; wallsplat contra parede.",
+    "beat": ""
+   },
+   {
+    "raw": "d+3",
+    "cmds": [
+     "d+3"
+    ],
+    "why": "Baixo de poke excelente, não se pode low parry; -14 no bloqueio.",
+    "beat": "-14: lança."
+   },
+   {
+    "raw": "df+4",
+    "cmds": [
+     "df+4"
+    ],
+    "why": "CH launcher que pode ir para MOR; cria distância.",
+    "beat": ""
+   },
+   {
+    "raw": "u+1+2",
+    "cmds": [
+     "u+1+2"
+    ],
+    "why": "Médio saltado +4 do crouch; em acerto dá ws1,4.",
+    "beat": ""
+   },
+   {
+    "raw": "u+3",
+    "cmds": [
+     "u+3"
+    ],
+    "why": "Cauda saltada segura; +27 no acerto.",
+    "beat": "Cuidado com u+3 mesmo a fazer SSL."
+   },
+   {
+    "raw": "b+2,3",
+    "cmds": [
+     "b+2,3"
+    ],
+    "why": "Duplo alto com jail; depois da 2ª hit entra em MOR; muito minus no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "3,1",
+    "cmds": [
+     "3,1"
+    ],
+    "why": "Check duplo médio que pode transitar para Morengy; -10 no bloqueio.",
+    "beat": "-10 no bloqueio: castiga."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "MOR.1,2",
+    "cmds": [
+     "MOR.1,2",
+     "MOR.1,4"
+    ],
+    "how": "A 2ª hit baixa-se; é multi-hit por isso pratica o castigo; baixa primeiro."
+   },
+   {
+    "raw": "b+3,4,2",
+    "cmds": [
+     "b+3,4,2"
+    ],
+    "how": "Usada em combos; no neutro baixa a 2ª e 3ª hits."
+   },
+   {
+    "raw": "df+1,1",
+    "cmds": [
+     "df+1,1",
+     "df+1,4"
+    ],
+    "how": "Baixa a 2ª hit e lança; cuidado com df1,4."
+   },
+   {
+    "raw": "b1,4",
+    "cmds": [
+     "b+1,4"
+    ],
+    "how": "Castigável no bloqueio (-13) e a 2ª hit é alta: baixa e lança."
+   },
+   {
+    "raw": "3,2",
+    "cmds": [
+     "3,2",
+     "3,1"
+    ],
+    "how": "A 2ª hit baixa-se; 3,1 tem jail e bloqueias de qualquer forma."
+   },
+   {
+    "raw": "f4,2",
+    "cmds": [
+     "f+4,2"
+    ],
+    "how": "Pouco tracking: sidestepa o primeiro e o segundo quase nunca acerta."
+   },
+   {
+    "raw": "b+2,3,2",
+    "cmds": [
+     "b+2,3,2"
+    ],
+    "how": "A 3ª hit baixa-se: baixa e lança."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "1,1,2~f",
+    "cmds": [
+     "1,1,2"
+    ],
+    "how": "Cancela para Morengy que esmaga altos; não castigues com alto e usa MOR.2."
+   },
+   {
+    "raw": "uf+2",
+    "cmds": [
+     "uf+2,3",
+     "uf+2,4"
+    ],
+    "how": "Acaba com opção baixa ou média; defende agachado e depois de pé."
+   },
+   {
+    "raw": "1",
+    "cmds": [
+     "1",
+     "1,2,2"
+    ],
+    "how": "1 seguido de 1,2,2 é frame trap, sobretudo no muro."
+   },
+   {
+    "raw": "uf+3",
+    "cmds": [
+     "uf+3"
+    ],
+    "how": "Baixa e retalia com launcher: é seguro mas muitos não sabem."
+   }
+  ],
+  "counter": [
+   "Interage com BAO: só precisas de jab e de agachar; agachar bate jab e hellsweep, flutuar bate o resto.",
+   "SSL evita muitos golpes dela mas cuidado com d+3 e u+3.",
+   "Vigia o uso de df+2; backdash, SSR ou lança.",
+   "Quando estás à frente, deixa-a vir ter contigo: ela não gosta de aproximar.",
+   "Fraqueza: backdash muito mau e BAO é stance fraca."
+  ]
+ },
+ "reina": {
+  "top": [
+   {
+    "raw": "1 (with extensions)",
+    "cmds": [
+     "1",
+     "1,1,2"
+    ],
+    "why": "Flash punch i10 de três hits, hit-confirmável, com mix Sentai.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1 (with extensions)",
+    "cmds": [
+     "df+1",
+     "df+1,1",
+     "df+1,2"
+    ],
+    "why": "Check médio -3; df+1,1 alto -4 e df+1,2 é heat engager i13.",
+    "beat": "df+1,1 é alto: baixa."
+   },
+   {
+    "raw": "f,n,d,df:2 (EWGF)",
+    "cmds": [
+     "f,n,d,df+2",
+     "EWGF"
+    ],
+    "why": "Launcher +5 no bloqueio, difícil de whiff punish, bom tracking e atrasável.",
+    "beat": "Não a desafies no neutro; joga com paciência."
+   },
+   {
+    "raw": "f,n,d,df:3 (EWGK)",
+    "cmds": [
+     "f,n,d,df+3",
+     "EWGK"
+    ],
+    "why": "Médio a partir de crouch dash; -9 no bloqueio, CH launcher, atrasável.",
+    "beat": "-9: castiga; jab depois leva FC DF+3."
+   },
+   {
+    "raw": "WGS.df+4 (f,n,d,df+4 aka Hellsweep)",
+    "cmds": [
+     "WGS.df+4",
+     "f,n,d,df+4"
+    ],
+    "why": "Hellsweep que não derruba mas dá mix WRA se seguras para baixo.",
+    "beat": ""
+   },
+   {
+    "raw": "FF+2",
+    "cmds": [
+     "f,f+2"
+    ],
+    "why": "Poke de alcance 4 plus no bloqueio com mix SEN; quase impossível de sidestepar.",
+    "beat": "SSL com baixar cobre 6/8 opções."
+   },
+   {
+    "raw": "SS+4",
+    "cmds": [
+     "ss+4"
+    ],
+    "why": "Baixo de sidestep i18, -13 no bloqueio; neutro no acerto.",
+    "beat": "-13: castiga."
+   },
+   {
+    "raw": "DB+4 | DB4,1+2",
+    "cmds": [
+     "db+4",
+     "db+4,1+2"
+    ],
+    "why": "Baixo i16 -13 no bloqueio com extensão média que dá wallsplat.",
+    "beat": "-13: castiga."
+   },
+   {
+    "raw": "UNS D+4 (f,n,4)",
+    "cmds": [
+     "UNS.d+4",
+     "f,n,4"
+    ],
+    "why": "Baixo que esmaga altos, -12 no bloqueio e entra em SEN no acerto.",
+    "beat": "-12 no bloqueio: castiga."
+   },
+   {
+    "raw": "F+4",
+    "cmds": [
+     "f+4"
+    ],
+    "why": "Bloqueio +2, força crouch; bom para lockdown.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "1,2,3,4",
+    "cmds": [
+     "1,2,3,4"
+    ],
+    "how": "Nunca a deixes escapar: jab agachado depois da 3 faz option select da 4 e castiga a 3 (-10)."
+   },
+   {
+    "raw": "DF4,2,3",
+    "cmds": [
+     "df+4,2,3"
+    ],
+    "how": "Jab agachado impede transição para WRA a partir da 2ª; se terminar evita e acerta a 3."
+   },
+   {
+    "raw": "3+4",
+    "cmds": [
+     "3+4",
+     "3+4,4"
+    ],
+    "how": "Depois de 3+4 faz mid-check em timing atrasado: pára toda a ofensiva dela."
+   },
+   {
+    "raw": "SSR Duck",
+    "cmds": [
+     "WRA",
+     "CD4,2"
+    ],
+    "how": "Depois do hellsweep CD4,2 para WRA ela fica a +6; SSR e baixa cobre quase tudo, exceto WRA 3+4 e 1+3."
+   },
+   {
+    "raw": "FF2",
+    "cmds": [
+     "f,f+2"
+    ],
+    "how": "Opressiva até no bloqueio; SSL e baixa cobre 6/8 opções e SWR cobre as outras duas."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "3+4 into Ws3+4",
+    "cmds": [
+     "3+4",
+     "ws3+4"
+    ],
+    "how": "3+4 vai para crouch e é -8; jab imediato leva WS3+4."
+   },
+   {
+    "raw": "EWGK into FC DF+3",
+    "cmds": [
+     "f,n,d,df+3",
+     "FC.df+3"
+    ],
+    "how": "EWGK é -9; jab em resposta leva FC DF+3, que é -17 no bloqueio."
+   },
+   {
+    "raw": "db4,1+2",
+    "cmds": [
+     "db+4,1+2"
+    ],
+    "how": "Baixo -13, mas extensão média -12 apanha quem carrega."
+   },
+   {
+    "raw": "FF2 -> SEN1+2 -> WRA1+2",
+    "cmds": [
+     "f,f+2",
+     "SEN.1+2",
+     "WRA.1+2"
+    ],
+    "how": "SEN1+2 é -6 mas power crush; depois podes agarrar de graça."
+   }
+  ],
+  "counter": [
+   "SSL: o lado fraco dela, quase todo o moveset é linear.",
+   "Não a desafies no neutro: FF2 e elétrico dominam; faz com que ela se comprometa.",
+   "Alguns personagens escapam do heat engager -> D2 1+2 com backswing, power crush ou parry.",
+   "Pressiona-a: as opções de pânico são fracas e ela arrisca muito."
+  ]
+ },
+ "xiaoyu": {
+  "top": [
+   {
+    "raw": "1",
+    "cmds": [
+     "1",
+     "1,d+2",
+     "1,d+2,b"
+    ],
+    "why": "Jab rápido com extensões; 1,d+2 leva a BT e 1,d+2,b a HYP.",
+    "beat": "1,d+2: se baixares evita SS launch; sidestep na última hit."
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1"
+    ],
+    "why": "Check médio que esmaga altos e vai para BT; -2 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "db+2",
+    "cmds": [
+     "db+2"
+    ],
+    "why": "Baixo de longo alcance que esmaga altos; CH garante BT.2,1.",
+    "beat": "-8 no bloqueio, mas ela pode tornar seguro com parry."
+   },
+   {
+    "raw": "b+1",
+    "cmds": [
+     "b+1"
+    ],
+    "why": "Médio i8 com 5 frames; o segundo golpe mais rápido do jogo.",
+    "beat": ""
+   },
+   {
+    "raw": "d+1+2",
+    "cmds": [
+     "d+1+2"
+    ],
+    "why": "Transição manual para AOP, esmaga altos e evita médios.",
+    "beat": "Descobre que golpes a acertam em AOP."
+   },
+   {
+    "raw": "f+4",
+    "cmds": [
+     "f+4"
+    ],
+    "why": "Alto homing lento com bom alcance; garante b+4,1; +1 no bloqueio.",
+    "beat": "É alto: baixa e lança."
+   },
+   {
+    "raw": "f,f+4",
+    "cmds": [
+     "f,f+4"
+    ],
+    "why": "Alto de médio alcance que a põe em HYP; em CH é launcher.",
+    "beat": "Alto: baixa."
+   },
+   {
+    "raw": "ss4",
+    "cmds": [
+     "ss+4"
+    ],
+    "why": "Baixo com bom alcance e dano; CH launcha; -13 no bloqueio.",
+    "beat": "-13: retalia de vez em quando."
+   },
+   {
+    "raw": "AOP.1+2",
+    "cmds": [
+     "AOP.1+2"
+    ],
+    "why": "CH launcher de longo alcance; -1 no bloqueio e wallsplat.",
+    "beat": "Cuidado ao retaliar: ela evade muita coisa."
+   },
+   {
+    "raw": "f,f+3",
+    "cmds": [
+     "f,f+3"
+    ],
+    "why": "Poke médio longo que vai para BT.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "H.f+2,1,2",
+    "cmds": [
+     "H.f+2,1,2",
+     "H.f,f+1,2"
+    ],
+    "how": "Sidestep para a direita na última hit; contra as outras opções SSR e baixa evita tudo, exceto f+2,1,4 (-13)."
+   },
+   {
+    "raw": "1,d+2",
+    "cmds": [
+     "1,d+2",
+     "1,d+2,1+2"
+    ],
+    "how": "Seja paciente: alto leva SS launch, linear também, lento leva a string completa."
+   },
+   {
+    "raw": "d+1+2",
+    "cmds": [
+     "d+1+2",
+     "AOP"
+    ],
+    "how": "Cuidado com altos e aprende que médios a acertam em AOP."
+   },
+   {
+    "raw": "BT.f+3+4,3+4",
+    "cmds": [
+     "BT.f+3+4,3+4"
+    ],
+    "how": "-11 e recupera depressa: sê preciso a castigar."
+   },
+   {
+    "raw": "BT.d3,4",
+    "cmds": [
+     "BT.d+3,4"
+    ],
+    "how": "Se esperas o baixo, usa low parry porque a hit alta é seguinte."
+   },
+   {
+    "raw": "1,d+2,1+2",
+    "cmds": [
+     "1,d+2,1+2"
+    ],
+    "how": "Sidestep para a direita a última hit."
+   },
+   {
+    "raw": "SS4",
+    "cmds": [
+     "ss+4"
+    ],
+    "how": "-13/-14 no bloqueio; podes tentar castigar mas cuidado com AOP e ws2."
+   },
+   {
+    "raw": "BT.f+2+3 (etc.)",
+    "cmds": [
+     "BT.f+2+3"
+    ],
+    "how": "Se ela saltar para ti, jab agachado ou apenas baixa para fugir ao mix."
+   },
+   {
+    "raw": "AOP.1+2",
+    "cmds": [
+     "AOP.1+2"
+    ],
+    "how": "-1 no bloqueio: cuidado com a retaliação, ela evade muito."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "df+3",
+    "cmds": [
+     "df+3"
+    ],
+    "how": "Baixo que dá combo completo; -23 no bloqueio; jogadores bons bloqueiam-no."
+   },
+   {
+    "raw": "df+3,b > BT.4",
+    "cmds": [
+     "df+3,b",
+     "BT.4"
+    ],
+    "how": "Mix fuzzy guardável; não carregues no hellsweep cancel."
+   },
+   {
+    "raw": "H.f+2,1,2 | H.ff+1,2",
+    "cmds": [
+     "H.f+2,1,2",
+     "H.f,f+1,2"
+    ],
+    "how": "+6 no bloqueio; SSR na última hit; não carregues ou levas CH."
+   },
+   {
+    "raw": "BT.f+3+4,3+4",
+    "cmds": [
+     "BT.f+3+4,3+4"
+    ],
+    "how": "Esmaga altos e evade médios; faz médio que a acerte ou espera e castiga."
+   },
+   {
+    "raw": "BT.f+2+3 (etc.)",
+    "cmds": [
+     "BT.f+2+3"
+    ],
+    "how": "Throw mix de três vias; baixa para o evitar."
+   },
+   {
+    "raw": "f,f+1+2,1+2",
+    "cmds": [
+     "f,f+1+2,1+2"
+    ],
+    "how": "A 2ª hit é atrasável e CH launcher; não carregues depois da primeira."
+   }
+  ],
+  "counter": [
+   "Não faças mash e sê paciente: ela evade depois do bloqueio e explode-se sozinha.",
+   "Backdash muito: os braços e pernas dela são curtos e muitas coisas falham.",
+   "Aprende os médios baixos que a acertam em AOP e Butterfly.",
+   "Usa low parry nos baixos: ela tem alto a seguir ou torna-o seguro com parry.",
+   "Fraqueza: alcance curto, difícil abrir sem Heat e poucos CH rápidos no neutro."
+  ]
+ },
+ "anna": {
+  "top": [
+   {
+    "raw": "DF1,2",
+    "cmds": [
+     "df+1,2"
+    ],
+    "why": "Poke i13 mid/high que dá jail e passa para Hammer Chance; -5 no bloqueio, 0 se transitares para HAM. Extensões df+1,2,3 (mid, wallsplat, -12) e df+1,2,4 (high, tracking, -5).",
+    "beat": "A extensão high df+1,2,4 pode ser baixada e castigada; não dá para fazer sidestep."
+   },
+   {
+    "raw": "2",
+    "cmds": [
+     "2"
+    ],
+    "why": "Jab i10 high com várias extensões e passagem rápida para HAM; -3 no bloqueio, +1 se for a partir de HAM a segurar frente.",
+    "beat": ""
+   },
+   {
+    "raw": "D4,1",
+    "cmds": [
+     "d+4,1"
+    ],
+    "why": "String baixo-alto que interrompe oponentes agressivos; d+4 é i12 e -15 no bloqueio, o segundo hit fica a 0 no bloqueio e pode ser atrasado ou cancelado para sidestep/CJM.",
+    "beat": "O segundo hit pode ser baixado e castigado."
+   },
+   {
+    "raw": "DB4",
+    "cmds": [
+     "db+4"
+    ],
+    "why": "Low i17 com bom alcance, tracking à direita, -13 no bloqueio (não leva launch) e +6 no hit com transição automática para HAM.",
+    "beat": "Dá sidestep para a esquerda."
+   },
+   {
+    "raw": "DB2",
+    "cmds": [
+     "db+2"
+    ],
+    "why": "Mid i15 seguro (-9) que no hit transita para Pleasure Time (TOM), stance de baixo risco e alta recompensa.",
+    "beat": ""
+   },
+   {
+    "raw": "1,2",
+    "cmds": [
+     "1,2"
+    ],
+    "why": "Jab i10: +8 no hit, -3 no bloqueio; passa para HAM (+11 no hit, 0 no bloqueio) e tem extensões 1,2,4, 1,2,2 e 1,2,1.",
+    "beat": "Pode ser evitado com sidestep."
+   },
+   {
+    "raw": "FC DF2",
+    "cmds": [
+     "FC.df+2"
+    ],
+    "why": "Low i20 do FC que dá combo no hit, grande alcance, mas -21 no bloqueio.",
+    "beat": "Dá sidestep para a esquerda; bloqueado é launch punish."
+   },
+   {
+    "raw": "F,F2",
+    "cmds": [
+     "f,F+2"
+    ],
+    "why": "Mid de keepout homing, +4 no bloqueio, grande alcance mas má recuperação em whiff; apanha sidesteppers.",
+    "beat": "Pode ser baixado e castigado."
+   },
+   {
+    "raw": "HAM 1",
+    "cmds": [
+     "HAM.1"
+    ],
+    "why": "Único high de HAM: i13, +6 no bloqueio, wallsplat e heat engager com grande alcance.",
+    "beat": "Normalmente dá sidestep para a direita."
+   },
+   {
+    "raw": "HAM 3",
+    "cmds": [
+     "HAM.3"
+    ],
+    "why": "Único low de HAM: i20, homing, high crush; -14 no bloqueio, +6 no CH.",
+    "beat": "Se for bloqueado e ela ficar em CJM, ela não bloqueia e leva launcher."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "DB3+4,4",
+    "cmds": [
+     "db+3+4,4"
+    ],
+    "how": "Leva launch no bloqueio; o segundo hit pode ser baixado."
+   },
+   {
+    "raw": "HAM 2,2",
+    "cmds": [
+     "HAM.2,2"
+    ],
+    "how": "Mid-mid com sidestep à direita; o segundo hit é -14, castiga com launcher i14 (Bryan, Lars) ou heat engager rápido."
+   },
+   {
+    "raw": "DF4",
+    "cmds": [
+     "df+4"
+    ],
+    "how": "Low que parece seguro mas é -15 no bloqueio: launch punish. Dá sidestep para a esquerda."
+   },
+   {
+    "raw": "CJM 3,2",
+    "cmds": [
+     "CJM.3,2"
+    ],
+    "how": "Todos os golpes de CJM dão sidestep para a esquerda; rage art entre o 1.º e o 2.º hit funciona."
+   },
+   {
+    "raw": "UF1,3,3+4",
+    "cmds": [
+     "uf+1,3,3+4"
+    ],
+    "how": "Segundo hit -16 e atrasável; terceiro hit dá sidestep à direita; interrompe com golpe i12 ou mais rápido entre o 2.º e o 3.º hit."
+   },
+   {
+    "raw": "D4,1",
+    "cmds": [
+     "d+4,1"
+    ],
+    "how": "Baixa o 2.º hit e castiga; D4,1 CJM impede o duck, por isso usa down jab/low poke para a obrigares a ficar em CJM e depois lança."
+   },
+   {
+    "raw": "WR3,2",
+    "cmds": [
+     "f,F,F+3,2"
+    ],
+    "how": "Linear, dá sidestep para qualquer lado; hop kick ou orbital entre o 1.º e o 2.º hit; muito exposta em whiff."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "DF1,2,4",
+    "cmds": [
+     "df+1,2,4"
+    ],
+    "how": "Baixa e castiga; não dá para fazer sidestep."
+   },
+   {
+    "raw": "DF3,1,1",
+    "cmds": [
+     "df+3,1,1"
+    ],
+    "how": "Último hit -11 mas seguro por pushback; 2.º e 3.º hit dão sidestep para os dois lados; baixa o 2.º hit e lança."
+   },
+   {
+    "raw": "1,2,1,4",
+    "cmds": [
+     "1,2,1,4"
+    ],
+    "how": "O último hit pode ser baixado e castigado com launcher WS; se apanhar CH agressivo, o 4 é garantido."
+   },
+   {
+    "raw": "HAM 2,1,2",
+    "cmds": [
+     "HAM.2,1,2"
+    ],
+    "how": "O 2.º hit pode ser baixado; sidestep à direita; alguns personagens interrompem com parry ou power crush."
+   },
+   {
+    "raw": "D3,4,1",
+    "cmds": [
+     "d+3,4,1"
+    ],
+    "how": "Baixar o 2.º hit permite lançá-la; o 3.º hit dá parry."
+   },
+   {
+    "raw": "B1,2,2",
+    "cmds": [
+     "b+1,2,2"
+    ],
+    "how": "2.º hit pode ser baixado (-11); 3.º hit -12 e atrasável."
+   }
+  ],
+  "counter": [
+   "Sidestep para a esquerda em neutro, CJM e FC; para a direita quando ela está em HAM.",
+   "Mantém distância: tem poucas ferramentas de médio alcance e quase todas são lineares.",
+   "Castiga os 50/50 do FC: os golpes que apanham sidestep (WS2, QCF2,1) são muito comprometidos.",
+   "Um down jab interrompe a transição para HAM e a faz jogar menos agressiva.",
+   "Contra SS3 usa movimento: pode ser steppado e quem tem bom movimento volta a dar step à esquerda."
+  ]
+ },
+ "bryan": {
+  "top": [
+   {
+    "raw": "1 (with extensions)",
+    "cmds": [
+     "1",
+     "1,2,1",
+     "1,2,4",
+     "1,2,3"
+    ],
+    "why": "Jab com excelente alcance; 1,2,1 e 1,2,4 (heat engager) são naturais no CH, e a 3.ª hit de 1,2,1 é launcher em CH e segura.",
+    "beat": ""
+   },
+   {
+    "raw": "df+2 | d+2",
+    "cmds": [
+     "df+2",
+     "d+2",
+     "df+2,3",
+     "d+2,3"
+    ],
+    "why": "Pokes mid com extensões que lançam em CH; df+2 é -6 e d+2 é -2, mas as extensões deixam-no jogar fora de turno.",
+    "beat": ""
+   },
+   {
+    "raw": "d+4",
+    "cmds": [
+     "d+4"
+    ],
+    "why": "Low poke seguro (-11), muito alcance e tracking, 0 no hit mas afasta o oponente para traps de espaçamento.",
+    "beat": ""
+   },
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "why": "Low i16 que dá high crush, ótimo tracking, -12 no bloqueio e -1 no hit.",
+    "beat": "O fluxo seguinte (WS3 ou FC df+4) é inseguro, por isso podes castigar."
+   },
+   {
+    "raw": "qcb+3",
+    "cmds": [
+     "qcb+3"
+    ],
+    "why": "Um dos melhores lows do jogo: muito alcance, tracking, dano e +5 no hit; -13 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1,1,1,1,2",
+    "cmds": [
+     "df+1,1,1,1,2"
+    ],
+    "why": "Mid com tracking para o lado fraco; o primeiro hit é seguro, cada 1 seguinte é -10 e o 2 final -15; cada 1 é atrasável.",
+    "beat": "Castiga depois do 1 final (-10/-15)."
+   },
+   {
+    "raw": "qcb+1",
+    "cmds": [
+     "qcb+1"
+    ],
+    "why": "High muito rápido (i13), +5 no bloqueio, boa recuperação em whiff; dá qcb+4 ou qcf+1+2 de graça no hit.",
+    "beat": ""
+   },
+   {
+    "raw": "SLS.1+2 (qcf+1+2)",
+    "cmds": [
+     "qcf+1+2"
+    ],
+    "why": "Heat engager de longo alcance, evasivo e -9 no bloqueio; apanha quem dá sidestep.",
+    "beat": ""
+   },
+   {
+    "raw": "f+3",
+    "cmds": [
+     "f+3"
+    ],
+    "why": "Mid launcher em CH, i16, 0 no bloqueio, mas com tracking duvidoso e pouco alcance.",
+    "beat": ""
+   },
+   {
+    "raw": "b+1",
+    "cmds": [
+     "b+1"
+    ],
+    "why": "Mid launcher em CH com bom alcance e +4 no bloqueio; quase sem tracking.",
+    "beat": "Dá sidestep."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "df+2,3 | d2,3",
+    "cmds": [
+     "df+2,3",
+     "d+2,3"
+    ],
+    "how": "df+2,3 é -13 com pushback e d+2,3 é -10; castiga conforme."
+   },
+   {
+    "raw": "df+1,1,1,1,2",
+    "cmds": [
+     "df+1,1,1,1,2"
+    ],
+    "how": "O último hit é -15 e todos os 1 depois do primeiro são -10; castiga."
+   },
+   {
+    "raw": "1+2,2",
+    "cmds": [
+     "1+2,2"
+    ],
+    "how": "String mid homing; o 2.º hit é -14, castiga."
+   },
+   {
+    "raw": "qcb+2,4",
+    "cmds": [
+     "qcb+2,4"
+    ],
+    "how": "O 2.º hit é high, por isso podes baixar."
+   },
+   {
+    "raw": "FC df+2,1",
+    "cmds": [
+     "FC.df+2,1"
+    ],
+    "how": "O 2.º hit é high e a string é -8; baixa."
+   },
+   {
+    "raw": "qcb+4",
+    "cmds": [
+     "qcb+4"
+    ],
+    "how": "Mid launcher -12 que atinge o chão; castiga."
+   },
+   {
+    "raw": "f+4,1",
+    "cmds": [
+     "f+4,1"
+    ],
+    "how": "-13 no bloqueio e deixa-o agachado; castiga."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "df+3",
+    "cmds": [
+     "df+3"
+    ],
+    "how": "Snake edge, low launcher reativável (-26); bloqueia em baixo e castiga."
+   },
+   {
+    "raw": "SS 2,1",
+    "cmds": [
+     "SS.2,1"
+    ],
+    "how": "String mid-high que se pode baixar."
+   },
+   {
+    "raw": "d+3,2",
+    "cmds": [
+     "d+3,2"
+    ],
+    "how": "Low-high; o high pode ser baixado mesmo no hit."
+   },
+   {
+    "raw": "db+3 > WS 3 or FC df+4",
+    "cmds": [
+     "db+3",
+     "ws3",
+     "FC.df+4"
+    ],
+    "how": "Ambas as continuações são inseguras; castiga."
+   },
+   {
+    "raw": "3+4,2 & 3+4,2 (hold)",
+    "cmds": [
+     "3+4,2"
+    ],
+    "how": "Sem carga bate qualquer coisa (step, ataque); com carga é guard break com wallsplat e pode ser interrompido por reação."
+   }
+  ],
+  "counter": [
+   "No muro rola no chão sem te levantares para evitar o taunt; não faças techroll depois de combo.",
+   "No médio alcance cuidado: tem muitos botões CH e o qcf+1+2 apanha quem dá step.",
+   "Não sejas passivo: fica perto e evita os botões CH, ele tem dificuldade em lutar de perto.",
+   "Tem poucas ferramentas de power crush e movimento ligeiramente abaixo da média."
+  ]
+ },
+ "dragunov": {
+  "top": [
+   {
+    "raw": "1 (and extensions)",
+    "cmds": [
+     "1",
+     "1,2,1",
+     "1,3",
+     "1,3,1",
+     "1,3,2"
+    ],
+    "why": "Um dos melhores jabs do jogo; 1,2,1 é string CH forte e 1,3 faz jail, com 1,3,2 launcher a -13.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1"
+    ],
+    "why": "Melhor mid poke dele: i13, -2 no bloqueio e pushback; ameaça 1,2,1 depois, com extensão CH launcher df+1,4.",
+    "beat": ""
+   },
+   {
+    "raw": "B+4 (and extensions)",
+    "cmds": [
+     "b+4",
+     "b+4,3",
+     "b+4,2",
+     "b+4,2,1",
+     "b+4,2,1+2"
+    ],
+    "why": "Mid rápido; b+4,3 é heat engager com wallsplat e tracking ao lado forte dele (SSL do oponente); b+4,2 é seguro e apanha quem baixa.",
+    "beat": "O último hit de b+4,2,1 pode ser baixado."
+   },
+   {
+    "raw": "f,f,f+2",
+    "cmds": [
+     "f,F,F+2"
+    ],
+    "why": "Mid CH launcher avançado, +4 no bloqueio, com tracking melhor se atrasado.",
+    "beat": ""
+   },
+   {
+    "raw": "d+2",
+    "cmds": [
+     "d+2"
+    ],
+    "why": "Low rápido que dá high crush, tracking incrível; -13 no bloqueio e dá grande vantagem em CH.",
+    "beat": "Não é plus no hit; toma o teu turno."
+   },
+   {
+    "raw": "Fc Df+1,4",
+    "cmds": [
+     "FC.df+1,4"
+    ],
+    "why": "Low forte do FC, +7, muito alcance e dá acesso a SNK.",
+    "beat": ""
+   },
+   {
+    "raw": "b+2",
+    "cmds": [
+     "b+2"
+    ],
+    "why": "Mid rápido e seguro (-3) que o deixa agachado; +8 no hit com mix a seguir.",
+    "beat": ""
+   },
+   {
+    "raw": "SNK 4 (Qcf+4)",
+    "cmds": [
+     "SNK.4"
+    ],
+    "why": "Heat engager avançado e longo, +7 no bloqueio e +8 no hit, deixa-o agachado.",
+    "beat": ""
+   },
+   {
+    "raw": "B+1+2",
+    "cmds": [
+     "b+1+2"
+    ],
+    "why": "Mid único mais forte dele; +6 no bloqueio e dá throw agachado garantido no hit.",
+    "beat": ""
+   },
+   {
+    "raw": "Db+3+4",
+    "cmds": [
+     "db+3+4"
+    ],
+    "why": "Low em pé arriscado e de muito dano; -31 no bloqueio e +3 no hit.",
+    "beat": "Launch punish se bloquear."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "Df+1,4",
+    "cmds": [
+     "df+1,4"
+    ],
+    "how": "O 2.º hit pode ser baixado; a string é garantida em CH mas não se confirma."
+   },
+   {
+    "raw": "B+4,2,1",
+    "cmds": [
+     "b+4,2,1"
+    ],
+    "how": "O 3.º hit é high e pode ser baixado, mas é +1 no bloqueio e ele pode fazer frame trap com 1,2,1."
+   },
+   {
+    "raw": "F+3,1+2",
+    "cmds": [
+     "f+3,1+2"
+    ],
+    "how": "Podes interromper o 2.º hit com golpe até i10."
+   },
+   {
+    "raw": "B+4,2,1+2",
+    "cmds": [
+     "b+4,2,1+2"
+    ],
+    "how": "Placagem: dá sidestep para a direita (na maioria dos casos), ou interrompe; fora de heat smash."
+   },
+   {
+    "raw": "B+4,3",
+    "cmds": [
+     "b+4,3"
+    ],
+    "how": "Muito rápido com wallsplat; vale a pena baixar, porque recebes launch."
+   },
+   {
+    "raw": "2,1,3",
+    "cmds": [
+     "2,1,3"
+    ],
+    "how": "Pode baixar as duas extensões do 2,1."
+   },
+   {
+    "raw": "4,4",
+    "cmds": [
+     "4,4"
+    ],
+    "how": "Usado para forçar mix; dá sidestep à direita ou jab flutua."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "F+2,4",
+    "cmds": [
+     "f+2,4"
+    ],
+    "how": "O 2.º hit é CH launcher seguro e atrasável."
+   },
+   {
+    "raw": "B+4,2,1",
+    "cmds": [
+     "b+4,2,1"
+    ],
+    "how": "O último hit é duckável, mas +1 no bloqueio e atrasável; ele pesca 1,2,1."
+   },
+   {
+    "raw": "1",
+    "cmds": [
+     "1",
+     "1,2,1"
+    ],
+    "how": "1 seguido de 1,2,1 é frame trap comum."
+   },
+   {
+    "raw": "d+2",
+    "cmds": [
+     "d+2"
+    ],
+    "how": "Não é plus no hit; se vires que ele ataca, toma o teu turno."
+   },
+   {
+    "raw": "4,4",
+    "cmds": [
+     "4,4"
+    ],
+    "how": "i12 high-high que o deixa +5 agachado; dá sidestep à direita ou jab para interromper."
+   }
+  ],
+  "counter": [
+   "Sidestep à direita é geralmente bom: é o lado fraco dele.",
+   "Fica calmo: o plano dele é dano de pokes, não matar em duas interações.",
+   "Repara nos WR+2: usa golpes para os atrair quando estás muito minus.",
+   "Se df+1 te prende, vê se a tua personagem consegue dar step depois de wr+2.",
+   "Tracking inconsistente e hitboxes irregulares contra personagens evasivas."
+  ]
+ },
+ "heihachi": {
+  "top": [
+   {
+    "raw": "1 (and extensions)",
+    "cmds": [
+     "1",
+     "1,1,2",
+     "1,b+2",
+     "1,b+2,2",
+     "1,b+2,4",
+     "1,2,4"
+    ],
+    "why": "Jab com 1,1,2 confirmável com wallsplat; 1,b+2 é -2 e passa para FUJ; 1,b+2,4 é +5; 1,2,4 carregado é +6.",
+    "beat": "1,2,4: o 3.º hit pode ser baixado."
+   },
+   {
+    "raw": "df1 (and extensions)",
+    "cmds": [
+     "df+1",
+     "df+1,1",
+     "df+1,2"
+    ],
+    "why": "Poke -5 com df+1,1 (-2) e df+1,2 mid que carregado a meio passa de -13 para -9, e carregado inteiro é +2.",
+    "beat": "O 2.º hit de df+1,1 pode ser baixado e castigado."
+   },
+   {
+    "raw": "f,n,d,df:2",
+    "cmds": [
+     "f,n,d,df+2"
+    ],
+    "why": "EWGF: whiff punisher e ferramenta de pressão, +5, launcher excelente mas exige execução.",
+    "beat": "É high: baixar (fuzzy duck) em neutro."
+   },
+   {
+    "raw": "b4",
+    "cmds": [
+     "b+4"
+    ],
+    "why": "Melhor CH launcher dele: i18, tracking total à esquerda e pushback; wallsplat contra parede à direita.",
+    "beat": "Dá sidestep para a direita."
+   },
+   {
+    "raw": "f4",
+    "cmds": [
+     "f+4"
+    ],
+    "why": "Mid +4 com muita utilidade: frame trap e transição para FUJ; +15 no hit se agacharem.",
+    "beat": ""
+   },
+   {
+    "raw": "b3",
+    "cmds": [
+     "b+3"
+    ],
+    "why": "Homing rápido: b+3,2 high -1 (+15 no hit) e b+3,3 mid -12 (knockdown).",
+    "beat": "O 2.º hit de b+3,2 pode ser baixado; castiga b+3,3 com i12."
+   },
+   {
+    "raw": "f,n,d,df+4",
+    "cmds": [
+     "f,n,d,df+4"
+    ],
+    "why": "Hellsweep: o 1.º hit é +8 e dá mix com f,n,d,df+4,n+4,4 ou f,n,d,df+4,4 (-10) que lança.",
+    "beat": "O primeiro hit é low -23; castiga."
+   },
+   {
+    "raw": "FUJ.2",
+    "cmds": [
+     "FUJ.2"
+    ],
+    "why": "Mid launcher da stance a apenas -10, high crush.",
+    "beat": "Dá sidestep à direita."
+   },
+   {
+    "raw": "f3",
+    "cmds": [
+     "f+3"
+    ],
+    "why": "Knee mid de longo alcance que passa para stance e garante FUJ.1,1; -5 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "ff1+2",
+    "cmds": [
+     "f,F+1+2"
+    ],
+    "why": "Heat engager mid avançado, seguro (-8) com pushback; apanha sidestep à direita.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "Df+1,1",
+    "cmds": [
+     "df+1,1"
+    ],
+    "how": "Baixa o 2.º hit e lança."
+   },
+   {
+    "raw": "Df+1:2*",
+    "cmds": [
+     "df+1,2"
+    ],
+    "how": "Quando carrega faísca azul ou dourada, sidestep à direita e lança."
+   },
+   {
+    "raw": "FUJ.2",
+    "cmds": [
+     "FUJ.2"
+    ],
+    "how": "Sidestep à direita ganha mesmo com ele plus."
+   },
+   {
+    "raw": "1,b2,4",
+    "cmds": [
+     "1,b+2,4"
+    ],
+    "how": "Podes flutuar com um jab; não dá para dar sidestep de forma consistente."
+   },
+   {
+    "raw": "Ws+4,4",
+    "cmds": [
+     "ws+4,4"
+    ],
+    "how": "Launch punish mesmo que ele entre em stance (-15)."
+   },
+   {
+    "raw": "B+4",
+    "cmds": [
+     "b+4"
+    ],
+    "how": "Tracking à esquerda; sidestep à direita quando o prevês."
+   },
+   {
+    "raw": "B+3,2",
+    "cmds": [
+     "b+3,2"
+    ],
+    "how": "O 2.º hit pode ser baixado; ele pode fazer b+3,3 que te deixa agachado; castiga com i12."
+   },
+   {
+    "raw": "1,2,4",
+    "cmds": [
+     "1,2,4"
+    ],
+    "how": "O 3.º hit pode ser baixado; carregado é +6 se não baixares."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "df+4,2",
+    "cmds": [
+     "df+4,2"
+    ],
+    "how": "String atrasável; o 2.º hit lança em CH se carregares botões."
+   },
+   {
+    "raw": "df+1,1",
+    "cmds": [
+     "df+1,1"
+    ],
+    "how": "-2 no bloqueio: bloqueia e respeita; b1+2 como opção de parry."
+   },
+   {
+    "raw": "1,b2,4",
+    "cmds": [
+     "1,b+2,4"
+    ],
+    "how": "Podes flutuar com jab; é +5 e spammável por isso."
+   },
+   {
+    "raw": "Ws2",
+    "cmds": [
+     "ws2"
+    ],
+    "how": "Mid evasivo do agachar; surpreende depois de o pores agachado."
+   },
+   {
+    "raw": "F,n,d,df+4",
+    "cmds": [
+     "f,n,d,df+4"
+    ],
+    "how": "O primeiro hit é +8; quem pressiona é apanhado por b4."
+   }
+  ],
+  "counter": [
+   "Dá sidestep para a direita: b4 e FUJ.2 apanham a esquerda.",
+   "Deixa-o arriscar: os lows dele são castigáveis (db2, hellsweep, FC.df+4).",
+   "Atrai o Warrior Instinct (o ativar atinge low) com hop kick ou golpe baixo; com o install ele tem launcher i12.",
+   "Contra RAI.1 e RAI.2 usa parry se tiveres, fora do install.",
+   "Fuzzy duck em neutro contra spam de EWGF."
+  ]
+ },
+ "jun": {
+  "top": [
+   {
+    "raw": "df+3",
+    "cmds": [
+     "df+3"
+    ],
+    "why": "Ferramenta chave de neutro e controlo de espaço; -8 no bloqueio, knockdown no hit e wallsplat a curta distância, com hitbox baixa.",
+    "beat": ""
+   },
+   {
+    "raw": "D3+4",
+    "cmds": [
+     "d+3+4"
+    ],
+    "why": "Cancan: i14 low/high de 2 hits, aéreo (não leva low parry), melhor CH tool dela.",
+    "beat": "Não faças low parry nem guarda neutra: carrega só em baixo ou db; há 9 frames entre hits; dá sidestep para os dois lados."
+   },
+   {
+    "raw": "WS2 | WS2,1",
+    "cmds": [
+     "ws2",
+     "ws2,1"
+    ],
+    "why": "Mid i13 do agachar com bom tracking, -8 no bloqueio e CH launcher.",
+    "beat": ""
+   },
+   {
+    "raw": "b+2 | b+2,2 | b+2,1,2 | b+2,1,1 | b+2,1,4",
+    "cmds": [
+     "b+2",
+     "b+2,2",
+     "b+2,1,2",
+     "b+2,1,1",
+     "b+2,1,4"
+    ],
+    "why": "Mid-check dela com ótimo alcance e tracking; b+2 e b+2,2 são -9 no bloqueio e +2/+3 no hit.",
+    "beat": "Bloqueia (sempre -8/-9) ou baixa o b+2,1."
+   },
+   {
+    "raw": "SS 4",
+    "cmds": [
+     "SS.4"
+    ],
+    "why": "Pressão a partir de sidestep: i18, +6 no bloqueio, heat engager.",
+    "beat": "Linear: dá sidestep ou castiga o loop."
+   },
+   {
+    "raw": "FF1+2",
+    "cmds": [
+     "f,F+1+2"
+    ],
+    "why": "Mid avançado de pressão: +6 no bloqueio (+9 se for para stance), bom tracking; custa vida a ela e ao oponente.",
+    "beat": ""
+   },
+   {
+    "raw": "F2, 1+2",
+    "cmds": [
+     "f+2",
+     "f+2,1+2"
+    ],
+    "why": "Whiff punisher Kazama: i17, -18 no bloqueio mas muito recompensador; em heat vira -9.",
+    "beat": ""
+   },
+   {
+    "raw": "FC DF2",
+    "cmds": [
+     "FC.df+2"
+    ],
+    "why": "Low i16 com tracking para ambos os lados, -11 no bloqueio e dá WS3 garantido em CH.",
+    "beat": ""
+   },
+   {
+    "raw": "UF1 | FC DF1",
+    "cmds": [
+     "uf+1",
+     "FC.df+1"
+    ],
+    "why": "Punishers i10 que dão knockdown; UF1 é -14 e FC DF1 é -19, ambos gastam vida.",
+    "beat": "Se bloqueados, castiga."
+   },
+   {
+    "raw": "1,2,2",
+    "cmds": [
+     "1,2,2"
+    ],
+    "why": "Jab string i10 confirmável no hit: +11 e acesso à stance IZUMO; cura-a.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "B3",
+    "cmds": [
+     "b+3"
+    ],
+    "how": "Launcher de keepout muito castigável no bloqueio (-18/-19); usa o teu castigo de alcance."
+   },
+   {
+    "raw": "D3+4",
+    "cmds": [
+     "d+3+4"
+    ],
+    "how": "Dá sidestep para os dois lados; se só o 1.º hit bate, ela fica -14 e castiga."
+   },
+   {
+    "raw": "1+4, 3, (4) (1)",
+    "cmds": [
+     "1+4,3,4,1"
+    ],
+    "how": "Mix baixo/mid lento; o low é i25 e o mid i33; baixa primeiro e reage."
+   },
+   {
+    "raw": "DF3+4 (4) (1)",
+    "cmds": [
+     "df+3+4"
+    ],
+    "how": "A mesma string mix, i24 de arranque, muito visível; reage."
+   },
+   {
+    "raw": "WS1,4 (1+2) (2)",
+    "cmds": [
+     "ws1,4"
+    ],
+    "how": "Mix low/mid não reativo; o low é 0 no hit e fraco, o mid é -20 e o low -16 no bloqueio, ambos castigáveis."
+   },
+   {
+    "raw": "F2+3",
+    "cmds": [
+     "f+2+3"
+    ],
+    "how": "Sebaki high lento (i28~29): baixa e castiga."
+   },
+   {
+    "raw": "FF3 3+4",
+    "cmds": [
+     "f,F+3,3+4"
+    ],
+    "how": "Dá sidestep à direita entre os dois hits; melhor que flutuar."
+   },
+   {
+    "raw": "B2,2 and B2,1",
+    "cmds": [
+     "b+2,2",
+     "b+2,1"
+    ],
+    "how": "Bloqueia (-8/-9) ou baixa o b+2,1; b+2,2 empurra-te."
+   },
+   {
+    "raw": "SS4 loops",
+    "cmds": [
+     "SS.4"
+    ],
+    "how": "É linear para os dois lados: dá sidestep ou anda para o lado e castiga."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "1+4, 3, 4",
+    "cmds": [
+     "1+4,3,4"
+    ],
+    "how": "Low, high, mid, low; há grande diferença de velocidade; reage ao final, o low é a opção mais comum."
+   },
+   {
+    "raw": "FF3 3+4",
+    "cmds": [
+     "f,F+3,3+4"
+    ],
+    "how": "Homing mid -9; flutua com golpe até i12 ou anda para a direita."
+   },
+   {
+    "raw": "DB4 (4,4) (1+4 etc)",
+    "cmds": [
+     "db+4",
+     "db+4,4",
+     "db+4,1+4"
+    ],
+    "how": "Só o primeiro db+4 é castigável; as extensões são seguras; faz low parry para castigar."
+   },
+   {
+    "raw": "F2+3",
+    "cmds": [
+     "f+2+3"
+    ],
+    "how": "Sebaki em i29: reage, baixa e castiga."
+   },
+   {
+    "raw": "B1+3",
+    "cmds": [
+     "b+1+3"
+    ],
+    "how": "Reversal: espera e castiga; throw também a pune."
+   },
+   {
+    "raw": "MIA 2",
+    "cmds": [
+     "MIA.2"
+    ],
+    "how": "-20 no bloqueio e linear: dá step ou bloqueia e castiga; quase todos os rage arts castigam."
+   }
+  ],
+  "counter": [
+   "Joga pacientemente e defende: ela tem dificuldade em abrir defesas.",
+   "Cuidado com o tracking: tem 10 homings; perto do muro dá passos pequenos por causa do df+3.",
+   "Em heat o launcher confirmável dela tem pouco tracking para SSL.",
+   "Não faças low parry nem fiques sem bloquear vs Cancan (D3+4): carrega d ou db.",
+   "Movimento e keepout rápido são o grande contra-jogo dela."
+  ]
+ },
+ "lars": {
+  "top": [
+   {
+    "raw": "1 (and extensions)",
+    "cmds": [
+     "1",
+     "1,4",
+     "1,1,1"
+    ],
+    "why": "Jab longo; 1,4 low +1 e 1,1,1 heat engager com wallsplat, melhor 10f dele.",
+    "beat": ""
+   },
+   {
+    "raw": "DF+1 (and extensions)",
+    "cmds": [
+     "df+1",
+     "df+1,1",
+     "df+1,3",
+     "df+1,1,3"
+    ],
+    "why": "Mid i13, -3, ótimo contra high armor; df+1,1 é mid-high e df+1,3 mid-mid que apanha quem baixa.",
+    "beat": "O 2.º hit de df+1,1 pode ser baixado."
+   },
+   {
+    "raw": "DF+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Mid i14 que transita automaticamente para SEN; +9 com a transição, ou +1 sem.",
+    "beat": ""
+   },
+   {
+    "raw": "2,1",
+    "cmds": [
+     "2,1"
+    ],
+    "why": "Punish i10 que transita para LEN com +8; -6 no bloqueio.",
+    "beat": "Sidestep à direita ou flutua."
+   },
+   {
+    "raw": "B1",
+    "cmds": [
+     "b+1"
+    ],
+    "why": "Melhor homing dele, i15, -9, com knockdown e wallsplat em CH.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f,f+1",
+    "cmds": [
+     "f,F,F+1"
+    ],
+    "why": "Corrida longa com ótimo tracking que transita para SEN; +4 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "B4,1+2",
+    "cmds": [
+     "b+4,1+2"
+    ],
+    "why": "Throw de joelho seguro i15; bom contra parries.",
+    "beat": ""
+   },
+   {
+    "raw": "3+4",
+    "cmds": [
+     "3+4"
+    ],
+    "why": "Heat engager linear de longo alcance, i17, -8, ótimo contra golpes minus mas seguros.",
+    "beat": ""
+   },
+   {
+    "raw": "SEN 2",
+    "cmds": [
+     "SEN.2"
+    ],
+    "why": "Melhor low da stance: -12, +6 no hit e tornado em CH.",
+    "beat": ""
+   },
+   {
+    "raw": "DEN 1",
+    "cmds": [
+     "DEN.1"
+    ],
+    "why": "Jab de longo alcance da stance: +1 no bloqueio e +8 no hit.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "DB1,3",
+    "cmds": [
+     "db+1,3"
+    ],
+    "how": "Bloqueia o 1.º hit e o 2.º falha automaticamente (-12): lança."
+   },
+   {
+    "raw": "DB+4",
+    "cmds": [
+     "db+4"
+    ],
+    "how": "Low launch punishable (-26) que leva a muita pressão dele."
+   },
+   {
+    "raw": "DF3,3",
+    "cmds": [
+     "df+3,3"
+    ],
+    "how": "Não pode ser interrompido e é -15: espera e lança; ele não bloqueia em DEN."
+   },
+   {
+    "raw": "1,4",
+    "cmds": [
+     "1,4"
+    ],
+    "how": "Podes bloquear o 2.º hit mesmo que o jab bata; low parry se o jab foi bloqueado (-12)."
+   },
+   {
+    "raw": "B2,1",
+    "cmds": [
+     "b+2,1"
+    ],
+    "how": "String CH launcher atrasável; flash duck e lança o high de B2,3."
+   },
+   {
+    "raw": "DB1+2",
+    "cmds": [
+     "db+1+2"
+    ],
+    "how": "Backswing a -13 que pode transitar para DEN; lança se esperares."
+   },
+   {
+    "raw": "DB2,3",
+    "cmds": [
+     "db+2,3"
+    ],
+    "how": "Mid com chute carregável (-13); usa um jab para parar a carga."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "DEN 3",
+    "cmds": [
+     "DEN.3"
+    ],
+    "how": "Mid de longa distância, +5 para mix de SEN."
+   },
+   {
+    "raw": "DF+1, 1 | df+1,3 | df+1,1,3",
+    "cmds": [
+     "df+1,1",
+     "df+1,3",
+     "df+1,1,3"
+    ],
+    "how": "O 2.º hit de df+1,1 pode ser baixado; df+1,3 (-12) pune quem baixa."
+   },
+   {
+    "raw": "SEN 3+4",
+    "cmds": [
+     "SEN.3+4"
+    ],
+    "how": "0 no bloqueio mas deixa-o agachado; sidestep, bloqueia ou usa FC rápido."
+   },
+   {
+    "raw": "2,1",
+    "cmds": [
+     "2,1"
+    ],
+    "how": "-8 no bloqueio; flutua ou sidestep à direita para anular o mix."
+   },
+   {
+    "raw": "DB4",
+    "cmds": [
+     "db+4"
+    ],
+    "how": "Low i20, +5 no hit; bloqueado dá o teu melhor WS launcher; se bater não carregues botões."
+   }
+  ],
+  "counter": [
+   "Dá sidestep à direita: é o lado fraco e ele é linear.",
+   "Aprende os golpes que vão para SEN: em SEN não há mix real; sidestep à esquerda e baixa, ou lança.",
+   "Bloqueia os lows: bons no hit mas perigosos para ele no bloqueio (DB4, FF4,3, DB1,3).",
+   "Não fiques parado: ele atropela jogadores passivos.",
+   "Tem um sidestep muito fraco."
+  ]
+ },
+ "leroy": {
+  "top": [
+   {
+    "raw": "2,1",
+    "cmds": [
+     "2,1",
+     "2,1,2",
+     "2,1,2,1"
+    ],
+    "why": "String jab i12 que apanha sidestep para os dois lados; o último hit é CH launcher e -13 no bloqueio.",
+    "beat": "Perde para SWL; o 3.º hit pode ser baixado."
+   },
+   {
+    "raw": "B1+2",
+    "cmds": [
+     "b+1+2"
+    ],
+    "why": "Único mid em pé i12 CH launcher do jogo; -10 no bloqueio, +14 em CH.",
+    "beat": ""
+   },
+   {
+    "raw": "Db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "why": "Low i20 high crush com bom alcance; +5 no hit, +14 em CH, abre mix de stance.",
+    "beat": "Se bloqueado, tenta agarrar."
+   },
+   {
+    "raw": "F3,1+2,4",
+    "cmds": [
+     "f+3,1+2,4"
+    ],
+    "why": "Melhor mid CH i14, 51 de dano em CH; f+3,1+2 faz jail e é -8; bom contra parries por ser joelho.",
+    "beat": ""
+   },
+   {
+    "raw": "HRM 1+2",
+    "cmds": [
+     "HRM.1+2"
+    ],
+    "why": "Mid forte da stance, -2 no bloqueio, heat engager rápido com wallsplat.",
+    "beat": ""
+   },
+   {
+    "raw": "3 | 3,3",
+    "cmds": [
+     "3",
+     "3,3"
+    ],
+    "why": "Mid com tracking forte para o lado forte dele e extensão com CH própria; -8.",
+    "beat": ""
+   },
+   {
+    "raw": "F2 | F2,3",
+    "cmds": [
+     "f+2",
+     "f+2,3"
+    ],
+    "why": "High e string que protege o movimento do oponente; f+2,3 é -10 mas dá +14 em CH.",
+    "beat": "Baixa o 3.º hit."
+   },
+   {
+    "raw": "D1+2",
+    "cmds": [
+     "d+1+2"
+    ],
+    "why": "Mid contra movimento para o lado fraco; heat engager, +7 no hit e força agachar.",
+    "beat": ""
+   },
+   {
+    "raw": "B+2",
+    "cmds": [
+     "b+2"
+    ],
+    "why": "Parry de socos, pontapés, joelhos e armas, com seguimento próprio.",
+    "beat": ""
+   },
+   {
+    "raw": "SS4",
+    "cmds": [
+     "SS.4"
+    ],
+    "why": "Low seguro (-12), +4 no hit e +14 em CH, 17 de dano.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "2,1,2",
+    "cmds": [
+     "2,1,2"
+    ],
+    "how": "O 3.º hit pode ser baixado; o 4.º é CH launcher mas -13 no bloqueio."
+   },
+   {
+    "raw": "Df1,1+2",
+    "cmds": [
+     "df+1,1+2"
+    ],
+    "how": "O 2.º hit pode ser baixado; o reward é geralmente baixo."
+   },
+   {
+    "raw": "D3,2",
+    "cmds": [
+     "d+3,2"
+    ],
+    "how": "Bloqueia d3 e continua baixado para evitar o high e lançar; se o high for bloqueado ele fica -3 mas seguro."
+   },
+   {
+    "raw": "Db1,3",
+    "cmds": [
+     "db+1,3"
+    ],
+    "how": "O 3 pode ser baixado e punido com launcher; é a única extensão segura."
+   },
+   {
+    "raw": "F4,4",
+    "cmds": [
+     "f+4,4"
+    ],
+    "how": "Se fizer a string completa, baixa e lança."
+   },
+   {
+    "raw": "HRM 1,2",
+    "cmds": [
+     "HRM.1,2"
+    ],
+    "how": "O 1.º hit é sabaki; o high final é seguro e CH launcher; down jab seleciona a opção."
+   },
+   {
+    "raw": "HRM 3,4",
+    "cmds": [
+     "HRM.3,4"
+    ],
+    "how": "Bloqueia o low, volta a estar em pé e bloqueia o mid (-15)."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "F2,3,4",
+    "cmds": [
+     "f+2,3,4"
+    ],
+    "how": "Atrasável em todas as extensões; bloqueia e castiga com i10-i11."
+   },
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "how": "Punish mix; depois de bloquear tenta agarrar para o impedir de continuar."
+   },
+   {
+    "raw": "1+2",
+    "cmds": [
+     "1+2"
+    ],
+    "how": "Fluxo comum 1+2 para b1+2; é só -2, fica paciente."
+   }
+  ],
+  "counter": [
+   "Sidestep ou sidewalk à esquerda é o principal contra-jogo.",
+   "Joga paciente: parries e sabakis dele têm risco e má recuperação em whiff.",
+   "SSR duck/low parry contra HRM com +5 ou menos; só HRM 4 o impede.",
+   "O mix dele contra quem não ataca é fraco."
+  ]
+ },
+ "nina": {
+  "top": [
+   {
+    "raw": "ss1",
+    "cmds": [
+     "ss1"
+    ],
+    "why": "Melhor move dela: abre pressão com plus; segurando frente é +10, ou cancela para sidestep com +6 no bloqueio.",
+    "beat": "Não mashes: tem muitos CH launchers; faz backdash para evitar o loop. -10 no bloqueio."
+   },
+   {
+    "raw": "df1,2",
+    "cmds": [
+     "df+1,2"
+    ],
+    "why": "Mid i13 com extensão high que faz jail; os extensores 4 (CH launch) ou 1+2 (-14) podem ser atrasados.",
+    "beat": "Crouch jab bate tudo exceto a extensão mid -14."
+   },
+   {
+    "raw": "b2,2,2",
+    "cmds": [
+     "b+2,2,2"
+    ],
+    "why": "String homing high i12 com jail nos 2 primeiros hits; o último é atrasável e dá +14 em CH.",
+    "beat": "O último hit não faz jail: fuzzy duck e castiga."
+   },
+   {
+    "raw": "1,2",
+    "cmds": [
+     "1,2"
+    ],
+    "why": "Jab i10 com extensão 4 (CH launch) e 1+2 (wallsplat); a extensão 4 só se evita baixando.",
+    "beat": ""
+   },
+   {
+    "raw": "df2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Mid launcher i15 seguro (-7) que não lança agachados; tem pouco tracking.",
+    "beat": ""
+   },
+   {
+    "raw": "F3+4",
+    "cmds": [
+     "f+3+4"
+    ],
+    "why": "Joelho mid i14 não parryável; f+3+4,1 é heat engager -14 e f+3+4,2 guns seguro.",
+    "beat": ""
+   },
+   {
+    "raw": "db3",
+    "cmds": [
+     "db+3"
+    ],
+    "why": "Low poke em pé i20, +4 no hit, -13 no bloqueio; knockdown em CH.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f,f+1+2 | qcf+1+2",
+    "cmds": [
+     "f,F,F+1+2",
+     "qcf+1+2"
+    ],
+    "why": "Heat engager corrido, +4 no bloqueio; qcf+1+2 permite manter plus a partir de ss1.",
+    "beat": "É muito linear e flutua por ficar no ar."
+   },
+   {
+    "raw": "qcf1",
+    "cmds": [
+     "qcf+1"
+    ],
+    "why": "High i14 CH launcher, +1 no bloqueio, com bom alcance.",
+    "beat": ""
+   },
+   {
+    "raw": "qcf2",
+    "cmds": [
+     "qcf+2"
+    ],
+    "why": "Heat engager mid seguro (-8) com wallsplat, tracking para o lado fraco dela; atinge no chão.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "d4,1",
+    "cmds": [
+     "d+4,1"
+    ],
+    "how": "Muito importante castigar: pode cancelar para sidestep; usa launcher i15 em pé rápido ou i13/i11."
+   },
+   {
+    "raw": "ub1",
+    "cmds": [
+     "uf+b+1"
+    ],
+    "how": "Mid launcher evasivo (-16): castiga com launcher."
+   },
+   {
+    "raw": "b2,2,2",
+    "cmds": [
+     "b+2,2,2"
+    ],
+    "how": "O último hit não faz jail; fuzzy duck e castiga."
+   },
+   {
+    "raw": "2,3",
+    "cmds": [
+     "2,3"
+    ],
+    "how": "A opção mais rápida dela, -13; castiga."
+   },
+   {
+    "raw": "4,4",
+    "cmds": [
+     "4,4"
+    ],
+    "how": "O 2.º hit é high sem jail: baixa e lança; o mid 4,3 pode ser guardado em fuzzy."
+   },
+   {
+    "raw": "qcf3",
+    "cmds": [
+     "qcf+3"
+    ],
+    "how": "Até -20, mas bem espaçado deixa de ser launch punishable; castiga conforme a distância."
+   },
+   {
+    "raw": "f2,1,3",
+    "cmds": [
+     "f+2,1,3"
+    ],
+    "how": "f2,1 é -13; segue com follow-up high seguro e mid -15."
+   },
+   {
+    "raw": "db4,3 | d3,4,3",
+    "cmds": [
+     "db+4,3",
+     "d+3,4,3"
+    ],
+    "how": "Db4,3 é -12; em d3,4,3 baixa o 2.º hit e lança ou dá parry ao último."
+   },
+   {
+    "raw": "F1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "how": "Power crush i17 com -14 no bloqueio e muito alcance; alguns personagens lançam."
+   },
+   {
+    "raw": "ss2",
+    "cmds": [
+     "ss2"
+    ],
+    "how": "Launcher mais rápido dela, -14 no bloqueio; também é evasivo contra golpes lineares como crouch jab."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "d3,4,3 | d3,2",
+    "cmds": [
+     "d+3,4,3",
+     "d+3,2"
+    ],
+    "how": "Low-high-mid natural em CH; d3,2 é +11 e dá db1+2 garantido."
+   },
+   {
+    "raw": "d2,2",
+    "cmds": [
+     "d+2,2"
+    ],
+    "how": "Low mid -12; o 2.º hit é CH launcher, bom para fechar rondas."
+   },
+   {
+    "raw": "uf4,3,4",
+    "cmds": [
+     "uf+4,3,4"
+    ],
+    "how": "High-low-high que pode cancelar para sidestep; knowledge check contra jogadores fracos."
+   },
+   {
+    "raw": "ss4 frames on hit",
+    "cmds": [
+     "ss4"
+    ],
+    "how": "ss4 é +6 no hit; df2 depois é frame trap."
+   },
+   {
+    "raw": "df3,2",
+    "cmds": [
+     "df+3,2"
+    ],
+    "how": "Mid-high confirmável, +1 no bloqueio, com backsway e ws2 como frame trap."
+   },
+   {
+    "raw": "ss1",
+    "cmds": [
+     "ss1"
+    ],
+    "how": "Usa muito para apanhar CH launchers em quem mashea; ss1~qcf1 funciona."
+   },
+   {
+    "raw": "f3",
+    "cmds": [
+     "f+3"
+    ],
+    "how": "High-high i14 CH launcher, +3 no bloqueio e com bom tracking; os highs não fazem jail, pode ser baixado."
+   }
+  ],
+  "counter": [
+   "Crouch jab depois de df1,2: bate tudo exceto a extensão mid -14.",
+   "Cuidado com FC.df+4 sempre que ela fica agachada.",
+   "Não mashes ss1: é +10; faz backdash para evitar o loop.",
+   "Mantém-na longe: ela é forte a alcance 0; atenção ao slide qcf3 e f4,2 em neutro.",
+   "Dá step à direita; se ela tem heat, dá step à esquerda (heat smash e qcf2 seguem à direita)."
+  ]
+ },
+ "shaheen": {
+  "top": [
+   {
+    "raw": "1,2",
+    "cmds": [
+     "1,2",
+     "1,2,3"
+    ],
+    "why": "Jab com tracking excelente no 2.º hit e 3 extensões, todas confirmáveis em CH; o último hit é atrasável.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1"
+    ],
+    "why": "Mid check dele, -1 no bloqueio, com tracking para o lado fraco dele.",
+    "beat": "É -1: tens de adivinhar entre sidestep, jab ou df1 repetido."
+   },
+   {
+    "raw": "SS. 1+2",
+    "cmds": [
+     "SS.1+2"
+    ],
+    "why": "Abre a ofensiva dele; i19, +3 no bloqueio, evasivo contra highs e re-alinha o eixo.",
+    "beat": "Faz backdash em vez de mashar."
+   },
+   {
+    "raw": "D+1",
+    "cmds": [
+     "d+1"
+    ],
+    "why": "Melhor low dele: i20, +4, deixa-o agachado com acesso ao mix FC; +28 em CH.",
+    "beat": ""
+   },
+   {
+    "raw": "df+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Mid launcher i15 seguro e CH launcher principal dele; não lança agachados.",
+    "beat": ""
+   },
+   {
+    "raw": "b+3+4",
+    "cmds": [
+     "b+3+4"
+    ],
+    "why": "Power crush high i16 seguro (-9) com wallsplat, ótimo keepout.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f,F+2",
+    "cmds": [
+     "f,F,F+2"
+    ],
+    "why": "Mid +5 enquanto corre, com wallsplat e chip; semi-evasivo.",
+    "beat": ""
+   },
+   {
+    "raw": "FC.df+4",
+    "cmds": [
+     "FC.df+4"
+    ],
+    "why": "Low com ótimo tracking e extensão FC.df+4,1 que passa para SNK; -14 no bloqueio.",
+    "beat": "Com a extensão, baixa o 2.º hit e lança."
+   },
+   {
+    "raw": "SNK.1+2",
+    "cmds": [
+     "SNK.1+2"
+    ],
+    "why": "Melhor golpe em SNK; heat engager mid +4 que o deixa agachado.",
+    "beat": "Sidestep à direita ou SSR duck; perde para ws1."
+   },
+   {
+    "raw": "DF3+4",
+    "cmds": [
+     "df+3+4"
+    ],
+    "why": "SNK manual: permite ligar slide e mix de SNK.1+2, slide ou uf+1.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "f+2,4,4",
+    "cmds": [
+     "f+2,4,4"
+    ],
+    "how": "Low parry no 2.º hit para anular tudo, ou baixa o 2.º e fica baixo para o 3.º."
+   },
+   {
+    "raw": "d+3 (snk) | FC.df4 (snk) | H.f1+2",
+    "cmds": [
+     "d+3",
+     "FC.df+4",
+     "H.f+1+2"
+    ],
+    "how": "Low jab no hit bate tudo menos SNK 3; alguns personagens fazem SSR duck para bater tudo."
+   },
+   {
+    "raw": "SS.1+2",
+    "cmds": [
+     "SS.1+2"
+    ],
+    "how": "É +3: faz backdash em vez de pressionar; se vês jabs, parry depois também resulta."
+   },
+   {
+    "raw": "SNK.1+2",
+    "cmds": [
+     "SNK.1+2"
+    ],
+    "how": "Sidestep à direita; depois de bloquear SSR duck ou backdash e duck."
+   },
+   {
+    "raw": "FC.df+4,1",
+    "cmds": [
+     "FC.df+4,1"
+    ],
+    "how": "Mesmo no hit podes baixar o 2.º hit e lançar."
+   },
+   {
+    "raw": "Db+2,1",
+    "cmds": [
+     "db+2,1"
+    ],
+    "how": "Baixa o 2.º hit e lança (-11)."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "f+2,4,4",
+    "cmds": [
+     "f+2,4,4"
+    ],
+    "how": "High-low-low seguro; CH launch no 2.º hit atrasável; low parry no 2.º, duck no 3."
+   },
+   {
+    "raw": "2,1 > db+4",
+    "cmds": [
+     "2,1",
+     "db+4"
+    ],
+    "how": "Jab string que muitos jabam depois; db+4 é launcher que evade highs."
+   },
+   {
+    "raw": "db+2~df | df4,1~df",
+    "cmds": [
+     "db+2",
+     "df+4,1"
+    ],
+    "how": "Entram em SNK; se não interromperes, é mix grátis de SNK."
+   },
+   {
+    "raw": "SNK.df+1,2 > b3+4",
+    "cmds": [
+     "SNK.df+1,2",
+     "b+3+4"
+    ],
+    "how": "String de stance a -4 que remove vida cinzenta; baixa; b3+4 é power crush seguro."
+   },
+   {
+    "raw": "b3+4",
+    "cmds": [
+     "b+3+4"
+    ],
+    "how": "Power crush seguro com knockdown e wallsplat."
+   },
+   {
+    "raw": "df+4,3",
+    "cmds": [
+     "df+4,3"
+    ],
+    "how": "Wallsplat seguro perto do muro; b3+4 é o fluxo depois."
+   }
+  ],
+  "counter": [
+   "Low jab nas transições de stance: db+2, d+3, FC.df+4 e H.f1+2 para SNK são transições falsas no hit.",
+   "Cria espaço e usa keepout: ele é muito forte de perto; não o deixes agachar à tua frente.",
+   "Dá sidestep à direita: a maioria dos golpes dele falha, exceto df+1.",
+   "Aprende o teu combo de float contra o slide, para o desencorajar."
+  ]
+ },
+ "yoshimitsu": {
+  "top": [
+   {
+    "raw": "1,1",
+    "cmds": [
+     "1,1"
+    ],
+    "why": "Punisher i10; se bater no hit, b+1+2 entra de novo em NSS.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1"
+    ],
+    "why": "i13, -4, o df1 mais longo do jogo; liga com f,n,d,df+2 (CD 2) por passar por baixo de highs.",
+    "beat": ""
+   },
+   {
+    "raw": "3~4",
+    "cmds": [
+     "3,4"
+    ],
+    "why": "Keepout i17 que dá acesso a DGF; -6 no bloqueio.",
+    "beat": "Se entra em DGF, um jab castiga sempre; senão df1."
+   },
+   {
+    "raw": "SS 1",
+    "cmds": [
+     "SS.1"
+    ],
+    "why": "Sidestep rápido com bom alcance, CH launcher e evasivo contra highs.",
+    "beat": ""
+   },
+   {
+    "raw": "1+4",
+    "cmds": [
+     "1+4"
+    ],
+    "why": "Flash: panic tool i6 (i8 em heat/NSS), o golpe mais rápido do jogo; dano grande.",
+    "beat": "-20 no bloqueio."
+   },
+   {
+    "raw": "db+3,3,4",
+    "cmds": [
+     "db+3,3,4"
+    ],
+    "why": "String com muitas variações; db+3,3,4,b entra em NSS e fica -6.",
+    "beat": "Os lows fazem jail: usa um castigo rápido como WS4 para parar o mid final."
+   },
+   {
+    "raw": "3,1",
+    "cmds": [
+     "3,1"
+    ],
+    "why": "Whiff punisher i15 e heat engager; em heat vira launcher.",
+    "beat": "O último hit pode ser baixado."
+   },
+   {
+    "raw": "FC df+4",
+    "cmds": [
+     "FC.df+4"
+    ],
+    "why": "CH launcher de alcance enorme, plus no hit; -26 no bloqueio.",
+    "beat": "Launch punish."
+   },
+   {
+    "raw": "df+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Mid i15 com recuperação muito rápida em whiff, keepout.",
+    "beat": ""
+   },
+   {
+    "raw": "F1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "why": "i20 para heat/NSS; -7 no bloqueio em NSS, +5 em heat e launcher em heat; muito alcance e tracking.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "3~4",
+    "cmds": [
+     "3,4"
+    ],
+    "how": "Se entra em DGF, um jab castiga; senão é -6, usa df1 ou espera."
+   },
+   {
+    "raw": "f,f,f+3 | 3,1",
+    "cmds": [
+     "f,F,F+3",
+     "3,1"
+    ],
+    "how": "Podes jabar qualquer opção que não seja frame trap; o último hit de 3,1 pode ser baixado."
+   },
+   {
+    "raw": "NSS FC df+3",
+    "cmds": [
+     "NSS.FC.df+3"
+    ],
+    "how": "Hellsweep; sem mix real de mid; podes fuzzy quase todos os mids (-26)."
+   },
+   {
+    "raw": "NSS FC df+1,2",
+    "cmds": [
+     "NSS.FC.df+1,2"
+    ],
+    "how": "O 2.º hit dá wallsplat garantido: espera e castiga."
+   },
+   {
+    "raw": "FC df+1 (Unblockable)",
+    "cmds": [
+     "FC.df+1"
+    ],
+    "how": "Unblockable; no chão espera e castiga com getup kick ou launcher."
+   },
+   {
+    "raw": "db+4 | df+1 into CD 2",
+    "cmds": [
+     "db+4",
+     "df+1"
+    ],
+    "how": "Interrompe com mid, ou bloqueia e castiga com golpe i13 ou mais rápido (-12)."
+   },
+   {
+    "raw": "db+3,3,4",
+    "cmds": [
+     "db+3,3,4"
+    ],
+    "how": "Os lows fazem jail; mash um castigo rápido como WS4 para parar o chute mid."
+   },
+   {
+    "raw": "f,f+3 into KIN",
+    "cmds": [
+     "f,F+3"
+    ],
+    "how": "Um down jab i10 bate tudo menos o unblockable; no bloqueio SSR duck como option select."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "b+1,1,db+3,3",
+    "cmds": [
+     "b+1,1,db+3,3"
+    ],
+    "how": "String para fechar rondas; low e high no fim."
+   },
+   {
+    "raw": "df+1 > f,n,d,df+2 (CD 2)",
+    "cmds": [
+     "df+1",
+     "f,n,d,df+2"
+    ],
+    "how": "Passa por baixo de todos os highs com flashing steel."
+   },
+   {
+    "raw": "db4 > CD 2",
+    "cmds": [
+     "db+4",
+     "f,n,d,df+2"
+    ],
+    "how": "Passa por baixo de todos os highs com flashing steel; -12."
+   },
+   {
+    "raw": "b+1 > 1+4",
+    "cmds": [
+     "b+1",
+     "1+4"
+    ],
+    "how": "Se b1 é CH combo para flash; se carregares botões em bloqueio é frame trap."
+   }
+  ],
+  "counter": [
+   "Usa golpes que o flash não bate bem (ex. df3+4 de Lili) como leitura e para manter neutro.",
+   "Mantém homings ou throw para os manji spins.",
+   "Faz turtle mais do que ele: sem CH ou whiff punishers ele tem dificuldade em abrir.",
+   "Sidestep à esquerda: ele é fraco contra step quando não usa f+1+2 ou homing."
+  ]
+ },
+ "armor-king": {
+  "top": [
+   {
+    "raw": "df1 ( and extension )",
+    "cmds": [
+     "df+1",
+     "df+1,2"
+    ],
+    "why": "Mid de i13 com ótimas frames: -3 no bloqueio e +7 em hit. Dá acesso a CH e a mix-ups; a extensão df1,2 apanha quem se atrasa.",
+    "beat": "Podes baixar o 2.º golpe de df1,2 (é high) e castigar."
+   },
+   {
+    "raw": "df4",
+    "cmds": [
+     "df+4"
+    ],
+    "why": "Mid de i12 que empurra bastante, ótimo para manter distância. -4 no bloqueio, +7 em hit.",
+    "beat": "É linear: SSL/SSR resolve-o."
+   },
+   {
+    "raw": "ff,n,2",
+    "cmds": [
+     "f,F,n,2"
+    ],
+    "why": "Low evasivo que dá +10 em CH (+13 com stance). Essencial para ele entrar, mas é -13 no bloqueio.",
+    "beat": "Dá para dar SSR e castigar; é -13 e sem transição de stance no bloqueio. Low parry ou step antecipado funcionam."
+   },
+   {
+    "raw": "b4,1+2",
+    "cmds": [
+     "b+4,1+2"
+    ],
+    "why": "Mid seguro que castiga quem baixa para evitar o jogo de throws, forçando o adversário a adivinhar.",
+    "beat": ""
+   },
+   {
+    "raw": "df2",
+    "cmds": [
+     "df+2",
+     "df+2,1"
+    ],
+    "why": "Mid de i15 com CH launch; o 2.º golpe do df2,1 pode ir para stance e dá BAD1,2 em CH.",
+    "beat": "No df2,1 o 2.º golpe é high: baixa e castiga."
+   },
+   {
+    "raw": "ff4",
+    "cmds": [
+     "f,F+4"
+    ],
+    "why": "Mid de i14 que serve de heat engager; em heat com forward lança, ou dá +5 no bloqueio. Entra no mix-up da wave dash.",
+    "beat": ""
+   },
+   {
+    "raw": "ff2",
+    "cmds": [
+     "f,F+2"
+    ],
+    "why": "Mid que lança em CH sem ser heat engager; castiga quem tenta micro-baixar para fugir ao throw.",
+    "beat": ""
+   },
+   {
+    "raw": "F, HCF+1 (Double Arm Swing)",
+    "cmds": [
+     "F,HCF+1"
+    ],
+    "why": "Throw de i10 para sair de scrambles e ameaçar o wall; em heat torna-se homing. Dá 70 de dano no wall splat.",
+    "beat": "Quebra o throw (1 ou 2 consoante o caso) e fica atento perto do wall."
+   },
+   {
+    "raw": "db,n,f+2+4 (Tombstone)",
+    "cmds": [
+     "db,n,f+2+4"
+    ],
+    "why": "Throw de i11 com o maior dano fora dos throws normais; usado para castigar power crushes e alguns parries.",
+    "beat": ""
+   },
+   {
+    "raw": "ub1",
+    "cmds": [
+     "ub1"
+    ],
+    "why": "High homing de i24 que garante seguimento em hit e dá +5 no bloqueio; em heat lança. A sua falha é o startup lento.",
+    "beat": "É high e lento: baixa ou dá SSL/SSR e castiga."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "b1,2",
+    "cmds": [
+     "b+1,2"
+    ],
+    "how": "Alto-mid que pode ir para stance mesmo no bloqueio; sem stance é -12. Não pressiones depois do 1.º golpe bloqueado."
+   },
+   {
+    "raw": "df2,1",
+    "cmds": [
+     "df+2,1"
+    ],
+    "how": "2.º golpe é high: baixa e lança. O teu i10 acerta no power crush, mas é absorvido se bloquear."
+   },
+   {
+    "raw": "d3+4,1(3)",
+    "cmds": [
+     "d+3+4,1",
+     "d+3+4,3"
+    ],
+    "how": "Low + high. Bloqueia o 2.º golpe; d3+4,3 é -15 e lança-se. O 1 pode ser interrompido com um i11 em pé."
+   },
+   {
+    "raw": "df1,2",
+    "cmds": [
+     "df+1,2"
+    ],
+    "how": "2.º golpe é high e pode baixar-se para lançar. df1 é -3 no bloqueio; em CH o 2.º dá acesso aos crouch throws dele."
+   },
+   {
+    "raw": "ff,n,2",
+    "cmds": [
+     "f,F,n,2"
+    ],
+    "how": "É -13 no bloqueio e sem stance; dá SSR. Kazuya e Eddy lançam-no. Muitas vezes high crush, por isso low parry ou step antecipado."
+   },
+   {
+    "raw": "f1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "how": "Power crush lento para stance, +26 em hit mas -12 no bloqueio. Castiga com throw (Tombstone ou Giant Swing)."
+   },
+   {
+    "raw": "b3+4 | ff3",
+    "cmds": [
+     "b+3+4",
+     "f,F+3"
+    ],
+    "how": "b3+4 tem pouco alcance e é -9 no bloqueio, por isso castiga. ff3 é high e +no bloqueio: baixa quando ele avança."
+   },
+   {
+    "raw": "ub1 ( ub1f )",
+    "cmds": [
+     "ub1",
+     "ub1f"
+    ],
+    "how": "Homing +5 no bloqueio, lento. Em heat lança. Dá para castigar o startup com SS/baixar."
+   },
+   {
+    "raw": "db2,4,2 | 3,4,1 | d2,4,3",
+    "cmds": [
+     "db+2,4,2",
+     "3,4,1",
+     "d+2,4,3"
+    ],
+    "how": "Strings com delay. Baixa o 2.º golpe de db2,4,2; 3,4,1 espera o 3.º golpe para bloquear; d2,4,3 é -14 no 2.º golpe. Cuidado com wall splats."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "df1,2",
+    "cmds": [
+     "df+1,2"
+    ],
+    "how": "Baixa o 2.º golpe (high) e lança; cuidado com CH que dá crouch throw."
+   },
+   {
+    "raw": "f3,2,1 (f3,2df)",
+    "cmds": [
+     "f+3,2,1",
+     "f+3,2,df"
+    ],
+    "how": "String sem interrupção: jab leva CH launch. Em f3,2df não jabes às cegas, ub1+2 faz o jab falhar. Bloqueia e castiga mids rápidos."
+   },
+   {
+    "raw": "b2,1,2",
+    "cmds": [
+     "b+2,1,2"
+    ],
+    "how": "O 2.º golpe é -12 no bloqueio: castiga."
+   },
+   {
+    "raw": "uf2,1",
+    "cmds": [
+     "u/f+2,1"
+    ],
+    "how": "uf2 sozinho é -12; o 2.º golpe é -13. Castiga."
+   },
+   {
+    "raw": "d2,4,3",
+    "cmds": [
+     "d+2,4,3"
+    ],
+    "how": "2.º golpe -14 no bloqueio; o 3.º é jab-floatable com alguns personagens."
+   },
+   {
+    "raw": "3,4,1",
+    "cmds": [
+     "3,4,1"
+    ],
+    "how": "Tem delay; em CH no 2.º golpe o 3.º é garantido. 3.º golpe é -13: bloqueia e castiga."
+   },
+   {
+    "raw": "OTG d4,4,4 | OTG d4,4,3+4",
+    "cmds": [
+     "d+4,4,4",
+     "d+4,4,3+4"
+    ],
+    "how": "Okizeme no chão: ficar deitado e ver o ombro dele falhar é opção, mas arriscas stomps ou throw no chão."
+   }
+  ],
+  "counter": [
+   "Dá SSR: o lado direito é o mais fraco dele, bate grande parte das opções (cuidado com b3+4 lento).",
+   "Treina os throw breaks: os throws dele rastreiam, e no wall o pick-up é break 2 e o db1+3 é break 1.",
+   "Pressiona-o de perto; sem CH b1 ele sufoca, e os escapes são ub1+2 (-14) e db3 (-26).",
+   "Cuidado com iSW de i13, que pode dar wall splat; quebra com 1+2 perto do wall.",
+   "Mids altos dele perdem contra personagens evasivos; ele sofre sem criar espaço."
+  ]
+ },
+ "claudio": {
+  "top": [
+   {
+    "raw": "b+1",
+    "cmds": [
+     "b+1"
+    ],
+    "why": "Mid homing seguro (-8) com knockdown e pushback; passa por baixo de muitos jabs e é difícil de whiff punir. Dá wall splat.",
+    "beat": ""
+   },
+   {
+    "raw": "STB.f+1+2,1+2",
+    "cmds": [
+     "STB.f+1+2,1+2"
+    ],
+    "why": "Mid launcher seguro com muito mais alcance que STB.db1+2, mas é -9 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "df+3,1",
+    "cmds": [
+     "df+3",
+     "df+3,1"
+    ],
+    "why": "Mid de i14 hit-confirmable; o 1.º é -7 no bloqueio. Dá wall splat de longe e tem mix-up com df+3,2.",
+    "beat": ""
+   },
+   {
+    "raw": "b+3",
+    "cmds": [
+     "b+3"
+    ],
+    "why": "Poke mid de i13 que é joelho, por isso parries normais não funcionam. A extensão é -12 e dá heat engager em CH.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f,f+2",
+    "cmds": [
+     "f,F,F+2"
+    ],
+    "why": "Início de ofensiva, +6 no bloqueio. É high, por isso baixam-no se for feito de muito longe.",
+    "beat": "Baixa quando o vires a correr e castiga."
+   },
+   {
+    "raw": "f,f+4",
+    "cmds": [
+     "f,F+4"
+    ],
+    "why": "Mid de aproximação -1 no bloqueio; em CH garante f+2,2 e Starburst.",
+    "beat": ""
+   },
+   {
+    "raw": "SS.4",
+    "cmds": [
+     "SS.4"
+    ],
+    "why": "Melhor low poke dele: lento por vir de sidestep, mas dá dano e muito + em hit. Ótimo no wall.",
+    "beat": "É -12 no bloqueio: castiga."
+   },
+   {
+    "raw": "H.2+3",
+    "cmds": [
+     "H.2+3"
+    ],
+    "why": "Heat smash low com bom alcance e tracking, só -14 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "uf+4",
+    "cmds": [
+     "u/f+4"
+    ],
+    "why": "Hopkick excelente: evita highs, boa panic button e whiff punisher com bom alcance.",
+    "beat": "É -13 no bloqueio: castiga com o teu i12/i13."
+   },
+   {
+    "raw": "uf+2",
+    "cmds": [
+     "u/f+2"
+    ],
+    "why": "+4 no bloqueio, low crush e evita highs. Podes ficar em pé ou agachar (uf+2~d para ws4).",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "uf+4",
+    "cmds": [
+     "u/f+4"
+    ],
+    "how": "Hopkick normal; é -13 no bloqueio, castiga com o teu i12 ou i13."
+   },
+   {
+    "raw": "f,f,f+2",
+    "cmds": [
+     "f,F,F+2"
+    ],
+    "how": "Usada como aproximação; é high, por isso baixa quando o vires a correr e lança."
+   },
+   {
+    "raw": "d+1,2 | ws1,2",
+    "cmds": [
+     "d+1,2",
+     "ws1,2"
+    ],
+    "how": "Mid abusável; o 2.º golpe pode ser stepped para a esquerda ou power crushado no meio. Aplica-se com ou sem STB."
+   },
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "how": "Low lento e forte, -15 no bloqueio: a maioria lança."
+   },
+   {
+    "raw": "df+2",
+    "cmds": [
+     "df+2"
+    ],
+    "how": "Round starter popular; é -13, castiga."
+   },
+   {
+    "raw": "SS.4",
+    "cmds": [
+     "SS.4"
+    ],
+    "how": "Low principal dele junto ao wall; é -12 no bloqueio."
+   },
+   {
+    "raw": "3,2",
+    "cmds": [
+     "3,2"
+    ],
+    "how": "Heat engager de i14; o 2.º golpe é high, baixa e castiga."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "how": "Low lento que dá ws1,1 garantido em CH; evita ser apanhado e castiga se bloqueares (-15)."
+   },
+   {
+    "raw": "b+1 into uf+4",
+    "cmds": [
+     "b+1",
+     "u/f+4"
+    ],
+    "how": "Pushback para correres para o hopkick; não avances depois de b+1."
+   },
+   {
+    "raw": "At wall: df+3,2 into d+1+2",
+    "cmds": [
+     "df+3,2",
+     "d+1+2"
+    ],
+    "how": "O ombro bate jabs e dá wall splat rápido; evita ficar encostado ao wall."
+   }
+  ],
+  "counter": [
+   "Não baixes demasiado: os lows dele são fracos comparados com os mids.",
+   "Joga com as tuas moves rápidas; as ferramentas dele são lentas e dificultam-lhe começar.",
+   "Fica perto: ele é forte a média distância.",
+   "Os lows dele são lentos ou presos a sidestep e as generics não são fortes em frames."
+  ]
+ },
+ "eddy": {
+  "top": [
+   {
+    "raw": "FF+3",
+    "cmds": [
+     "f,F+3"
+    ],
+    "why": "Low de aproximação: força o 50/50 de RLX em hit e dá heat engager garantido em CH. É -14 no bloqueio.",
+    "beat": "Perde para SSL/SWL."
+   },
+   {
+    "raw": "RLX 4,3",
+    "cmds": [
+     "RLX.4,3"
+    ],
+    "why": "Mid, mid hit-confirmable de 50/50 em RLX; lança em heat e dá wall splat.",
+    "beat": "Se falhar o confirm é -13: castiga."
+   },
+   {
+    "raw": "RLX 3,3",
+    "cmds": [
+     "RLX.3,3"
+    ],
+    "why": "50/50 em RLX: low, high com clean hit, instala em hit e ativa wall hazard.",
+    "beat": "Um backdash simples evita-o, exceto contra um wall."
+   },
+   {
+    "raw": "SS 3+4",
+    "cmds": [
+     "SS.3+4"
+    ],
+    "why": "Keep-out vindo de sidestep: high, high seguro que lança.",
+    "beat": ""
+   },
+   {
+    "raw": "B+3,3",
+    "cmds": [
+     "b+3,3"
+    ],
+    "why": "Poke mid seguro de i13; em CH dá launch, mas o confirm é difícil.",
+    "beat": "Sem CH é -15 em RLX: castiga com um i15 mid."
+   },
+   {
+    "raw": "B+1",
+    "cmds": [
+     "b+1",
+     "b+1,4"
+    ],
+    "why": "Mid de i14 com tracking para os dois lados; as extensões como b1,4 3+4 são garantidas em CH.",
+    "beat": ""
+   },
+   {
+    "raw": "HSP 4,2",
+    "cmds": [
+     "HSP.4,2"
+    ],
+    "why": "Mid mais rápido de handstand (i12); impede o adversário de dar step e vira CH launcher.",
+    "beat": ""
+   },
+   {
+    "raw": "B+2,4",
+    "cmds": [
+     "b+2,4"
+    ],
+    "why": "String mid, high de i15 hit-confirmable; muito forte no wall com wall splat.",
+    "beat": ""
+   },
+   {
+    "raw": "F+3,4",
+    "cmds": [
+     "f+3,4"
+    ],
+    "why": "High, mid homing que é -11; segurando forward no 4 vai para handstand e dá wall splat de longe.",
+    "beat": ""
+   },
+   {
+    "raw": "WS+1,3",
+    "cmds": [
+     "ws1,3"
+    ],
+    "why": "High, mid launcher de i13 em pé; assusta quem usa lows de -13.",
+    "beat": "Podes baixar o 2.º golpe (é high) se o confirmares."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "DF+3",
+    "cmds": [
+     "df+3"
+    ],
+    "how": "Launcher de i15 que é -18 no bloqueio: tens de o lançar."
+   },
+   {
+    "raw": "RLX 4,3",
+    "cmds": [
+     "RLX.4,3"
+    ],
+    "how": "Se ele falhar o confirm é -13: castiga com o teu melhor punisher."
+   },
+   {
+    "raw": "1,2,3",
+    "cmds": [
+     "1,2,3"
+    ],
+    "how": "Sem CH baixa o último golpe (high) e lança."
+   },
+   {
+    "raw": "B+3,3",
+    "cmds": [
+     "b+3,3"
+    ],
+    "how": "Sem CH é -15 em RLX: castiga com um i15 mid."
+   },
+   {
+    "raw": "DF+1,3",
+    "cmds": [
+     "df+1,3"
+    ],
+    "how": "Não tem mid depois do DF+1: baixa o 2.º golpe e lança."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "RLX 2,4~D",
+    "cmds": [
+     "RLX.2,4"
+    ],
+    "how": "Mid, high que vai para RLX a +3; sê paciente e baixa o 4."
+   },
+   {
+    "raw": "HSP 3,3,3",
+    "cmds": [
+     "HSP.3,3,3"
+    ],
+    "how": "Mid, high, high que vai para RLX e evita highs depois; baixa os highs."
+   },
+   {
+    "raw": "DB+4,4",
+    "cmds": [
+     "db+4,4"
+    ],
+    "how": "Mid, high a +1 no bloqueio; baixa o 2.º golpe."
+   },
+   {
+    "raw": "FCDF3, WS3+4, Heat-Smash and SS+3",
+    "cmds": [
+     "FC.df+3",
+     "ws3+4",
+     "H.heat smash",
+     "SS.3"
+    ],
+    "how": "O mix-up de RLX (3,3 e 4,3) no bloqueio evita-se com um backdash, só se não houver wall atrás."
+   }
+  ],
+  "counter": [
+   "Usa SWL ou SSL: aproximações como FF+3 e WR 3 perdem contra isso.",
+   "Backdash contra RLX: alguns mix-ups são falsos e fogem do clean hit do RLX 3,3 (ex.: FC df+3 ou heat smash).",
+   "Heat burst: ele fica muitas vezes no ar, por isso o heat burst pode fazê-lo flutuar.",
+   "Ele não tem parry, sabaki nem reversal.",
+   "Lows presos como D3, FF3 e DB3 (-14) são arriscados para ele: castiga-os."
+  ]
+ },
+ "hwoarang": {
+  "top": [
+   {
+    "raw": "D3,4",
+    "cmds": [
+     "d+3,4"
+    ],
+    "why": "Low, high forte; dá acesso a mix-ups como RFS df4 ou RFS d+4,3.",
+    "beat": ""
+   },
+   {
+    "raw": "f,N,df:4 (JFSR - Just Frame Sky Rocket )",
+    "cmds": [
+     "f,n,d,df+4"
+    ],
+    "why": "Mid launcher seguro com high crush e bom tracking; muito dano.",
+    "beat": ""
+   },
+   {
+    "raw": "d+3+4",
+    "cmds": [
+     "d+3+4"
+    ],
+    "why": "Low homing com high crush; depois ficas em LFS (LFS d+3,4 ou LFS f+3).",
+    "beat": ""
+   },
+   {
+    "raw": "df+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Mid launcher seguro (-7).",
+    "beat": ""
+   },
+   {
+    "raw": "4,3",
+    "cmds": [
+     "4,3"
+    ],
+    "why": "Punish de i11 e move seguro (-6); high, mid.",
+    "beat": ""
+   },
+   {
+    "raw": "RFF df+3",
+    "cmds": [
+     "RFF.df+3"
+    ],
+    "why": "Mid homing heat engager com bom alcance, +1 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "B3",
+    "cmds": [
+     "b+3"
+    ],
+    "why": "Um dos melhores whiff punishers; é -19 no bloqueio.",
+    "beat": "É -19: castiga-o quando bloqueares."
+   },
+   {
+    "raw": "Db+4",
+    "cmds": [
+     "db+4"
+    ],
+    "why": "Low para mix-ups e seguimentos em CH; em heat db+4~f leva a H.RFS f+4,4.",
+    "beat": ""
+   },
+   {
+    "raw": "RFS 4,3",
+    "cmds": [
+     "RFS.4,3"
+    ],
+    "why": "Mid, mid seguro que dá wall splat em CH e +4 no bloqueio, ficando em LFS.",
+    "beat": ""
+   },
+   {
+    "raw": "LFS f+3",
+    "cmds": [
+     "LFS.f+3"
+    ],
+    "why": "Mid heat engager de mix-ups: no bloqueio pode seguir com LFS uf+4 (launcher) ou LFS db+3 (low).",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "RFS d+4,3,4",
+    "cmds": [
+     "RFS.d+4,3,4"
+    ],
+    "how": "O último golpe é high: baixa e lança."
+   },
+   {
+    "raw": "WS 2,3",
+    "cmds": [
+     "ws2,3"
+    ],
+    "how": "Launcher low de i15; o 2.º golpe é high, podes lançar."
+   },
+   {
+    "raw": "RFF 3~4",
+    "cmds": [
+     "RFF.3~4"
+    ],
+    "how": "É high e poucos baixam; lança no timing certo."
+   },
+   {
+    "raw": "b3",
+    "cmds": [
+     "b+3"
+    ],
+    "how": "É -19 e muito usado para whiff punish depois de block launch: castiga."
+   },
+   {
+    "raw": "WS 3",
+    "cmds": [
+     "ws3"
+    ],
+    "how": "É -12 e muita gente não sabe que dá para castigar."
+   },
+   {
+    "raw": "RFF 2,3",
+    "cmds": [
+     "RFF.2,3"
+    ],
+    "how": "Usado no wall; o 2.º golpe é high, podes lançar."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "ff3",
+    "cmds": [
+     "f,F+3"
+    ],
+    "how": "Depois disto o b4 funciona na maioria das vezes; cuidado com +6 no bloqueio."
+   },
+   {
+    "raw": "df1,3 into b1",
+    "cmds": [
+     "df+1,3",
+     "b+1"
+    ],
+    "how": "Mesmo no bloqueio usa-se este b1 contra quem pressiona depois do df1,3."
+   },
+   {
+    "raw": "db4~f > RFS f+4,4",
+    "cmds": [
+     "db+4~f",
+     "RFS.f+4,4"
+    ],
+    "how": "Se tentares castigar no bloqueio, ele lança-te em CH."
+   }
+  ],
+  "counter": [
+   "Joga com o timing: um bom timing apanha-o em CH.",
+   "Usa sidesteps: ele tem muito frame advantage mas é muito suscetível a SS/SW, sobretudo em Flamingo.",
+   "Baixa no momento certo: as strings dele dão launch fácil se as leres.",
+   "Não ataques de forma imprudente em heat: um CH como d/b+4 custa muito.",
+   "Ele não consegue cancelar stances, por isso lê a opção e castiga com rage art ou punisher grande."
+  ]
+ },
+ "kazuya": {
+  "top": [
+   {
+    "raw": "1 (and extensions)",
+    "cmds": [
+     "1",
+     "1,1,2"
+    ],
+    "why": "Jab que controla o ritmo; 1,1,2 é o melhor vortex starter (knockdown de i10 hit-confirmable). O alcance do jab é curto.",
+    "beat": "Se abusar de 1,1 podes dar backdash ou SS e lançar."
+   },
+   {
+    "raw": "f,n,d,df:2 (EWGF)",
+    "cmds": [
+     "f,n,d,df+2"
+    ],
+    "why": "Melhor launcher do jogo: +5 no bloqueio, empurra e pode high crush. Serve de keep-out, pressão e whiff punish.",
+    "beat": "Perde para SSL (e SSL duck)."
+   },
+   {
+    "raw": "DB4",
+    "cmds": [
+     "db+4"
+    ],
+    "why": "Low quase homing, +4 em hit e só -12 no bloqueio; trava o movimento do adversário.",
+    "beat": "Dá para low parry; é -12."
+   },
+   {
+    "raw": "DB3",
+    "cmds": [
+     "db+3"
+    ],
+    "why": "Low com high crush, -12 no bloqueio e -1 em hit; recupera agachado.",
+    "beat": ""
+   },
+   {
+    "raw": "DF4",
+    "cmds": [
+     "df+4"
+    ],
+    "why": "Mid seguro de i13, -9 no bloqueio e +2 em hit; df4,4 é hit-confirmable.",
+    "beat": ""
+   },
+   {
+    "raw": "WS4",
+    "cmds": [
+     "ws4"
+    ],
+    "why": "Mid de i11 com -3 no bloqueio e +8 em hit; bom para verificar saídas de wavedash.",
+    "beat": ""
+   },
+   {
+    "raw": "f,n,d,df+4 (Hellsweep)",
+    "cmds": [
+     "f,n,d,df+4"
+    ],
+    "why": "Low de alto risco e alto retorno: é -23 no bloqueio mas dá vortex.",
+    "beat": "É -23: castiga; vence-se com SWL."
+   },
+   {
+    "raw": "FF3",
+    "cmds": [
+     "f,F+3"
+    ],
+    "why": "Mid que complementa o sweep, útil como keep-out e contra fuzzy guard.",
+    "beat": "Perde para SSL (rastreia um pouco para a direita)."
+   },
+   {
+    "raw": "f,n,d,df+1+2",
+    "cmds": [
+     "f,n,d,df+1+2"
+    ],
+    "why": "Mid lento de +5 no bloqueio para forçar interação e quebrar o fuzzy guard.",
+    "beat": "Dá SSL/SWL; prefere andar em vez de dar step."
+   },
+   {
+    "raw": "WS1+2",
+    "cmds": [
+     "ws1+2"
+    ],
+    "why": "Mid de saída de wavedash que para o movimento; em CH dá hellsweep e +8 em hit.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "EWGF",
+    "cmds": [
+     "f,n,d,df+2"
+    ],
+    "how": "Fraco contra SSL, mas rastreia a direita; SSL ou SSL duck e lança."
+   },
+   {
+    "raw": "FF3",
+    "cmds": [
+     "f,F+3"
+    ],
+    "how": "Perde para SSL; rastreia um pouco à direita mas SSR é possível. SSL duck evita também electric e hellsweep."
+   },
+   {
+    "raw": "FF2",
+    "cmds": [
+     "f,F+2"
+    ],
+    "how": "Sem heat, step para qualquer lado; em heat rastreia mais para a esquerda dele, prefere SSR."
+   },
+   {
+    "raw": "Hellsweep",
+    "cmds": [
+     "f,n,d,df+4"
+    ],
+    "how": "Faz parte do mix com EWGF e FF3; SWL ou SSL duck limpam várias opções. É um low stagger."
+   },
+   {
+    "raw": "f,n,d,df+1+2",
+    "cmds": [
+     "f,n,d,df+1+2"
+    ],
+    "how": "Step para a esquerda ou anda; rastreia um pouco à direita. É +5 no bloqueio."
+   },
+   {
+    "raw": "DB4",
+    "cmds": [
+     "db+4"
+    ],
+    "how": "É -12 no bloqueio; depois dele 1,1,2 ou 1,2,2 não deixam dar step, por isso presta atenção ao que ele faz a seguir."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "1,2,4,3",
+    "cmds": [
+     "1,2,4,3"
+    ],
+    "how": "O 3.º golpe pode levar low parry; se bloqueares o 3.º, ws4 chega antes do 3h."
+   },
+   {
+    "raw": "DF3,1",
+    "cmds": [
+     "df+3,1"
+    ],
+    "how": "Última hit é duckável; cuidado em oki por causa do hitbox estranho do df3."
+   },
+   {
+    "raw": "DF3,2,1",
+    "cmds": [
+     "df+3,2,1"
+    ],
+    "how": "2.º golpe é -11; o último é CH launcher e, carregado, +11 no bloqueio."
+   },
+   {
+    "raw": "DF1,DF2",
+    "cmds": [
+     "df+1",
+     "df+2"
+    ],
+    "how": "df2 é CH launcher seguro e F1+2 sabaki é -9; mantém atenção."
+   }
+  ],
+  "counter": [
+   "EWGF: SSL ou SSL duck. Hellsweep: SWL. FF3: SSL. FF2: SSR/SWR.",
+   "Não tenhas medo de ficar no chão ao acordar; força-o a pensar no oki.",
+   "Aproveita o espaço: ele tem poucas ferramentas a range 0; cuidado com EWGF que high crusha o jab.",
+   "Aprende o timing do EWGF para castigar e assustá-lo.",
+   "CD1+2: SWL; Db1,2: SWL; 1,1: SWR."
+  ]
+ },
+ "law": {
+  "top": [
+   {
+    "raw": "1 | 1,2,2,2 | 1,2,2,1+2 | 1,2,3 | 1,1,1",
+    "cmds": [
+     "1",
+     "1,2,2,2",
+     "1,2,2,1+2",
+     "1,2,3",
+     "1,1,1"
+    ],
+    "why": "Jab que define o jogo dele: de perto abre db3, f1+2 e 1,1,1 como frame trap.",
+    "beat": "SSR bate estas opções; f2 dele é muito forte."
+   },
+   {
+    "raw": "f+1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "why": "O mid dele: +3 no bloqueio força agachar, CH launcher e +8 em hit.",
+    "beat": "Fora de heat o 1+2 é -13."
+   },
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "why": "Low que força agachar, rastreia bem à esquerda dele e é +3 em hit.",
+    "beat": ""
+   },
+   {
+    "raw": "ss+3",
+    "cmds": [
+     "ss+3"
+    ],
+    "why": "Low de sidestep para stance (DSS), com link em CH.",
+    "beat": "É -13 no bloqueio."
+   },
+   {
+    "raw": "b+1,2,2",
+    "cmds": [
+     "b+1,2,2"
+    ],
+    "why": "Rekka de i14 que cancela para DSS; em heat é launcher. 2.º golpe é -12.",
+    "beat": "Rastreia bem para a direita dele: dá SSL."
+   },
+   {
+    "raw": "df+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Launcher genérico mas forte; rastreia de forma imprevisível.",
+    "beat": ""
+   },
+   {
+    "raw": "uf+3",
+    "cmds": [
+     "u/f+3"
+    ],
+    "why": "Heat engager com low crush; pode ser feito a partir de crouch.",
+    "beat": ""
+   },
+   {
+    "raw": "ws+4",
+    "cmds": [
+     "ws4"
+    ],
+    "why": "Mid de i11 com +4 no bloqueio para DSS; abre caminho para slides e ws3.",
+    "beat": "Dá SSR e bate a opção que ele usa para contrariar o teu step."
+   },
+   {
+    "raw": "b+2",
+    "cmds": [
+     "b+2"
+    ],
+    "why": "Move de entrada; -8 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "ff+2",
+    "cmds": [
+     "f,F+2"
+    ],
+    "why": "Entrada e confirm com ff2,3; também ff2 seguido de f1+2 em CH.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "4,3",
+    "cmds": [
+     "4,3"
+    ],
+    "how": "Baixa o 2.º golpe (é high) e castiga."
+   },
+   {
+    "raw": "uf1,3",
+    "cmds": [
+     "u/f+1,3"
+    ],
+    "how": "Low parry o 2.º golpe."
+   },
+   {
+    "raw": "ws4",
+    "cmds": [
+     "ws4"
+    ],
+    "how": "Dá SSR ao bloquear isto e bate a opção que ele usa para quebrar o teu step."
+   },
+   {
+    "raw": "1 | f1+2 | df1 | b1",
+    "cmds": [
+     "1",
+     "f+1+2",
+     "df+1",
+     "b+1"
+    ],
+    "how": "SSR bate estas opções; ele só tem lows, b4, rip e 1+2 aleatórios."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "4,u3 > d2,3",
+    "cmds": [
+     "4,u/f+3",
+     "d+2,3"
+    ],
+    "how": "4,u3 é -1 no bloqueio: não caias nisto."
+   },
+   {
+    "raw": "4,3",
+    "cmds": [
+     "4,3"
+    ],
+    "how": "O 2.º é high e é -8 no bloqueio; em heat o parry de punho torna-o chato."
+   }
+  ],
+  "counter": [
+   "Afasta-te: ele é um monstro de perto; entradas como ff3, b2, uf2 e f3,1 vencem-se indo para a esquerda do range 3.",
+   "Depois de ws4 ou de qualquer coisa que vá para DSS, SSR + bloquear é muito bom.",
+   "DSS f2 e 1+2 rastreiam para a direita, mas 1+2 é -13 fora de heat.",
+   "Ele joga mal à defesa: pressiona-o.",
+   "Moves de alto retorno e longo alcance dão-lhe problemas (a falta de heat é fraqueza)."
+  ]
+ },
+ "lidia": {
+  "top": [
+   {
+    "raw": "b+1",
+    "cmds": [
+     "b+1"
+    ],
+    "why": "Mid de i18, +2 no bloqueio e heat engager sem tracking; dá wall splat e é bom em oki.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1",
+     "df+1,2",
+     "df+1,3"
+    ],
+    "why": "Mid de i13 que rastreia à esquerda; df1,2 é mid, high e o 2.º do df1,3 é CH launcher.",
+    "beat": ""
+   },
+   {
+    "raw": "df+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Mid de i15 que vai para stance e rastreia à direita. Usa e segura back, depois reage em CH com CAT.3.",
+    "beat": ""
+   },
+   {
+    "raw": "df+3",
+    "cmds": [
+     "df+3",
+     "df+3,4"
+    ],
+    "why": "Mid de i14; df3,4 dá combo natural em CH e garante f,f+1+2 ou d+2 em hit.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f+2 | WR+2",
+    "cmds": [
+     "f,F+2",
+     "WR+2"
+    ],
+    "why": "Mid de i13 com +5 no bloqueio, vai para stance; em CH dá combo com HRS.1 ou HRS.2.",
+    "beat": "Um jab vence a maioria das moves, mas perde contra HRS.3."
+   },
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "why": "Low homing de i16 que acerta no chão; +7 em hit e força agachar. Pode ser lançado no bloqueio (-11).",
+    "beat": "Castiga no bloqueio."
+   },
+   {
+    "raw": "db+3+4",
+    "cmds": [
+     "db+3+4"
+    ],
+    "why": "Mid de i22 com low parry automático; -3 no bloqueio e bom em oki.",
+    "beat": ""
+   },
+   {
+    "raw": "WR+1",
+    "cmds": [
+     "f,F,F+1"
+    ],
+    "why": "High de i13, +6, dá wall splat e knockdown; em heat vai para stance.",
+    "beat": "É high: baixa."
+   },
+   {
+    "raw": "d+2",
+    "cmds": [
+     "d+2"
+    ],
+    "why": "Low de i18 com high crush e acerta no chão; -14 no bloqueio.",
+    "beat": "Castiga: -14."
+   },
+   {
+    "raw": "f+1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "why": "High, mid de i14 para whiff punish e heat engager; -10 no bloqueio.",
+    "beat": "Castiga: -10."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "H.WR+1 (Heat into HAE stance)",
+    "cmds": [
+     "H.f,F,F+1"
+    ],
+    "how": "Dá SSR e baixa: fazes option select ao mix-up HAE.2 e HAE.1+2."
+   },
+   {
+    "raw": "f,f+2 (on block)",
+    "cmds": [
+     "f,F+2"
+    ],
+    "how": "Um mid jab ganha à maioria das moves dela, mas perde contra HRS.3."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "df+2 > CAT.4",
+    "cmds": [
+     "df+2",
+     "CAT.4"
+    ],
+    "how": "Tem high crush; evita jabs altos."
+   },
+   {
+    "raw": "f,f+2 > HRS.1+2",
+    "cmds": [
+     "f,F+2",
+     "HRS.1+2"
+    ],
+    "how": "Tem high crush; cuidado com highs."
+   },
+   {
+    "raw": "b+4 > d+2",
+    "cmds": [
+     "b+4",
+     "d+2"
+    ],
+    "how": "Tem high crush; evita highs."
+   }
+  ],
+  "counter": [
+   "Defende e reage: ela precisa de hit-confirms constantes.",
+   "Dá sidestep para os dois lados: df+1 rastreia à esquerda e df+2 à direita; vê qual ela usa mais.",
+   "Tracking fraco e frames arriscados são as suas fraquezas."
+  ]
+ },
+ "paul": {
+  "top": [
+   {
+    "raw": "DF1 (and extensions)",
+    "cmds": [
+     "df+1",
+     "df+1,1,2"
+    ],
+    "why": "Poke mid principal com muitas extensões (backsway); df1,1,2 é mid, high, mid.",
+    "beat": "Dá SSR duck: evita qcb2, qcb1, qcb1+2, qcb4 e qcb3."
+   },
+   {
+    "raw": "DF2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Melhor keep-out dele: passa por baixo de jabs e é seguro (-8).",
+    "beat": "Cuidado com jabs a seguir ao qcf1: ele lança."
+   },
+   {
+    "raw": "F4",
+    "cmds": [
+     "f+4"
+    ],
+    "why": "Mid homing de i22 seguro (-5), heat engager e low crush; ótimo a range 3.",
+    "beat": ""
+   },
+   {
+    "raw": "B4",
+    "cmds": [
+     "b+4"
+    ],
+    "why": "Low de i20, +4 em hit, -12 no bloqueio; serve para ver se o adversário carrega botões.",
+    "beat": "É -12: castiga."
+   },
+   {
+    "raw": "F2",
+    "cmds": [
+     "f+2"
+    ],
+    "why": "High de i13 heat engager, -5 no bloqueio; com tracking para os dois lados, bom para interromper.",
+    "beat": "Um jab interrompe-o."
+   },
+   {
+    "raw": "QCF3",
+    "cmds": [
+     "qcf+3"
+    ],
+    "why": "Low evasivo, neutro em hit e -14 no bloqueio; em CH dá D2 ou demoman.",
+    "beat": "É -14: castiga."
+   },
+   {
+    "raw": "F1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "why": "Mid com +3 no bloqueio, garante seguimento em CH e pode ir para deep dive.",
+    "beat": "Backdash ou bloqueia o que vem a seguir; interrompe deep dive com ws4."
+   },
+   {
+    "raw": "QCB4",
+    "cmds": [
+     "qcb+4"
+    ],
+    "why": "High homing de i15 que lança em CH, +1 no bloqueio; ótimo keep-out.",
+    "beat": "É high: baixa."
+   },
+   {
+    "raw": "QCB1+2 | B3+4, 1+2",
+    "cmds": [
+     "qcb+1+2",
+     "b+3+4,1+2"
+    ],
+    "why": "Launcher de longo alcance que evita muitos highs, -14 no bloqueio.",
+    "beat": "É -14: castiga."
+   },
+   {
+    "raw": "QCF2",
+    "cmds": [
+     "qcf+2"
+    ],
+    "why": "Deathfist: -17 no bloqueio mas 45 de dano; em heat lança e é -12.",
+    "beat": "Castiga se bloqueares (-17)."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "df1,1,2",
+    "cmds": [
+     "df+1,1,2"
+    ],
+    "how": "O 2.º golpe é high: baixa e lança. Se fores lento o último é garantido e dá deathfist."
+   },
+   {
+    "raw": "df1 (and its options)",
+    "cmds": [
+     "df+1"
+    ],
+    "how": "SSR duck evita o mid (qcb2, qcb1, qcb1+2), o high homing (qcb4) e o low (qcb3)."
+   },
+   {
+    "raw": "F1+4 | U1+2",
+    "cmds": [
+     "f+1+4",
+     "u+1+2"
+    ],
+    "how": "Panic moves: bate-as parando de pressionar de vez em quando; são -14."
+   },
+   {
+    "raw": "Ws1,2 | Df1",
+    "cmds": [
+     "ws1,2",
+     "df+1"
+    ],
+    "how": "No bloqueio interrompe com um mid rápido (de preferência i12) ou jab; qcb1+2 ainda passa por baixo."
+   },
+   {
+    "raw": "3,2",
+    "cmds": [
+     "3,2"
+    ],
+    "how": "Mid, high; baixa o último golpe e lança."
+   },
+   {
+    "raw": "F1+2 | F1+2 deep dive",
+    "cmds": [
+     "f+1+2"
+    ],
+    "how": "+3 no bloqueio; backdash ou bloqueia. Em deep dive interrompe com ws4 (que deve trocar)."
+   },
+   {
+    "raw": "df1+3 (throw)",
+    "cmds": [
+     "df+1+3"
+    ],
+    "how": "Dá wall splat ou launch para o wall com heat: quebra o throw."
+   },
+   {
+    "raw": "Ub2* | H.ff2,1+2",
+    "cmds": [
+     "u/b+2",
+     "H.f,F+2,1+2"
+    ],
+    "how": "+1 no bloqueio: desafia para interromper o que vem a seguir."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "df1,1,2",
+    "cmds": [
+     "df+1,1,2"
+    ],
+    "how": "O 2.º é high: baixa e lança antes do último golpe."
+   },
+   {
+    "raw": "qcf1 > df2",
+    "cmds": [
+     "qcf+1",
+     "df+2"
+    ],
+    "how": "Ele usa isto para lançar quem responde com jab; evita jabar a seguir ao qcf1."
+   },
+   {
+    "raw": "H. d1,2*",
+    "cmds": [
+     "H.d+1,2"
+    ],
+    "how": "Guard break: responde com jab ou duck jab no bloqueio; em hit (sem CH) segura back; também podes SSR e lançar."
+   },
+   {
+    "raw": "H. b2,1*",
+    "cmds": [
+     "H.b+2,1"
+    ],
+    "how": "Outro guard break, muito usado no wall: responde com jab ou duck jab para interromper o 2.º."
+   },
+   {
+    "raw": "qcb3,2,1 | qcb3,2,3",
+    "cmds": [
+     "qcb+3,2,1",
+     "qcb+3,2,3"
+    ],
+    "how": "O último golpe é high ou mid: fuzzy duck. Se baixares, lança com WS; se bloqueares, castiga com i13 WS."
+   },
+   {
+    "raw": "f2 > d1+2 (rip)",
+    "cmds": [
+     "f+2",
+     "d+1+2"
+    ],
+    "how": "O d1+2 já não passa por baixo de jabs: basta jabar."
+   }
+  ],
+  "counter": [
+   "Dá SSR: muitas moves dele não rastreiam esse lado; df1 é a boa exceção, mas SSR duck resolve muito.",
+   "Fica longe ou muito perto: o range 2 é o mais perigoso; de perto ele usa panic moves punidos.",
+   "No wall não faças tech roll de imediato: fica no chão ou rola para o lado e segura back.",
+   "Considera bloquear em pé: muitos lows dele dão pouco dano ou têm pouco alcance (um backdash evita o Demolition Man).",
+   "Moves com startup lento fazem dele presa de CH rápidos."
+  ]
+ },
+ "steve": {
+  "top": [
+   {
+    "raw": "1 (with extensions)",
+    "cmds": [
+     "1",
+     "1,2",
+     "1,2,1"
+    ],
+    "why": "Jab com muitas extensões; 1,2 é high jailing e vai para DCK, WV ou SWY. 1,2,1 é um dos melhores golpes dele.",
+    "beat": ""
+   },
+   {
+    "raw": "2,1 (with extensions)",
+    "cmds": [
+     "2,1",
+     "2,1~b"
+    ],
+    "why": "High, high jailing que cancela para FLK (+3) ou PAB (+2); mantém pressão no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1 (with extensions)",
+    "cmds": [
+     "df+1",
+     "df+1,2"
+    ],
+    "why": "Pedra angular da ofensiva: bom hitbox e tracking, cancela para weave, duck e sway.",
+    "beat": "Todas as extensões podem ser baixadas ou interrompidas."
+   },
+   {
+    "raw": "QCF+1",
+    "cmds": [
+     "qcf+1"
+    ],
+    "why": "Mid de i16 de longo alcance, keep-out e heat engager; -10 no bloqueio, -3 se cancelado para FLK.",
+    "beat": "Mal rastreia para a esquerda: SSL."
+   },
+   {
+    "raw": "DF+2",
+    "cmds": [
+     "df+2"
+    ],
+    "why": "Mid de avanço de i16 para fish de CH; +14 em CH. Sozinho é -11, com duck in (df+2~f3) é -2.",
+    "beat": "Fraco ao tracking da esquerda: SSL."
+   },
+   {
+    "raw": "1+2",
+    "cmds": [
+     "1+2"
+    ],
+    "why": "Sonic Fang: whiff punisher de i14 com muito alcance e heat engager; -12 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "B+1",
+    "cmds": [
+     "b+1"
+    ],
+    "why": "High de i13 que lança em CH e recupera muito rápido; ótimo keep-out.",
+    "beat": "É high: baixa ou SSL duck."
+   },
+   {
+    "raw": "d+2,1 (with extension)",
+    "cmds": [
+     "d+2,1"
+    ],
+    "why": "Low principal: é -11 sem cancel, -4 com duck cancel; low, mid difícil de bloquear.",
+    "beat": "Lento: reage e castiga ou low parry."
+   },
+   {
+    "raw": "PAB D+1",
+    "cmds": [
+     "PAB.d+1"
+    ],
+    "why": "Low pseudo-homing: +2 em hit e -12 no bloqueio; os jabs de PAB são i12.",
+    "beat": ""
+   },
+   {
+    "raw": "D+1",
+    "cmds": [
+     "d+1"
+    ],
+    "why": "Low de i16 que é -1 em hit e -13 no bloqueio; tracking fraco.",
+    "beat": "É -13 no bloqueio: castiga."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "DF1,2 (and the rest of the extensions)",
+    "cmds": [
+     "df+1,2"
+    ],
+    "how": "As extensões do df+1 baixam-se ou interrompem-se: lança com duck ou mete um botão no meio."
+   },
+   {
+    "raw": "2,1-b, FLK+1",
+    "cmds": [
+     "2,1~b",
+     "FLK.1"
+    ],
+    "how": "Sequência de +3 no bloqueio e frame trap; perde para down jab ou high crush rápido (o jab do flicker é high). Cuidado com 2,1,2 e weave."
+   },
+   {
+    "raw": "FLK 1,D,1",
+    "cmds": [
+     "FLK.1,d,1"
+    ],
+    "how": "É high e dá muito retorno no wall; baixa de vez em quando, mas cuidado com 1,f,1 (mid)."
+   },
+   {
+    "raw": "1,2,1,D,2",
+    "cmds": [
+     "1,2,1,d+2"
+    ],
+    "how": "Low extension muito lenta: reage e castiga ou low parry."
+   },
+   {
+    "raw": "B+1,2",
+    "cmds": [
+     "b+1,2"
+    ],
+    "how": "Fuzzy duck no mínimo; b1,2~1 dá CH launch se te apanhar a baixar."
+   },
+   {
+    "raw": "3,1,f,1,1",
+    "cmds": [
+     "3,1,f+1,1"
+    ],
+    "how": "O último golpe é high: baixa e lança; ele pode adiar ou não terminar a string."
+   },
+   {
+    "raw": "PAB B+1,1,2,1",
+    "cmds": [
+     "PAB.b+1,1,2,1"
+    ],
+    "how": "O 2.º golpe é high: baixa e lança. O 1.º é -19 no bloqueio."
+   },
+   {
+    "raw": "ALB.2",
+    "cmds": [
+     "ALB.2"
+    ],
+    "how": "Muito mais fraco a SSR do que a SSL; cuidado com QCF+1 de perto que rastreia SSR."
+   },
+   {
+    "raw": "Wr,2",
+    "cmds": [
+     "f,F,F+2"
+    ],
+    "how": "Linear: step para qualquer lado; se for bloqueado ele tem +6 e QCF+1 é a opção. SSL (duck) bate as opções comuns."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "-3 into weave (4) or (3)",
+    "cmds": [
+     "WV.4",
+     "WV.3"
+    ],
+    "how": "Muitos não sabem lidar com weave no bloqueio; ex.: QCF1-b para weave. Aprende a lidar com weave."
+   },
+   {
+    "raw": "2,1-b,FLK1,ALB2,UB3",
+    "cmds": [
+     "2,1~b",
+     "FLK.1",
+     "ALB.2",
+     "ub+3"
+    ],
+    "how": "Frame trap: se carregares botão apanham-te; se bloqueares o ALB 2 ele sai com ub3."
+   },
+   {
+    "raw": "FLK 1,D+1 into buttons",
+    "cmds": [
+     "FLK.1,d+1"
+    ],
+    "how": "É 0 no bloqueio: não carregues botões lentos, senão levas B1 em CH ou 1,2,1."
+   },
+   {
+    "raw": "ALB 2 into b+1",
+    "cmds": [
+     "ALB.2",
+     "b+1"
+    ],
+    "how": "ALB 2 é -3 no bloqueio e b+1 sai a seguir; vigia o b+1."
+   },
+   {
+    "raw": "PAB DF1,2 | 4,1,2 | 3,1,2 | B,1,2 into LNH+1",
+    "cmds": [
+     "PAB.df+1,2",
+     "4,1,2",
+     "3,1,2",
+     "b,1,2"
+    ],
+    "how": "Transições LNH são +3 no bloqueio, por isso LNH+1 não é garantido; um jab interrompe. Cuidado com weave/sway/duck."
+   },
+   {
+    "raw": "-9 into B+3,2",
+    "cmds": [
+     "b+3,2"
+    ],
+    "how": "Snake Charmer é -18 no bloqueio: mid check, lança com leitura, ou bloqueia e castiga."
+   }
+  ],
+  "counter": [
+   "SSL duck: bate a maioria dos mids e highs dele de uma só vez; QCF+1 e DF+2 não rastreiam à esquerda.",
+   "Sê paciente: ele tem lows fracos e, sem aberturas para CH, arrisca lows.",
+   "Reconhece os setups de UB+3 depois de df+1 e 1,2,1.",
+   "No wall não baixes: QCF+1, LNH+1 e running 2 são letais; usa movimento ou power crush/botão rápido.",
+   "Personagens com parry vão bem contra ele (quase só soco).",
+   "Não consegue lançar com -15 nem wall splat até -16."
+  ]
+ },
+ "asuka": {
+  "top": [
+   {
+    "raw": "1 (with extensions)",
+    "cmds": [
+     "1",
+     "1,3",
+     "1,1,3"
+    ],
+    "why": "Jab com extensões baixas e médias (1,3 baixo; 1,1,3) que frustram com pokes de pouco dano e mixups prontos.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1",
+     "df+1,2",
+     "df+1,4"
+    ],
+    "why": "df1 decente; em counter hit tem seguimentos garantidos (df+1,2 e df+1,4) que não se interrompem no bloqueio. Boa a +frames junto à parede.",
+    "beat": ""
+   },
+   {
+    "raw": "UF1,2",
+    "cmds": [
+     "uf+1,2"
+    ],
+    "why": "Novo na Season 2, é o punisher de 13f dela. Inseguro sem NWG; com NWG dá F+3+4 grátis em hit e tem ótimo tracking a +frames.",
+    "beat": ""
+   },
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "why": "Baixo de longo alcance, +4 e deixa o oponente agachado. Empurra em hit, permite castigar com f+2; na parede não empurra.",
+    "beat": ""
+   },
+   {
+    "raw": "b+3",
+    "cmds": [
+     "b+3",
+     "b+3,4,3"
+    ],
+    "why": "Keepout forte e incómodo de castigar, i16, -19 no bloqueio. Tem crush alto e baixo na animação.",
+    "beat": ""
+   },
+   {
+    "raw": "d+3+4",
+    "cmds": [
+     "d+3+4"
+    ],
+    "why": "Launcher de counter hit i14 que faz low crush cedo, quase um hopkick seguro. Reseta para neutro com pushback.",
+    "beat": ""
+   },
+   {
+    "raw": "SS.2",
+    "cmds": [
+     "SS.2"
+    ],
+    "why": "Mid muito evasivo i13, inseguro (-13) no bloqueio. Heat engager que faz o oponente hesitar.",
+    "beat": ""
+   },
+   {
+    "raw": "f+1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "why": "Powercrush rapidíssimo i15 com evasão de jab. Bom como ferramenta de pânico e keepout.",
+    "beat": ""
+   },
+   {
+    "raw": "1+2",
+    "cmds": [
+     "1+2"
+    ],
+    "why": "Launcher mid seguro i16 que apanha agachados. Principal mid do 50/50 dela, sobretudo depois do jab em hit.",
+    "beat": ""
+   },
+   {
+    "raw": "d+1+2",
+    "cmds": [
+     "d+1+2"
+    ],
+    "why": "Baixo de knockdown (i20, -18). Dá f+2 garantido só na parede e dá-lhe o install; é o baixo principal de comeback.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "df+1,2",
+    "cmds": [
+     "df+1,2",
+     "df+1,4"
+    ],
+    "how": "Baixa o 2.º hit. O 2.º é garantido se o 1.º for counter hit, por isso cuidado junto à parede; também há df+1,4 como mixup."
+   },
+   {
+    "raw": "b+4,2,3",
+    "cmds": [
+     "b+4,2,3"
+    ],
+    "how": "O 2.º hit é inseguro e o último hit pode ser castigado com launch."
+   },
+   {
+    "raw": "SS+2",
+    "cmds": [
+     "SS+2"
+    ],
+    "how": "Mid i13 a -13 com algum pushback; testa o teu castigo, é abusável se não for castigado."
+   },
+   {
+    "raw": "b+3",
+    "cmds": [
+     "b+3"
+    ],
+    "how": "Launcher mid a -19 com pushback; prepara o castigo específico da tua personagem."
+   },
+   {
+    "raw": "WS+1,4",
+    "cmds": [
+     "ws1,4"
+    ],
+    "how": "Mid seguido de high a partir de agachada; baixa."
+   },
+   {
+    "raw": "f,f+2,1",
+    "cmds": [
+     "f,f+2,1"
+    ],
+    "how": "Mid seguido de high com alcance; baixa. Cuidado: há extensão f,f+2,1+2 a -13."
+   },
+   {
+    "raw": "f+2",
+    "cmds": [
+     "f+2"
+    ],
+    "how": "Mid a -18 que ela usa muito; castiga com launch quando bloqueares."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "3~4",
+    "cmds": [
+     "3~4"
+    ],
+    "how": "Baixo lento; vê-o e bloqueia agachado, senão come combo."
+   },
+   {
+    "raw": "1,1,3",
+    "cmds": [
+     "1,1,3"
+    ],
+    "how": "String fácil de interromper com mash; interrompe depois do 1.º ou 2.º hit."
+   },
+   {
+    "raw": "db+4,4,3",
+    "cmds": [
+     "db+4,4,3"
+    ],
+    "how": "O 2.º baixo dá para dar parry em reação."
+   },
+   {
+    "raw": "df+2 to f+2+3",
+    "cmds": [
+     "df+2",
+     "f+2+3"
+    ],
+    "how": "Depois de df+2 bloqueado ela pode usar punch sabaki; não carregues em socos ou és apanhado."
+   }
+  ],
+  "counter": [
+   "Ela é fraca a SSR de perto, sobretudo nos pokes principais.",
+   "O tracking dos pokes é fraco; dá sidestep.",
+   "Faz backdash fora da parede: o alcance do d+1+2 é limitado.",
+   "Sê paciente e não faças mash; ela quer que carregues para te apanhar com moves de pânico.",
+   "Os baixos dela são lentos, por isso dá para fazer counter hit durante os pokes.",
+   "Jab e generics fracos, sem followup natural após df1."
+  ]
+ },
+ "clive": {
+  "top": [
+   {
+    "raw": "1+2",
+    "cmds": [
+     "1+2"
+    ],
+    "why": "Heat engager rápido i13, tracking medíocre.",
+    "beat": "-9 no bloqueio."
+   },
+   {
+    "raw": "df1",
+    "cmds": [
+     "df+1",
+     "df+1,2",
+     "df+1,4"
+    ],
+    "why": "i14, -3 no bloqueio, mas o sidestep dele cobre. Tem extensões df1,2 e df1,4.",
+    "beat": ""
+   },
+   {
+    "raw": "2,2",
+    "cmds": [
+     "2,2",
+     "2,2,1",
+     "2,2,2"
+    ],
+    "why": "2,2,1 dá wallsplat confirmável em CH; 2,2,2 ou 2,2 para PHX para mixups.",
+    "beat": ""
+   },
+   {
+    "raw": "d1",
+    "cmds": [
+     "d+1"
+    ],
+    "why": "i18, +2 e força o oponente a agachar; abre mind game ou 50/50 de full crouch.",
+    "beat": ""
+   },
+   {
+    "raw": "SS 2,1",
+    "cmds": [
+     "SS.2,1"
+    ],
+    "why": "Alcance enorme, heat engager confirmável i17. Launcher no heat dash.",
+    "beat": ""
+   },
+   {
+    "raw": "FC df+2",
+    "cmds": [
+     "FC.df+2"
+    ],
+    "why": "i19, -13, bom dano e homing.",
+    "beat": "-13 no bloqueio: castiga."
+   },
+   {
+    "raw": "b3",
+    "cmds": [
+     "b+3"
+    ],
+    "why": "Parry de 5f com duas opções de ZAN: levar ou dano.",
+    "beat": ""
+   },
+   {
+    "raw": "f+2,2",
+    "cmds": [
+     "f+2,2",
+     "f+2,2,2"
+    ],
+    "why": "Como o 2,2 mas heat engager confirmável em CH com f2,2,2.",
+    "beat": ""
+   },
+   {
+    "raw": "b4",
+    "cmds": [
+     "b+4"
+    ],
+    "why": "Launcher seguro de counter hit i18.",
+    "beat": ""
+   },
+   {
+    "raw": "ws3",
+    "cmds": [
+     "ws3"
+    ],
+    "why": "Mid seguro i20 com homing, wallsplat e bom dano.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "f2,1",
+    "cmds": [
+     "f+2,1"
+    ],
+    "how": "Baixa o 2.º hit."
+   },
+   {
+    "raw": "df1,2",
+    "cmds": [
+     "df+1,2"
+    ],
+    "how": "Baixa o 2.º hit."
+   },
+   {
+    "raw": "f3",
+    "cmds": [
+     "f+3"
+    ],
+    "how": "-14 no bloqueio; castiga quem entra em pânico."
+   },
+   {
+    "raw": "db4",
+    "cmds": [
+     "db+4"
+    ],
+    "how": "Rápido mas lança-se: castiga com launcher."
+   },
+   {
+    "raw": "2,2,2",
+    "cmds": [
+     "2,2,2"
+    ],
+    "how": "Agora é -11 depois dos nerfs; castiga."
+   },
+   {
+    "raw": "2,2,1+2",
+    "cmds": [
+     "2,2,1+2"
+    ],
+    "how": "Tens 10 frames para interromper e dar sidestep."
+   },
+   {
+    "raw": "FC df+2",
+    "cmds": [
+     "FC.df+2"
+    ],
+    "how": "-13 agora; castiga."
+   },
+   {
+    "raw": "b2",
+    "cmds": [
+     "b+2"
+    ],
+    "how": "Tens 10 frames para interromper; não fiques passivo com os +frames."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "PHX 2",
+    "cmds": [
+     "PHX.2",
+     "PHX.2,f+3"
+    ],
+    "how": "Segue para f3 que esmaga muitos jabs e alguns mids; aprende a defender o PHX e o que ele consegue dali."
+   }
+  ],
+  "counter": [
+   "Dá sidestep nos +frames dele: a +1 a +5 não tem opções para apanhar o step.",
+   "Fraco a sidestep dos dois lados.",
+   "Interrompe o rekka e joga com a cabeça dele.",
+   "Aprende em practice como defender o PHX.",
+   "Não tem mid homing seguro bom.",
+   "Dano médio e mixups difíceis de montar."
+  ]
+ },
+ "fahkumram": {
+  "top": [
+   {
+    "raw": "3",
+    "cmds": [
+     "3",
+     "3,1",
+     "3,4~3",
+     "3,4~4"
+    ],
+    "why": "Poke mid i13 com grande alcance; 3,1 é +7 em hit e 3,4 dá combos em CH (3,4~4 é +3 com wallsplat).",
+    "beat": "Se o oponente baixar depois do 1.º hit usa 3,4."
+   },
+   {
+    "raw": "3+4",
+    "cmds": [
+     "3+4"
+    ],
+    "why": "Mid i18 com ótimo tracking à esquerda; launcher e wallsplat em CH.",
+    "beat": "SSL."
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1",
+     "df+1,4",
+     "df+1,4~3",
+     "df+1,4~4"
+    ],
+    "why": "Mid i15 com tracking à esquerda e várias extensões.",
+    "beat": ""
+   },
+   {
+    "raw": "df+4",
+    "cmds": [
+     "df+4",
+     "df+4,1",
+     "df+4,3"
+    ],
+    "why": "Mid i16 de grande alcance, tracking à direita; df+4,1 é high seguro e df+4,3 é mid a -12.",
+    "beat": ""
+   },
+   {
+    "raw": "b,f+4",
+    "cmds": [
+     "b,f+4"
+    ],
+    "why": "Launcher normal de grande alcance com tracking à direita.",
+    "beat": "SSR."
+   },
+   {
+    "raw": "d+4",
+    "cmds": [
+     "d+4"
+    ],
+    "why": "Baixo rápido, -15 no bloqueio, grande alcance e tracking; acerta no chão e transita para throw em CH.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f+3",
+    "cmds": [
+     "f,f+3"
+    ],
+    "why": "Baixo de grande alcance, -14 no bloqueio, +4 em hit, tracking à esquerda; acerta no chão.",
+    "beat": ""
+   },
+   {
+    "raw": "b+3",
+    "cmds": [
+     "b+3"
+    ],
+    "why": "High homing rápido i16, heat engager e wallsplat.",
+    "beat": ""
+   },
+   {
+    "raw": "d+1",
+    "cmds": [
+     "d+1"
+    ],
+    "why": "Mid i18; combo em CH com ws 1,2. Não dá para dar parry e acerta no chão.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f,f+3",
+    "cmds": [
+     "f,f,f+3"
+    ],
+    "why": "Mid +6 de grande alcance, wallsplat e não leva parry.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "3,1",
+    "cmds": [
+     "3,1"
+    ],
+    "how": "Baixa o 2.º hit e castiga."
+   },
+   {
+    "raw": "df+1,4",
+    "cmds": [
+     "df+1,4"
+    ],
+    "how": "Baixa o 2.º hit e castiga."
+   },
+   {
+    "raw": "3+4",
+    "cmds": [
+     "3+4"
+    ],
+    "how": "Sidestep para a esquerda."
+   },
+   {
+    "raw": "b,f+4",
+    "cmds": [
+     "b,f+4"
+    ],
+    "how": "Sidestep para a direita."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "GRF f+2,1,2",
+    "cmds": [
+     "GRF.f+2,1,2"
+    ],
+    "how": "O último hit é +2 no bloqueio; dá sidestep, senão ele ganha muito."
+   },
+   {
+    "raw": "GRF d+3,4, 3~4",
+    "cmds": [
+     "GRF.d+3,4",
+     "GRF.3~4"
+    ],
+    "how": "String para knowledge check que leva ao mix de Rama; respeita-a."
+   }
+  ],
+  "counter": [
+   "Sidewalk fraco; ele dá sidestep mas não anda bem de lado.",
+   "Todos os baixos dele são pelo menos -13 no bloqueio: castiga.",
+   "Mixups arriscados."
+  ]
+ },
+ "jack-8": {
+  "top": [
+   {
+    "raw": "2",
+    "cmds": [
+     "2",
+     "2,1"
+    ],
+    "why": "Jab de alcance excecional para iniciar ofensiva e controlar espaço; 2,1 é mid seguro (-3) para apanhar quem baixa.",
+    "beat": "Quem faz mash perde para vários jabs."
+   },
+   {
+    "raw": "db+1",
+    "cmds": [
+     "db+1"
+    ],
+    "why": "O melhor baixo dele, i12; deixa-o em FC para continuar mixups com ws2 e hFC.db+1.",
+    "beat": "Sidestep, bloquear ou backdash fazem-no falhar."
+   },
+   {
+    "raw": "3",
+    "cmds": [
+     "3",
+     "3,1+2"
+    ],
+    "why": "Provavelmente a melhor entrada para GMH. Em CH com GMH.4 é combo natural para heat engager; sem parry, sequência não se baixa.",
+    "beat": "Mash e baixar perdem para 3,1+2."
+   },
+   {
+    "raw": "1,1",
+    "cmds": [
+     "1,1"
+    ],
+    "why": "Transição forte para GMH, i12, 32 de dano natural; 2.º hit em CH dá GMH.3 ou GMH.f+1. Inseguro sem transição.",
+    "beat": "SWL block anula as opções de GMH."
+   },
+   {
+    "raw": "f,f,F+1+2",
+    "cmds": [
+     "f,f,F+1+2"
+    ],
+    "why": "Corrida com hitbox baixa, útil em oki; +4 e 10 de chip no bloqueio. Lento em neutro.",
+    "beat": ""
+   },
+   {
+    "raw": "SS2",
+    "cmds": [
+     "SS.2"
+    ],
+    "why": "Keepout principal e pressão: +9, 6 de chip, deixa o oponente longe.",
+    "beat": ""
+   },
+   {
+    "raw": "b+2",
+    "cmds": [
+     "b+2"
+    ],
+    "why": "Mid heat engager i19 para misturar com os baixos; +2 e melhor na parede.",
+    "beat": ""
+   },
+   {
+    "raw": "df+4",
+    "cmds": [
+     "df+4"
+    ],
+    "why": "Mid com tracking quase homing; em CH dá b+1+2, f+1,1 ou throws agachado. Seguro mas -9.",
+    "beat": ""
+   },
+   {
+    "raw": "hFC.db+1",
+    "cmds": [
+     "hFC.db+1",
+     "hFC.db+1,1,1"
+    ],
+    "why": "Outro baixo principal, acerta no chão; excelente na parede onde a string completa dá wallsplat.",
+    "beat": ""
+   },
+   {
+    "raw": "ws2",
+    "cmds": [
+     "ws2",
+     "ws2,4",
+     "ws2,1"
+    ],
+    "why": "Mid principal para misturar com hFC.db+1; ws2,4 é high wallsplat e ws2,1 launcher em CH.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "3,1+2",
+    "cmds": [
+     "3,1+2"
+    ],
+    "how": "Castiga com ws4."
+   },
+   {
+    "raw": "ws2,4",
+    "cmds": [
+     "ws2,4"
+    ],
+    "how": "A -14 em FC se bloqueada; vale a pena baixar de vez em quando (o mixup é ws2,1)."
+   },
+   {
+    "raw": "b+4,4",
+    "cmds": [
+     "b+4,4"
+    ],
+    "how": "Interrompe antes do 2.º hit com moves i10."
+   },
+   {
+    "raw": "b+1+2",
+    "cmds": [
+     "b+1+2"
+    ],
+    "how": "-19 no bloqueio; conhece o teu castigo de longo alcance, senão é abusável."
+   },
+   {
+    "raw": "f+1,1",
+    "cmds": [
+     "f+1,1"
+    ],
+    "how": "O 2.º hit baixa-se; não há extensão mid."
+   },
+   {
+    "raw": "f,f+1+2",
+    "cmds": [
+     "f,f+1+2"
+    ],
+    "how": "Launcher homing de longo alcance a -15; castiga com launcher i15 (hopkick castiga e cobre a extensão baixa)."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "1,1",
+    "cmds": [
+     "1,1"
+    ],
+    "how": "Se carregares entre os hits ele faz GMH.f1 ou GMH.3 em CH; se congelares ele agarra ou toma frames com ss2."
+   },
+   {
+    "raw": "2",
+    "cmds": [
+     "2"
+    ],
+    "how": "Jab para throw é fluxo comum; se devolveres jab ele pode ir para d+1+2."
+   },
+   {
+    "raw": "FC.df+1,2,1,1",
+    "cmds": [
+     "FC.df+1,2,1,1"
+    ],
+    "how": "String windmill: baixa o último hit high, depois launch grátis com df2."
+   },
+   {
+    "raw": "ub+1+2",
+    "cmds": [
+     "ub+1+2"
+    ],
+    "how": "Se acertar em aberto ele corre e faz 3 d para GMH.f1 contra quem defende para trás."
+   }
+  ],
+  "counter": [
+   "Moves dele são fracos a SSL; o jab 2 e o jogo em FC não castigam muito o step.",
+   "Ataca primeiro com jabs: ele tem problemas defensivos fora dos powercrushes.",
+   "Mantém a calma: não faças mash em momentos errados que ele dá muito dano.",
+   "Sidestep fraco e hurtbox grande.",
+   "Falta-lhe um bom check homing.",
+   "O único mid i13 é b+4,4, mais um frametrap."
+  ]
+ },
+ "kuma": {
+  "top": [
+   {
+    "raw": "b,f+2",
+    "cmds": [
+     "b,f+2"
+    ],
+    "why": "i15 com launch em CH, muito bom alcance e tracking à direita.",
+    "beat": ""
+   },
+   {
+    "raw": "df+2,1",
+    "cmds": [
+     "df+2,1"
+    ],
+    "why": "Um dos melhores launchers i15, alcance enorme e ótimo punisher de whiff.",
+    "beat": ""
+   },
+   {
+    "raw": "b+1+2",
+    "cmds": [
+     "b+1+2"
+    ],
+    "why": "i18, high-mid homing e heat engager com muito alcance; lança após heat dash.",
+    "beat": ""
+   },
+   {
+    "raw": "FC 1",
+    "cmds": [
+     "FC.1"
+    ],
+    "why": "Seguro no bloqueio (-8) e +2 em hit.",
+    "beat": ""
+   },
+   {
+    "raw": "WR 1+2",
+    "cmds": [
+     "f,F,F+1+2"
+    ],
+    "why": "Faz high crush, é +3 no bloqueio e heat engager.",
+    "beat": ""
+   },
+   {
+    "raw": "u+1+2",
+    "cmds": [
+     "u+1+2"
+    ],
+    "why": "Só -3 no bloqueio, bom para knowledge checks e entra em hunting stance.",
+    "beat": ""
+   },
+   {
+    "raw": "HBS d+1+2",
+    "cmds": [
+     "HBS.d+1+2"
+    ],
+    "why": "Launch em CH, tracking à direita e bom alcance.",
+    "beat": ""
+   },
+   {
+    "raw": "db+1,2**",
+    "cmds": [
+     "db+1,2"
+    ],
+    "why": "+3 no bloqueio se carregado por inteiro e entra em hunting stance.",
+    "beat": ""
+   },
+   {
+    "raw": "HBS f+1+2",
+    "cmds": [
+     "HBS.f+1+2"
+    ],
+    "why": "Throw difícil de ver e sem break; é sempre adivinhação.",
+    "beat": ""
+   },
+   {
+    "raw": "HBS df+1",
+    "cmds": [
+     "HBS.df+1"
+    ],
+    "why": "Novo, -7 no bloqueio, homing, launch em CH e wallsplat; permite rage art depois.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "B+2,1",
+    "cmds": [
+     "b+2,1",
+     "b+2,2"
+    ],
+    "how": "Mid-high: baixa. Também há b+2,2 mid-mid a -10."
+   },
+   {
+    "raw": "1,2",
+    "cmds": [
+     "1,2",
+     "1,1"
+    ],
+    "how": "O 2.º hit é high: baixa. Há também 1,1 a -15."
+   },
+   {
+    "raw": "1,1,1",
+    "cmds": [
+     "1,1,1"
+    ],
+    "how": "String a -16, 2.º hit já a -15; castiga."
+   },
+   {
+    "raw": "2,1,3",
+    "cmds": [
+     "2,1,3"
+    ],
+    "how": "Punish de 10 frames dele; o último hit é baixo e bloqueia-se agachado."
+   },
+   {
+    "raw": "Df 1,2",
+    "cmds": [
+     "df+1,2"
+    ],
+    "how": "2.º hit a -11; castiga."
+   },
+   {
+    "raw": "Df+1,2,1+2",
+    "cmds": [
+     "df+1,2,1+2"
+    ],
+    "how": "Último hit a -14 e fica em FC; castiga."
+   },
+   {
+    "raw": "2,1,2",
+    "cmds": [
+     "2,1,2"
+    ],
+    "how": "Último hit launcher normal a -13/-14; castiga."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "u 1+2 hold d and press 1+2",
+    "cmds": [
+     "u+1+2"
+    ],
+    "how": "Fluxo bom para ranks baixos: se jabares ele faz high crush e lança."
+   },
+   {
+    "raw": "F1 into B F 2",
+    "cmds": [
+     "f+1",
+     "b,f+2"
+    ],
+    "how": "Se jabares depois de F1 levas CH launch por causa do high crush."
+   },
+   {
+    "raw": "F1 into db4",
+    "cmds": [
+     "f+1",
+     "db+4"
+    ],
+    "how": "Igual: jab após F1 leva CH launch por high crush."
+   },
+   {
+    "raw": "d,df,f+2,2",
+    "cmds": [
+     "d,df,f+2,2",
+     "d,df,f+2,1"
+    ],
+    "how": "O 2.º hit baixo dá combo em hit mas lança-se no bloqueio; é mais lento que o mid e dá para bloquear em reação."
+   }
+  ],
+  "counter": [
+   "Fraco a sidestep para a direita.",
+   "Os moves carregados são fáceis de dar step nos dois lados.",
+   "Cuidado com baixos: as pernas curtas fazem muitos baixos falhar.",
+   "Pouco movimento: tem de adivinhar e bloquear mais.",
+   "Hitbox grande, por isso sofre mais dano em combos."
+  ]
+ },
+ "lee": {
+  "top": [
+   {
+    "raw": "f,f+2",
+    "cmds": [
+     "f,f+2"
+    ],
+    "why": "Longo alcance, +2 no bloqueio e CH launch; faz chip.",
+    "beat": "Não castigues por whiff com high."
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1"
+    ],
+    "why": "O mid principal, i13, -1 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "1+2",
+    "cmds": [
+     "1+2"
+    ],
+    "why": "Segundo melhor mid, homing, vai para HMS (3+4) ou mix agachado.",
+    "beat": ""
+   },
+   {
+    "raw": "f+3,3,3,3,3,4",
+    "cmds": [
+     "f+3,3,3,3,3,4"
+    ],
+    "why": "Punisher de whiff ideal, i15, -9 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "b+3,3",
+    "cmds": [
+     "b+3,3"
+    ],
+    "why": "Dano baixo mas os frames (-12 no bloqueio) obrigam a respeitá-lo.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f+4",
+    "cmds": [
+     "f,f+4"
+    ],
+    "why": "Launcher CH seguro (-5) que se pode atirar sempre.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f+3",
+    "cmds": [
+     "f,f+3"
+    ],
+    "why": "Mid de longo alcance e uma das poucas formas seguras de aceder ao heat.",
+    "beat": ""
+   },
+   {
+    "raw": "b+4",
+    "cmds": [
+     "b+4"
+    ],
+    "why": "Ótimo keepout i20, -3 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "df+4",
+    "cmds": [
+     "df+4"
+    ],
+    "why": "Poke com mais alcance que df1; vai para HMS para mind games.",
+    "beat": ""
+   },
+   {
+    "raw": "FC df+4",
+    "cmds": [
+     "FC.df+4"
+    ],
+    "why": "Baixo rápido de FC, -14 no bloqueio, arriscado em alguns matchups.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "HMS",
+    "cmds": [
+     "HMS"
+    ],
+    "how": "Vence a maioria da stance com sidestep e baixar a tempo."
+   },
+   {
+    "raw": "d+4,4,4,4",
+    "cmds": [
+     "d+4,4,4,4"
+    ],
+    "how": "Dá low parry aos baixos seguintes mesmo que o anterior acerte."
+   },
+   {
+    "raw": "df+4,4 | 4,4,4 | HMS 1,1,1",
+    "cmds": [
+     "df+4,4",
+     "4,4,4",
+     "HMS.1,1,1"
+    ],
+    "how": "Baixa o último hit; não há mixup."
+   },
+   {
+    "raw": "4,3,4",
+    "cmds": [
+     "4,3,4"
+    ],
+    "how": "Baixa o 2.º hit e castiga depressa."
+   },
+   {
+    "raw": "f,f+2",
+    "cmds": [
+     "f,f+2"
+    ],
+    "how": "Não tentes punir whiff com high."
+   },
+   {
+    "raw": "HMS 3",
+    "cmds": [
+     "HMS.3"
+    ],
+    "how": "Baixa sempre, mesmo que carregues nele."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "f,f+4",
+    "cmds": [
+     "f,f+4"
+    ],
+    "how": "Sempre que esperes um jab, ele atira isto; cuidado."
+   },
+   {
+    "raw": "HMS 1+2 into HMS 3",
+    "cmds": [
+     "HMS.1+2",
+     "HMS.3"
+    ],
+    "how": "Move seguro que vai para powercrush; respeita."
+   },
+   {
+    "raw": "HMS 1+2 into punch parry",
+    "cmds": [
+     "HMS.1+2"
+    ],
+    "how": "Vence jabs e df1 rápidos; não carregues."
+   },
+   {
+    "raw": "d+4,4,4,4 HMS",
+    "cmds": [
+     "d+4,4,4,4"
+    ],
+    "how": "O último mid é -11 com pushback enorme; muitos tentam punir demais e falham."
+   },
+   {
+    "raw": "Slide",
+    "cmds": [
+     "slide"
+    ],
+    "how": "Do alcance certo é mais seguro ou até seguro."
+   }
+  ],
+  "counter": [
+   "Os melhores moves dele são highs: high crush é bom (exceto se hopkicka muito).",
+   "Os counter hits rápidos dele são castigáveis: não exageres, castiga ou fica frame tight.",
+   "Tracking mau: dá para dar step em reads apesar do 1+2.",
+   "Os dois homings fora do heat são lentos.",
+   "Baixos arriscados.",
+   "Alguns moves falham sem motivo."
+  ]
+ },
+ "lili": {
+  "top": [
+   {
+    "raw": "df3",
+    "cmds": [
+     "df+3"
+    ],
+    "why": "Mid i20, +3 no bloqueio e força agachar; ferramenta de CH e pressão que tapa opções.",
+    "beat": ""
+   },
+   {
+    "raw": "b1",
+    "cmds": [
+     "b+1"
+    ],
+    "why": "Mid de pressão i17, -8 no bloqueio mas neutro ou -2 se transitar para Dew Glide (segurar f).",
+    "beat": ""
+   },
+   {
+    "raw": "d1,2",
+    "cmds": [
+     "d+1,2"
+    ],
+    "why": "Baixo-high rápido, quase impossível de ver, combo natural e +3 em hit; pode transitar para full crouch.",
+    "beat": ""
+   },
+   {
+    "raw": "3,1",
+    "cmds": [
+     "3,1",
+     "3,2"
+    ],
+    "why": "Whiff punisher de longo alcance, i15, heat engager; 1.º hit é mid sem parry, -11 no bloqueio e deixa em backturn.",
+    "beat": ""
+   },
+   {
+    "raw": "df4,4",
+    "cmds": [
+     "df+4,4"
+    ],
+    "why": "String mid-baixo i13, combo natural, tracking muito bom para ela; check rápido junto com df1.",
+    "beat": ""
+   },
+   {
+    "raw": "DEW 3+4 (qcf+3+4)",
+    "cmds": [
+     "DEW.3+4",
+     "qcf+3+4"
+    ],
+    "why": "Pressão forte, +6 no bloqueio, evasão alta e baixa em momentos distintos; i12-14. Pode levar step por ser double high.",
+    "beat": ""
+   },
+   {
+    "raw": "d3",
+    "cmds": [
+     "d+3"
+    ],
+    "why": "Um dos baixos de maior alcance, com bom tracking e quase invisível; +1/+2 em hit.",
+    "beat": ""
+   },
+   {
+    "raw": "f4",
+    "cmds": [
+     "f+4"
+    ],
+    "why": "Keepout, -9 no bloqueio com pushback; snipa por CH launch.",
+    "beat": ""
+   },
+   {
+    "raw": "ff4",
+    "cmds": [
+     "f,f+4"
+    ],
+    "why": "Baixo icónico, +10 em hit com mixups de backturn (bt1,4 heat engager i8, bt1,2 knockdown).",
+    "beat": ""
+   },
+   {
+    "raw": "f1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "why": "Mid i14 com transição de backturn: -3 e seguro em backturn.",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "d3+4",
+    "cmds": [
+     "d+3+4"
+    ],
+    "how": "Launcher evasivo mas -21; castiga com launch sempre."
+   },
+   {
+    "raw": "u3+4",
+    "cmds": [
+     "u+3+4"
+    ],
+    "how": "Launcher evasivo e seguro, usado em pânico; faz bait, dá step ou backdash e lança."
+   },
+   {
+    "raw": "ws1,2,4",
+    "cmds": [
+     "ws1,2,4"
+    ],
+    "how": "Abusável com dew glide; baixa e lança o 2.º hit."
+   },
+   {
+    "raw": "db4",
+    "cmds": [
+     "db+4"
+    ],
+    "how": "Um dos sweeps mais lentos (i30, -24); baixa e lança, ou interrompe com mid."
+   },
+   {
+    "raw": "df4,4",
+    "cmds": [
+     "df+4,4"
+    ],
+    "how": "Bloqueia ou dá parry ao baixo; só tem extensão baixa, é telegrafada."
+   },
+   {
+    "raw": "df3+4",
+    "cmds": [
+     "df+3+4"
+    ],
+    "how": "Foge com sidewalk ou backdash, ou interrompe com downjab; cuidado com opções que vencem o downjab."
+   },
+   {
+    "raw": "3,1 | 3,2",
+    "cmds": [
+     "3,1",
+     "3,2"
+    ],
+    "how": "Punch parry apanha ambos; é heat engager comum."
+   },
+   {
+    "raw": "Feisty Rabbit Mix",
+    "cmds": [
+     "Feisty Rabbit"
+    ],
+    "how": "Fica no chão para evitar os mids e só levar o baixo ou qcf3; levanta-te seguro quando ela perder vantagem."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "bt d2 into ws1,2,4",
+    "cmds": [
+     "bt.d+2",
+     "ws1,2,4"
+    ],
+    "how": "Fluxo em ranks baixos porque não dá para carregar no meio; está a -12/-14, castiga."
+   },
+   {
+    "raw": "d223 | ss1+2 | 2,4 | f3 into d3+4",
+    "cmds": [
+     "d+2,2,3",
+     "ss1+2",
+     "2,4",
+     "f+3",
+     "d+3+4"
+    ],
+    "how": "Moves seguros; d3+4 é evasivo e lança quem carrega highs ou mids altos."
+   },
+   {
+    "raw": "ff4b into bt 1+2 or bt d3+4",
+    "cmds": [
+     "f,f+4",
+     "bt.1+2",
+     "bt.d+3+4"
+    ],
+    "how": "Root of Evil dá super plus; qualquer coisa do backturn apanha o oponente em CH."
+   },
+   {
+    "raw": "df3 or qcf3+4 into df4,4",
+    "cmds": [
+     "df+3",
+     "qcf+3+4",
+     "df+4,4"
+    ],
+    "how": "Frame traps sem step possível; o stomp baixo pode ser atrasado. Abusado em ranks baixos."
+   }
+  ],
+  "counter": [
+   "Bloqueia mids principalmente: os baixos dela incomodam mas fazem menos dano que os mids de alcance.",
+   "Pressiona com moves rápidos e com tracking: ela gira à volta de i20.",
+   "Dá sidestep e backdash para a fazer falhar a aproximação.",
+   "Tracking fraco: muitos moves dela levam step.",
+   "Fácil de interromper e dar CH launch com moves rápidos."
+  ]
+ },
+ "raven": {
+  "top": [
+   {
+    "raw": "WS 2",
+    "cmds": [
+     "ws2"
+    ],
+    "why": "Launcher CH seguro de 13f a partir de agachado; ferramenta principal de CH dele. Cotovelo, não leva parry.",
+    "beat": "-8 no bloqueio: toma o turno."
+   },
+   {
+    "raw": "df+3",
+    "cmds": [
+     "df+3"
+    ],
+    "why": "Launcher CH high i16-17 que faz high crush; bom contra jabs e highs rápidos.",
+    "beat": ""
+   },
+   {
+    "raw": "df+1",
+    "cmds": [
+     "df+1",
+     "df+1,4"
+    ],
+    "why": "i14, tracking ótimo para os dois lados, só -2 no bloqueio; df+1,4 faz o oponente hesitar.",
+    "beat": ""
+   },
+   {
+    "raw": "db+2,1",
+    "cmds": [
+     "db+2,1"
+    ],
+    "why": "Mid i13 que vai para BT; alcance e tracking longos, com follow-up high.",
+    "beat": ""
+   },
+   {
+    "raw": "1+2",
+    "cmds": [
+     "1+2"
+    ],
+    "why": "Mid heat engager seguro i14.",
+    "beat": ""
+   },
+   {
+    "raw": "f+1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "why": "Mid powercrush high com alcance enorme; bom whiff punisher.",
+    "beat": ""
+   },
+   {
+    "raw": "FC df+3",
+    "cmds": [
+     "FC.df+3"
+    ],
+    "why": "Baixo i20-22 que vai para BT; em CH dá BT f+3+4 garantido; -9 no bloqueio.",
+    "beat": ""
+   },
+   {
+    "raw": "BT 1,4",
+    "cmds": [
+     "BT.1,4"
+    ],
+    "why": "Jab i8 com follow-up que lança em CH; desencoraja o oponente de carregar em BT.",
+    "beat": ""
+   },
+   {
+    "raw": "BT f+3",
+    "cmds": [
+     "BT.f+3"
+    ],
+    "why": "Mid seguro i13 de BT; em CH é +14; check principal de mid.",
+    "beat": ""
+   },
+   {
+    "raw": "FC df+3+4",
+    "cmds": [
+     "FC.df+3+4"
+    ],
+    "why": "Hellsweep de FC; lança no bloqueio e dá soulzone depois do hit.",
+    "beat": "Lança no bloqueio (-23)."
+   }
+  ],
+  "anti": [
+   {
+    "raw": "WS 2",
+    "cmds": [
+     "ws2"
+    ],
+    "how": "-8 no bloqueio: toma o teu turno depois de bloquear."
+   },
+   {
+    "raw": "f,f,f+3",
+    "cmds": [
+     "f,f,f+3"
+    ],
+    "how": "Aproximação comum; dá step para os dois lados."
+   },
+   {
+    "raw": "Any clone move",
+    "cmds": [
+     "clone"
+    ],
+    "how": "Fora do heat os clones roxos são -13: castiga. Em heat (dourados) são -3: não são plus."
+   },
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "how": "Baixo saltado de 28f, só -12 no bloqueio; castiga."
+   },
+   {
+    "raw": "db+2,1",
+    "cmds": [
+     "db+2,1"
+    ],
+    "how": "O 2.º hit é high: baixa e lança."
+   },
+   {
+    "raw": "FC df+3+4",
+    "cmds": [
+     "FC.df+3+4"
+    ],
+    "how": "Hellsweep; segura f depois de levar para evitar os mixups de soulzone."
+   },
+   {
+    "raw": "f+1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "how": "Powercrush a -13 no bloqueio; castiga."
+   },
+   {
+    "raw": "qcf 1+2",
+    "cmds": [
+     "qcf+1+2"
+    ],
+    "how": "Fica agachado a 0 no bloqueio; cuidado com ws2 e sweep de FC."
+   },
+   {
+    "raw": "qcf 1 -> SZN",
+    "cmds": [
+     "qcf+1"
+    ],
+    "how": "Transição para SZN no bloqueio; interrompe com mid de 15f ou menos com hitbox alta o suficiente para acertar SZN 3+4."
+   },
+   {
+    "raw": "d+4",
+    "cmds": [
+     "d+4"
+    ],
+    "how": "-2 em hit; se ele forçar crouch mix, df+1 vence tudo menos o jab baixo."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "db+3",
+    "cmds": [
+     "db+3"
+    ],
+    "how": "Baixo saltado lento; engana quem não conhece o matchup; bloqueia e castiga."
+   },
+   {
+    "raw": "df+1 into ws+2 (or df+3)",
+    "cmds": [
+     "df+1",
+     "ws2",
+     "df+3"
+    ],
+    "how": "A -2 ele agacha para vencer jabs com WS 2; não carregues em highs rápidos."
+   },
+   {
+    "raw": "b+4,B+4",
+    "cmds": [
+     "b+4,B+4",
+     "b+4,B+4~3,3+4"
+    ],
+    "how": "Mid-mid +1 no bloqueio com mixup baixo; interrompível com move até 15f, mas a string em si é jailing."
+   },
+   {
+    "raw": "uf+3+4",
+    "cmds": [
+     "uf+3+4"
+    ],
+    "how": "Seguimento mid a -25 ou string baixa (uf+3+4,4,2): dá low parry ao baixo ou lança o mid."
+   },
+   {
+    "raw": "BT b2,4",
+    "cmds": [
+     "BT.b+2,4"
+    ],
+    "how": "Teleporta para BT, agachado ou de frente, a +0."
+   },
+   {
+    "raw": "SZN 3",
+    "cmds": [
+     "SZN.3"
+    ],
+    "how": "Teleporta para BT, agachado ou de frente, a -1."
+   },
+   {
+    "raw": "SZN 3+4",
+    "cmds": [
+     "SZN.3+4"
+    ],
+    "how": "Launcher mid lento mas muito evasivo; desencoraja pressionar contra SZN."
+   },
+   {
+    "raw": "BT f+4 | FC df+3",
+    "cmds": [
+     "BT.f+4",
+     "FC.df+3"
+    ],
+    "how": "Ambos os baixos -9 no bloqueio e deixam-no em BT; fluxo comum é escape parry ou attack parry."
+   }
+  ],
+  "counter": [
+   "Não dês step demais em neutro: db+2 e df+1 acompanham; espera um move que ceda o turno. Se deres step, direita cobre a maioria.",
+   "Não sejas demasiado passivo: tem poucos moves plus; um hopkick ocasional contra stance/wavedash faz-o pensar.",
+   "Conhece os castigos: tem muitos moves castigáveis.",
+   "Soulzone: interrompe quase todas as strings com mid de 15f ou menos com hitbox suficientemente alta.",
+   "BT dele é fraco a sidestep esquerda e sidestep esquerda seguido de baixar."
+  ]
+ },
+ "victor": {
+  "top": [
+   {
+    "raw": "d+2",
+    "cmds": [
+     "d+2"
+    ],
+    "why": "O move mais versátil: corte para baixo, heat engager em hit e combo completo com heat dash cancel. Zero no bloqueio com pushback; i18 e linear.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f,f+2",
+    "cmds": [
+     "f,f,f+2"
+    ],
+    "why": "Principal move de aproximação, ligeiramente plus no bloqueio, CH launch e cancela para IAI. Fraco a SSR.",
+    "beat": ""
+   },
+   {
+    "raw": "f,f,f+1+2",
+    "cmds": [
+     "f,f,f+1+2"
+    ],
+    "why": "Série de cortes baixos a +4 em hit; transita para IAI exceto em whiff. -14 no bloqueio e fraco a SSR.",
+    "beat": ""
+   },
+   {
+    "raw": "1+2",
+    "cmds": [
+     "1+2"
+    ],
+    "why": "Empurrão mid rápido, +4 em hit, -9 no bloqueio, combo completo em CH; frametrap depois de d+2.",
+    "beat": ""
+   },
+   {
+    "raw": "db+4",
+    "cmds": [
+     "db+4"
+    ],
+    "why": "Baixo rápido que faz high crush, deixa-o +4 em FC; combo completo em CH; keepout contra avanços. Arriscado.",
+    "beat": ""
+   },
+   {
+    "raw": "b+1+2",
+    "cmds": [
+     "b+1+2"
+    ],
+    "why": "Powercrush, high i19 com wallsplat, -9 no bloqueio e knockdown em hit. Ferramenta defensiva sem tracking.",
+    "beat": ""
+   },
+   {
+    "raw": "b+2",
+    "cmds": [
+     "b+2"
+    ],
+    "why": "High i10 tipo parry com gadget; em CH atordoa 14 frames e dá f+4,1 para heat engager.",
+    "beat": ""
+   },
+   {
+    "raw": "f+1+2",
+    "cmds": [
+     "f+1+2"
+    ],
+    "why": "Corte longo e lento de grande dano, heat engager que acerta no chão (oki). Linear e fraco a SSR, mas tracking forte a SSL.",
+    "beat": ""
+   },
+   {
+    "raw": "ws1+2",
+    "cmds": [
+     "ws1+2"
+    ],
+    "why": "Mid-mid i13, +8 em hit e -8 no bloqueio; segurar f vai para PRF. Tracking bom mas fraco a SSR.",
+    "beat": ""
+   },
+   {
+    "raw": "hFC 1+2",
+    "cmds": [
+     "hFC.1+2"
+    ],
+    "why": "Série de baixos com karambit, ±0 em hit e +6 com f para PRF. Muito negativo no bloqueio (lançável).",
+    "beat": ""
+   }
+  ],
+  "anti": [
+   {
+    "raw": "uf+1,1",
+    "cmds": [
+     "uf+1,1"
+    ],
+    "how": "Desafia o cancel com mid rápido que dá recompensa (ex. 1+2); highs rápidos ou downjab são difíceis porque ele avança na stance."
+   },
+   {
+    "raw": "qcf+2",
+    "cmds": [
+     "qcf+2"
+    ],
+    "how": "Baixa o high e castiga se estiveres perto; se tarde ou longe ele usa IAI.3 (armor); aprende alcances."
+   },
+   {
+    "raw": "f+4,1",
+    "cmds": [
+     "f+4,1",
+     "f+4,2"
+    ],
+    "how": "Castiga; ele usa muito junto à parede ou quando quer heat; há também f+4,2."
+   },
+   {
+    "raw": "d+2",
+    "cmds": [
+     "d+2"
+    ],
+    "how": "0 no bloqueio; vê o que ele faz a seguir e ajusta."
+   },
+   {
+    "raw": "IAI 1,2 | IAI 1,2,2",
+    "cmds": [
+     "IAI.1,2",
+     "IAI.1,2,2"
+    ],
+    "how": "Apanham quem baixa e dão wallsplat, mas ambos lançáveis; sê paciente depois de baixar IAI.1,1+2. Bloquear o último de 1,2,2 deixa-te em full crouch."
+   },
+   {
+    "raw": "1+2",
+    "cmds": [
+     "1+2"
+    ],
+    "how": "-9 no bloqueio: aproveita o turno."
+   },
+   {
+    "raw": "Uf+1+2",
+    "cmds": [
+     "uf+1+2"
+    ],
+    "how": "Em stages com floor break, cuidado: é o único throw dele que parte o chão."
+   },
+   {
+    "raw": "h.2+3",
+    "cmds": [
+     "h.2+3"
+    ],
+    "how": "Contra a parede ele procura o heat smash; atento. -14 no bloqueio."
+   }
+  ],
+  "checks": [
+   {
+    "raw": "2,2,2",
+    "cmds": [
+     "2,2,2"
+    ],
+    "how": "Se não baixares o 3.º hit mostras que não conheces o matchup; baixa o último."
+   },
+   {
+    "raw": "qcf+2",
+    "cmds": [
+     "qcf+2"
+    ],
+    "how": "Em neutro ao longe ele faz isto por instinto; baixa antecipadamente e castiga, cuidado com IAI.3."
+   },
+   {
+    "raw": "uf+1,1",
+    "cmds": [
+     "uf+1,1"
+    ],
+    "how": "Cancelado para IAI é o knowledge check principal; desafia corretamente depois do cancel com mid rápido."
+   }
+  ],
+  "counter": [
+   "Sidestep direita: a maioria dos moves principais é fraca a SSR (exceto ub+2 e uf+2).",
+   "Evita baixar em neutro: os baixos dele são fracos; só baixa em IAI com read ou em heat de perto.",
+   "Aproxima com cuidado: não exageres para evitar b+1+2, db+4 e afins.",
+   "Não tem throw de 2 breaks nem grande jogo de throws.",
+   "Os dois moves de corrida dele perdem para SSR."
+  ]
+ }
+}

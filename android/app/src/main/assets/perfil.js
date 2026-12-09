@@ -234,16 +234,19 @@ function fightsBox(){
     <div class="muted">Chave: <b class="${key ? "g" : ""}">${key ? esc(keyText()) : "não guardada"}</b> · último pedido: ${when(src.ewgf)}</div>
     <button class="wide" id="ewgfbtn">Pedir ao ewgf.gg</button></details>`;
   let results = "";
-  if (h.fights.length) {
-    const s = summary(asFights(h));
+  // Com um personagem escolhido, só contam as lutas feitas com ele.
+  const mine = myChar(), list = mine ? h.fights.filter(f => f.mc === mine) : h.fights;
+  if (h.fights.length && !list.length) results = `<div class="box muted">Ainda não há lutas guardadas com ${esc(mine)}. Escolhe outro personagem no separador Personagens.</div>`;
+  if (list.length) {
+    const s = summary(asFights({fights:list}));
     const wins = s.last.filter(f => f.won === true).length, losses = s.last.filter(f => f.won === false).length;
     const record = g => `${g.filter(f => f.won === true).length}V ${g.filter(f => f.won === false).length}D`;
     const top = s.chars[0] && CHARS.find(c => c.name === s.chars[0][0].char);
     results = `<div class="box"><div class="big"><span class="g">${wins}V</span> <span class="b">${losses}D</span></div>
-        <div class="muted">Últimas ${s.last.length} lutas · actualizado em ${new Date(h.at).toLocaleString("pt-PT")}</div>
+        <div class="muted">${mine ? `Só com <b>${esc(mine)}</b> (${list.length} de ${h.fights.length} lutas) · ` : ""}últimas ${s.last.length} · actualizado em ${new Date(h.at).toLocaleString("pt-PT")}</div>
         ${s.last.map(f => { const known = CHARS.some(c => c.name === f.char);
-          return `<${known ? `button data-opp="${esc(f.char)}"` : "div"} class="tip row fightrow"><div><strong>${esc(f.opponent)}</strong>
-            <div class="muted">${esc(f.myChar)} vs ${esc(f.char)} · ${shortDate(f.time)}${known ? " · abrir matchup" : ""}</div></div>
+          return `<${known ? `button data-mopp="${esc(f.char)}" data-mine2="${esc(f.myChar)}"` : "div"} class="tip row fightrow"><div><strong>${esc(f.opponent)}</strong>
+            <div class="muted">${esc(f.myChar)} vs ${esc(f.char)} · ${shortDate(f.time)}${known ? " · ▶ matchup" : ""}</div></div>
           <div style="text-align:right"><strong class="${f.won ? "g" : f.won === false ? "b" : ""}">${f.won ? "V" : f.won === false ? "D" : "?"} ${f.score}</strong>
             ${f.md != null ? `<div class="muted">${signed(f.md)}</div>` : ""}</div></${known ? "button" : "div"}>`; }).join("")}
         <button class="wide" data-tab="stats">Ver a minha evolução</button></div>
@@ -253,7 +256,7 @@ function fightsBox(){
           <div class="muted">${[...new Set(g.map(f => esc(f.char)))].join(", ")}</div></div>`).join("")}</div>` : ""}
       <h2>1 and doners (${s.doners.length})</h2><div class="box">${s.doners.map(f => `<div class="tip row"><span>${esc(f.opponent)} <span class="muted">${esc(f.char)}</span></span>
           <span class="${f.won ? "g" : "b"}">${f.won ? "ganhaste e fugiu" : f.won === false ? "ganhou e fugiu" : "1 luta"}</span></div>`).join("") || '<div class="muted">Nenhum.</div>'}</div>
-      ${top ? `<h2>Matchup mais frequente: ${top.name}</h2>${habits(top.name)}<button class="wide on" data-opp="${top.name}">Abrir ${top.name}</button>` : ""}`;
+      ${top ? `<h2>Matchup mais frequente: ${top.name}</h2><button class="wide on" data-mopp="${top.name}" data-mine2="${esc(mine || s.last[0].myChar)}">Abrir ${esc(mine || s.last[0].myChar)} vs ${top.name}</button>` : ""}`;
   }
   return `<h2>As minhas últimas lutas</h2><div class="box">
     <button class="wide on" id="fetch">Actualizar lutas (Wavu Wank)</button>${status}
@@ -299,6 +302,6 @@ function habits(name){
       <div class="frames"><span>Start ${esc(m.s || "-")}</span><span class="${colour(m)}">Block ${blockHtml(m)}</span><span>Whiff ${esc(m.r || "-")}</span></div>
       <div class="muted"><b>Sidestep:</b> ${stepSummary(name, m)}<br><b>Gap:</b> ${esc(followUps(name, m))}</div>
       ${clipBox(name, m)}
-      <button class="chip" data-hit="${esc(m.c)}" data-of="${name}">Apanhei com este${seenCount(name, m.c) ? ` (${seenCount(name, m.c)})` : ""}</button>
-      <button class="chip" data-see="${esc(m.c)}" data-of="${name}">Ver</button></div>`).join("")}</div>`;
+      <button class="chip" data-hit="${esc(m.c)}" data-of="${name}" aria-label="Vi na luta" title="Vi na luta">👁 ${seenCount(name, m.c) ? "×" + seenCount(name, m.c) : "+"}</button>
+      <button class="chip" data-see="${esc(m.c)}" data-of="${name}" aria-label="Ver na movelist" title="Ver na movelist">🔍</button></div>`).join("")}</div>`;
 }

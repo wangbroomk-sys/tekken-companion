@@ -45,10 +45,67 @@ function guideFlows(c){
     return m ? `<div class="tip"><div class="row"><strong>${esc(m.c)}</strong><span>${lv(m)} block ${blockHtml(m)}</span></div><div>${punishable(m, 10) ? punishText(m) : '<span class="muted">Pelos frames da Wavu não é castigável.</span>'}</div></div>`
       : `<div class="tip"><strong>${raw(text, null)}</strong></div>`; };
 
+  const kcRow = ([raw, cmds, how]) => `<div class="tip anti"><h3>${esc(raw)}</h3><div>${esc(how)}</div>${guideMoves(c.name, cmds).map(m => m.missing ? "" :
+    `<div class="frames"><span>${esc(m.c)}</span><span>Start ${startHtml(m)}</span><span>Block ${blockHtml(m)}</span><span>Hit ${esc(m.h || "-")}</span></div>${defBadges(c.name, m)}${punishable(m, 10) ? `<div>${punishText(m)}</div>` : ""}`).join("")}</div>`;
   const box = (title, list, fn, open) => list.length ? `<details class="box"${open ? " open" : ""}><summary><b>${title} (${list.length})</b></summary>${list.map(fn).join("")}</details>` : "";
   return `<h2>Do guia do TekkenDocs</h2>
-    ${box("Frame traps", g.traps, trap, true)}${box("Sidestep", g.step, step)}${box("Strings que se baixam", g.duck, duck)}
-    ${box("Testes de conhecimento", g.checks, check)}${box("O que castigar", g.punish, punish)}
+    ${g.kc && g.kc.length ? box("Knowledge checks", g.kc, kcRow, true) : box("Testes de conhecimento", g.checks, check, true)}
+    ${box("Contra-estratégias", g.counter || [], t => `<div class="tip">${esc(t)}</div>`, true)}
+    ${box("Frame traps", g.traps, trap)}${box("Sidestep", g.step, step)}${box("Strings que se baixam", g.duck, duck)}${box("O que castigar", g.punish, punish)}
     ${box("Dicas de defesa", g.tips, t => `<div class="tip muted">${esc(t)}</div>`)}
     <p class="muted">Resumo do guia de ${esc(g.author)}${g.version ? ` (versão ${esc(g.version)})` : ""} no <a href="${esc(g.url)}">TekkenDocs</a>. Frames calculados com a Wavu Wiki.</p>`;
+}
+
+// ---- Top 10 do guia e anti-strats (GUIDE_DATA[name].top / .anti / .kc / .counter) ----
+// top: [raw, [[cmdGuia, cmdWavu|null]...], porquê, o que bate]; anti/kc: [raw, cmds, como]
+const guideMoves = (name, cmds) => (cmds || []).map(([raw, c]) => (MOVES[name] || []).find(m => m.c === c) || {c:raw, missing:true});
+
+// Linha com tudo o que interessa de um golpe dele: frames, startup de cada hit, defesa personalizada e castigo.
+function moveFacts(name, m){
+  if (m.missing) return `<div class="muted">${esc(m.c)} <small>(notação do guia, sem par na Wavu)</small></div>`;
+  return `<div class="tip"><div class="row"><strong>${esc(m.c)}</strong><span>${chips(m)}</span></div>
+    <div class="frames"><span>Start ${startHtml(m)}</span><span>Block ${blockHtml(m)}</span><span>Hit ${esc(m.h || "-")}</span></div>
+    ${defBadges(name, m)}
+    ${punishable(m, 10) ? `<div>${punishText(m)}</div>` : ""}
+    <div>${seenButtons(name, m).replace('<div class="seenrow">', '<span>').replace(/<\/div>$/, "</span>")}<button class="chip" data-see="${esc(m.c)}" data-of="${esc(name)}" aria-label="Ver na movelist" title="Ver na movelist">🔍</button></div></div>`;
+}
+
+function topMoves(c){
+  const g = guideOf(c.name);
+  if (!g || !g.top || !g.top.length) return `<h2>Golpes habituais dele</h2>${habits(c.name)}`;
+  return `<h2>Golpes habituais: top 10 do guia</h2>
+    ${g.top.map(([raw, cmds, why], i) => `<details class="box"${i < 3 ? " open" : ""}><summary><b>${i + 1}. ${esc(raw)}</b></summary>
+      <div class="muted" style="margin:4px 0">${esc(why)}</div>
+      ${guideMoves(c.name, cmds).map(m => moveFacts(c.name, m)).join("")}</details>`).join("")}
+    <p class="muted">Etiquetas: gap/jail antes do golpe, baixa, parry/power crush do teu personagem, sidestep (✓ evita, ✗ apanha). Top 10 do guia de ${esc(g.author)} no <a href="${esc(g.url)}">TekkenDocs</a>.</p>`;
+}
+
+// Anti-strats: para cada golpe do top 10, o que o bate (guia) e o que os dados confirmam.
+function antiStrats(c){
+  const g = guideOf(c.name);
+  if (!g || !g.top || !g.top.length) return "";
+  const used = new Set();
+  const same = (a, b) => a.some(([, x]) => x && b.some(([, y]) => y === x || (y && (y.startsWith(x + ",") || x.startsWith(y + ",")))));
+  const rows = g.top.map(([raw, cmds, , beat]) => {
+    const anti = (g.anti || []).filter((a, i) => { const ok = same(cmds, a[1]); if (ok) used.add(i); return ok; });
+    const kc = (g.kc || []).filter(k => same(cmds, k[1]));
+    const ms = guideMoves(c.name, cmds).filter(m => !m.missing);
+    const facts = ms.map(m => {
+      const out = [], b = blockValue(m);
+      if (punishable(m, 10)) out.push(`<b>${esc(m.c)}</b> (${esc(m.b)}): ${punishText(m)}`);
+      else if (b !== null) out.push(b > 0 ? `<b>${esc(m.c)}</b> <span class="b">fica +${b} no block: não carregues botões.</span>` : `<b>${esc(m.c)}</b> é seguro (${b}).`);
+      // sidestep só quando há dado do golpe (guia, wiki, tracking, a tua marca); o chart geral está na faixa de cima
+      const sides = ["SSL", "SSR"].map(s => [s, stepCell(c.name, m, s)]).filter(([, [v]]) => v === "✓" || v === "✗");
+      if (hasNote(m, /homing/i)) out.push(`<span class="b">${esc(m.c)} é homing: não faças sidestep.</span>`);
+      else if (sides.length) out.push(`${esc(m.c)}: ${sides.map(([s, [v, why]]) => `<span class="${CELL[v]}">${s} ${v === "✓" ? "evita" : "apanha-te"}</span> <small class="muted">(${esc(why)})</small>`).join(" · ")}`);
+      if (lastLevel(m) === "l") out.push(`${esc(m.c)} acaba em low: defende em baixo.`);
+      return out.map(x => `<div>${x}</div>`).join("");
+    }).join("");
+    const text = [...new Set([beat, ...anti.map(a => a[2]), ...kc.map(k => k[2])].filter(Boolean))];
+    return `<div class="tip anti"><h3>${esc(raw)}</h3>${text.map(x => `<div>${esc(x)}</div>`).join("") || '<div class="muted">O guia não dá anti-strat para este: usa os dados abaixo.</div>'}${facts}</div>`;
+  });
+  const rest = (g.anti || []).filter((a, i) => !used.has(i));
+  return `<h2>Anti-strats</h2><div class="box">${rows.join("")}</div>
+    ${rest.length ? `<details class="box"><summary><b>Outros golpes que o guia ensina a defender (${rest.length})</b></summary>${rest.map(([raw, cmds, how]) =>
+      `<div class="tip anti"><h3>${esc(raw)}</h3><div>${esc(how)}</div>${guideMoves(c.name, cmds).filter(m => !m.missing).map(m => `<div class="muted">${esc(m.c)}: block ${blockHtml(m)}${punishable(m, 10) ? " · " + punishText(m) : ""}</div>`).join("")}</div>`).join("")}</details>` : ""}`;
 }
