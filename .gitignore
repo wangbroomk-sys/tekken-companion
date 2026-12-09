@@ -1,0 +1,13 @@
+# Nada de imagens oficiais nem notas pessoais no repositório público
+imagens/
+maquete/
+design/
+tekken-coach-resumo.html
+*.apk
+*.keystore
+*.jks
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/img/

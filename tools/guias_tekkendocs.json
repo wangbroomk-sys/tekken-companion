@@ -1,0 +1,3615 @@
+[
+ {
+  "char": "Bryan",
+  "url": "https://tekkendocs.com/t8/bryan/guide",
+  "author": "Ty",
+  "version": "2.04",
+  "traps": [
+   [
+    "b+1",
+    "df+2"
+   ],
+   [
+    "SWA.1",
+    "d+2"
+   ],
+   [
+    "SWA.3",
+    "1,2,1"
+   ]
+  ],
+  "duck": [
+   "SS.2,1",
+   "d+3,2 (2.º golpe high, baixa mesmo no hit)",
+   "FC.df+2,1",
+   "SWA.2,4"
+  ],
+  "step": [],
+  "checks": [
+   [
+    "df+3",
+    "Low que lança, mas lento: dá para reagir e bloquear em baixo."
+   ],
+   [
+    "db+3",
+    "Depois pode seguir com ws3 ou FC.df+4; as duas são inseguras."
+   ],
+   [
+    "3+4",
+    "Sem carregar ganha a quase tudo (step e ataques). Carregado parte a guarda na parede, mas dá para interromper ao reagir."
+   ]
+  ],
+  "punish": [
+   "df+2,3",
+   "d+2,3",
+   "DF+1,1",
+   "DF+1,1,1,1",
+   "1+2,2",
+   "SWA.4",
+   "f+4,1"
+  ],
+  "tips": [
+   "Na parede, depois do combo, não faças tech roll: fica no chão a rolar. Levantar pode perder contra o taunt, que dá seguimentos unblockable.",
+   "A meia distância tem muitos golpes de counter hit, e os Heat engagers apanham o step: não andes nem ataques à toa.",
+   "Não fiques passivo: em cima dele, sem cair nos counter hits, ele sofre."
+  ]
+ },
+ {
+  "char": "Dragunov",
+  "url": "https://tekkendocs.com/t8/dragunov/guide",
+  "author": "Fear Of Silence",
+  "version": "2.04.00",
+  "traps": [
+   [
+    "1",
+    "1,2,1"
+   ],
+   [
+    "WR 2",
+    "df+1"
+   ],
+   [
+    "B+1+2",
+    "B+4,2,1"
+   ],
+   [
+    "SNK 4 (Qcf+4)",
+    "Ws+3"
+   ]
+  ],
+  "duck": [
+   "B+4,2,1 (último golpe, alto)",
+   "Df+1,4 (segundo golpe)",
+   "B+4,3 (alto; ao baixar há castigo com launch)",
+   "2,1,3 (ambas as extensões de 2,1)"
+  ],
+  "step": [
+   [
+    "Dragunov em geral",
+    "SSR",
+    "O lado direito é o lado fraco dele; o tracking é inconsistente contra SSR."
+   ],
+   [
+    "4,4",
+    "SSR",
+    "Pode-se dar SSR ou interromper com jab; deixa-o +5 agachado."
+   ],
+   [
+    "B+4,2,1+2",
+    "SSR",
+    "O tackle pode ser evitado andando para a direita na maioria dos casos."
+   ],
+   [
+    "df+1",
+    "SSR",
+    "Tenta-se contornar depois de WR 2 se o Dragunov estiver demasiado agressivo."
+   ]
+  ],
+  "checks": [
+   [
+    "F+2,4",
+    "O 2.º golpe é CH launcher atrasável e seguro; cuidado com o atraso."
+   ],
+   [
+    "B+4,2,1",
+    "O último golpe baixa-se mas é plus no block; ele pode fazer frame trap com 1,2,1."
+   ],
+   [
+    "1",
+    "Jab seguido de 1,2,1 é frame trap comum; respeitar o jab."
+   ],
+   [
+    "d+2",
+    "Não é plus no hit; tomar o turno quando ele continua a atacar."
+   ],
+   [
+    "4,4",
+    "String alto-alto que o deixa +5 agachado; dar SSR ou interromper com jab."
+   ],
+   [
+    "F+3,1+2",
+    "O 2.º golpe pode ser interrompido com um golpe até i10."
+   ],
+   [
+    "B+4,3",
+    "Rápido e wall splat; vale a pena baixar a string para obter launch."
+   ],
+   [
+    "Df+1,4",
+    "Segundo golpe baixa-se; a string completa é garantida em CH mas não confirmável."
+   ]
+  ],
+  "punish": [
+   "PGN 3",
+   "Qcb+2",
+   "SNK 2 (Qcf+2)",
+   "Db+3+4",
+   "1,3,2"
+  ],
+  "tips": [
+   "Dar SSR é geralmente bom contra ele, porque é o lado fraco do Dragunov.",
+   "Manter a calma: o jogo dele é dano de pokes, não matar em duas interações.",
+   "Tentar fazer o Dragunov gastar WR 2 para poder andar à volta e castigar."
+  ]
+ },
+ {
+  "char": "Eddy",
+  "url": "https://tekkendocs.com/t8/eddy/guide",
+  "author": "ACE (contribuidor: Scorpion)",
+  "version": "03.01.01",
+  "traps": [
+   [
+    "f,f,f+3",
+    "HSP 4,2"
+   ],
+   [
+    "F,F+3",
+    "RLX 4,3"
+   ],
+   [
+    "QCB+4",
+    "1,2,3"
+   ]
+  ],
+  "duck": [
+   "1,2,3 (último golpe, launch se não houver CH)",
+   "DF+1,3 (2.º golpe, sem opção mid depois de DF+1)"
+  ],
+  "step": [
+   [
+    "FF+3",
+    "SSL",
+    "Fraco contra SWL/SSL; deixa o Eddy exposto a castigo."
+   ],
+   [
+    "WR 3",
+    "SSL",
+    "Fraco contra SWL/SSL; o movimento é bastante linear."
+   ]
+  ],
+  "checks": [
+   [
+    "RLX 3,3",
+    "Mixup baixo/mid com RLX 4,3; um backdash evita-o, mas só sem parede atrás."
+   ],
+   [
+    "FC DF+3",
+    "Entrada falsa em RLX (também Heat Smash e SS+3); backdash evita o RLX 3,3 de clean hit."
+   ],
+   [
+    "RLX 2,4",
+    "Mid, alto; entra em RLX com +3."
+   ],
+   [
+    "HSP 3,3,3",
+    "Mid, alto, alto; depois vai para RLX para evitar altos."
+   ],
+   [
+    "DB+4,4",
+    "Mid, alto; +1 no block."
+   ],
+   [
+    "B+3,3",
+    "Se não houver CH fica -15 em RLX; castigar com mid i15."
+   ]
+  ],
+  "punish": [
+   "DF+3",
+   "RLX 4,3",
+   "B+3,3",
+   "RLX 3,3",
+   "FF+3",
+   "D3",
+   "DB3",
+   "uf+2",
+   "1,2,3"
+  ],
+  "tips": [
+   "Dar SWL ou SSL é muito eficaz contra as aproximações do Eddy.",
+   "Backdash contra RLX evita alguns mixups falsos, mas só sem parede atrás.",
+   "Heat burst apanha o Eddy muitas vezes, porque ele está muitas vezes no ar.",
+   "Se bloqueares DF+3, tens de o lançar: é -18."
+  ]
+ },
+ {
+  "char": "Feng",
+  "url": "https://tekkendocs.com/t8/feng/guide",
+  "author": "Weak Akuma",
+  "version": "3.02.01",
+  "traps": [
+   [
+    "1",
+    "B1"
+   ],
+   [
+    "D4",
+    "B1"
+   ],
+   [
+    "DF1",
+    "B1"
+   ],
+   [
+    "DB3",
+    "WS2"
+   ]
+  ],
+  "duck": [
+   "1,3 (string que se baixa, -5 no block)",
+   "B4,2 (2.º golpe alto)",
+   "F3,2 (seguimento alto atrasável)",
+   "FC DF4,1 (arrisca ser baixado e lançado)"
+  ],
+  "step": [
+   [
+    "Feng em geral",
+    "SSL",
+    "Só poucos golpes dele seguem o teu SSL; é fácil contornar pela esquerda."
+   ],
+   [
+    "DF1",
+    "SSL",
+    "Fácil de contornar para a esquerda; B4 pode entrar em jogo a seguir."
+   ],
+   [
+    "H.B4,3+4",
+    "SSR",
+    "Em heat é +7 no block mas interrompível por i11 ou SSR."
+   ],
+   [
+    "B4",
+    "none",
+    "Segue ambos os lados; fica -10 no block, castigar sempre."
+   ]
+  ],
+  "checks": [
+   [
+    "B4",
+    "Com DB3 e WS2, são os golpes que seguem o SSL; cuidado ao dar SSL."
+   ],
+   [
+    "F4,2",
+    "-14 no block, mas castigos i10 falham se tentados em pânico."
+   ],
+   [
+    "FC DF4",
+    "Castigo i14 garantido no block; a opção BT pode ser interrompida com jab agachado."
+   ],
+   [
+    "DF4,3",
+    "Retaliar rápido com jabs 1,2 resulta em launch (F3+4 a seguir)."
+   ],
+   [
+    "SS4",
+    "Após certos setups, backdash evita o launch de clean hit do SS4."
+   ],
+   [
+    "FF4,3",
+    "O 1.º golpe já é -15; lançar pelo menos uma vez para criar dúvida."
+   ],
+   [
+    "B4,2",
+    "B4 é -10; castigar sempre, salvo parede atrás (nesse caso baixa)."
+   ],
+   [
+    "UF+2",
+    "Ele usa-o (e UB+1) no fim do round ou em pânico; ter paciência para o provocar."
+   ]
+  ],
+  "punish": [
+   "B4",
+   "DB3",
+   "DB2",
+   "F4,2",
+   "F2,1,2",
+   "FF4",
+   "FF4,3",
+   "CD 1 (QCF+1)",
+   "SS4",
+   "UB+1",
+   "D2",
+   "D4",
+   "B1",
+   "DF4,2",
+   "FC DF4"
+  ],
+  "tips": [
+   "Dar SSL é muito eficaz; quase tudo o que o Feng faz falha contra a esquerda.",
+   "Backdash e depois agachar a meio alcance é boa estratégia defensiva.",
+   "Usar cotovelos, joelhos ou agarrões para verificar o STC (F3+4) ou 1+2 em pânico.",
+   "Ter paciência e provocar UF+2 e UB+1, que ele usa no fim do round e em pânico."
+  ]
+ },
+ {
+  "char": "Jun",
+  "url": "https://tekkendocs.com/t8/jun/guide",
+  "author": "Pagani",
+  "version": "2.03.00",
+  "traps": [
+   [
+    "SS4",
+    "D3+4"
+   ],
+   [
+    "SS4",
+    "DF2"
+   ],
+   [
+    "GEN 4",
+    "F1+2"
+   ],
+   [
+    "GEN 4",
+    "4"
+   ],
+   [
+    "FF1+2 F",
+    "GEN 3,2"
+   ],
+   [
+    "FF1+2 F",
+    "GEN 2"
+   ]
+  ],
+  "duck": [
+   "D3+4 (low/high; baixar permite launch, mas dá espaço a mids dela)",
+   "B2,1 (segundo golpe alto em B2,1,2)",
+   "F2+3 (sabaki alto lento, reagir e castigar)",
+   "1+4,3,4 (reagir ao final mid)"
+  ],
+  "step": [
+   [
+    "D3+4",
+    "either",
+    "Dá para contornar nos dois lados; se só o 1.º golpe acertar, castigas -14."
+   ],
+   [
+    "FF3",
+    "SSR",
+    "Dar SSR entre os dois golpes (FF3 3+4); melhor do que flutuar."
+   ],
+   [
+    "SS4",
+    "either",
+    "Linear nos dois sentidos; em loops pode-se andar e castigar."
+   ],
+   [
+    "MIA 2",
+    "either",
+    "Raio linear; aguentar bloqueio ou passo e castigar (-20)."
+   ],
+   [
+    "F2",
+    "SSL",
+    "Em heat, o launch confirmável tem pouco tracking para SSL."
+   ]
+  ],
+  "checks": [
+   [
+    "D3+4",
+    "Não fazer low parry nem ficar parado; segurar D/DB. Há 9 frames entre golpes."
+   ],
+   [
+    "F2+3",
+    "Sabaki alto i29 e 0 no block; baixar e castigar quando esperado."
+   ],
+   [
+    "B1+3",
+    "Reversal tipo Asuka; esperar e castigar, ou usar agarrão."
+   ],
+   [
+    "MIA 2",
+    "-20 no block; castigar, a maioria das Rage Arts também castiga."
+   ],
+   [
+    "DB4",
+    "Só o primeiro DB4 é castigável; low parry nas extensões para dano garantido."
+   ],
+   [
+    "1+4,3,4",
+    "Low, high, mid, low; baixar primeiro e reagir ao final."
+   ],
+   [
+    "DF3+4",
+    "Mix com startup i24 reconhecível pela animação."
+   ],
+   [
+    "WS1,4",
+    "Final mid ou baixo é palpite; o baixo é 0 no hit e fraco, aceitar."
+   ],
+   [
+    "B2,2",
+    "Bloquear: sempre -8 ou -9; ou baixar B2,1. Retaliar arrisca o B2,1,2."
+   ]
+  ],
+  "punish": [
+   "B3",
+   "MIA 2",
+   "F2",
+   "DF4",
+   "UF1",
+   "FC DF1",
+   "WS2,1",
+   "GEN 1",
+   "D4",
+   "DB3",
+   "FC DF2",
+   "WS1,4"
+  ],
+  "tips": [
+   "Ficar paciente e jogar defensivo: a Jun tem dificuldade em abrir quem defende.",
+   "Perto da parede dar passos pequenos para não ser apanhado por DF3.",
+   "Em heat dar de vez em quando SSL, porque o launch confirmável quase não segue.",
+   "Não fazer low parry nem guarda neutra contra D3+4; segurar para trás ou D/DB."
+  ]
+ },
+ {
+  "char": "Kazuya",
+  "url": "https://tekkendocs.com/t8/kazuya/guide",
+  "author": "Ishan",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "1",
+    "1,1,2"
+   ],
+   [
+    "1",
+    "1,2,2"
+   ],
+   [
+    "db4",
+    "DF2"
+   ],
+   [
+    "db4",
+    "1,1,2"
+   ],
+   [
+    "db4",
+    "1,2,2"
+   ],
+   [
+    "F4",
+    "DF2"
+   ],
+   [
+    "F4",
+    "1,1,2"
+   ],
+   [
+    "F4",
+    "1,2,2"
+   ],
+   [
+    "D1+2",
+    "WS1+2"
+   ]
+  ],
+  "duck": [
+   "DF3,1 (último golpe baixa-se)"
+  ],
+  "step": [
+   [
+    "f,n,d,df:2",
+    "SSL",
+    "EWGF é fraco a SSL; dar SSL e lançar, ou SSL a agachar e lançar."
+   ],
+   [
+    "FF3",
+    "SSL",
+    "Perde para SSL; segue um pouco à direita; SSL a agachar evita o mix."
+   ],
+   [
+    "f,n,d,df+4",
+    "SSL",
+    "Hellsweep: SWL ou SSL a agachar limpa várias opções do mix."
+   ],
+   [
+    "FF2",
+    "either",
+    "Sem heat, qualquer lado; em heat segue mais à esquerda dele, SSR é mais fácil."
+   ],
+   [
+    "f,n,d,df+1+2",
+    "SSL",
+    "Segue um pouco à direita; preferir andar (SWL)."
+   ],
+   [
+    "F4",
+    "SSR",
+    "Depois de bloquear F4, ir SSR: o B2 segue SSL."
+   ],
+   [
+    "1,1",
+    "SSR",
+    "Contornar com SWR segundo o guia."
+   ],
+   [
+    "CD 1+2",
+    "SSL",
+    "Contornar com SWL segundo o guia."
+   ]
+  ],
+  "checks": [
+   [
+    "1,1",
+    "Recuperação longa: se fizeres backdash ou passo, levas launch."
+   ],
+   [
+    "1,2,4,3",
+    "O 3.º golpe pode levar low parry; se bloquear, WS4 chega antes do 3."
+   ],
+   [
+    "DF3,1",
+    "O último golpe baixa-se; útil contra quem usa parries."
+   ],
+   [
+    "DF3,2,1",
+    "2.º golpe é -11; o último pode ser CH launcher ou plus se carregado."
+   ],
+   [
+    "DF1",
+    "Seguido de DF2 (launcher seguro em CH); ele também usa o sabaki F1+2 (-9)."
+   ],
+   [
+    "DB4",
+    "Depois dele, 1,1,2 ou 1,2,2 não deixam andar; observar e decidir."
+   ],
+   [
+    "D1+2",
+    "Reagível; é mais um palpite de alto risco do que um low de uso constante."
+   ],
+   [
+    "DF2",
+    "Depois de db4 ou F4 pode levar power crush."
+   ]
+  ],
+  "punish": [
+   "f,n,d,df+4",
+   "DB4",
+   "DB3",
+   "Db1,2",
+   "DF4,4",
+   "D1+2",
+   "DF+2",
+   "DF3,2,1",
+   "FC df+3+4",
+   "B2",
+   "DF1"
+  ],
+  "tips": [
+   "Aprender o timing do EWGF para castigar e criar medo nele.",
+   "Se ele pressiona ao levantar, ficar no chão e castigar pode obrigá-lo a pensar.",
+   "Manter-se perto: o Kazuya tem poucas ferramentas a alcance 0.",
+   "Cuidado com jabs: o EWGF esmaga highs e pode ganhar ao jab."
+  ]
+ },
+ {
+  "char": "Lidia",
+  "url": "https://tekkendocs.com/t8/lidia/guide",
+  "author": "Leemishima",
+  "version": "3.00.02",
+  "traps": [
+   [
+    "b+1",
+    "2,4"
+   ],
+   [
+    "db+3",
+    "HRS.2"
+   ]
+  ],
+  "duck": [],
+  "step": [
+   [
+    "df+1",
+    "SSR",
+    "Tem tracking para a esquerda (df+2 para a direita). Vê qual dos dois ela usa mais."
+   ],
+   [
+    "df+2",
+    "SSL",
+    "Tem tracking para a direita."
+   ],
+   [
+    "H.WR+1",
+    "SSR",
+    "Contra HAE, SSR a agachar cobre HAE.2 e HAE.1+2."
+   ]
+  ],
+  "checks": [
+   [
+    "df+2",
+    "Seguido de CAT.4 baixo que esmaga altos; responde com um mid em vez de um high."
+   ],
+   [
+    "f,f+2",
+    "Seguido de HRS.1+2 baixo que esmaga altos e lança em CH; evita highs. Bloqueado, um jab mid ganha a quase tudo menos HRS.3."
+   ],
+   [
+    "b+4",
+    "Seguido de d+2, que esmaga altos; não contra-ataques com high."
+   ]
+  ],
+  "punish": [
+   "db+3",
+   "d+2",
+   "HRS.2",
+   "HRS.1+2",
+   "CAT.4",
+   "WLF.4",
+   "b+1+2"
+  ],
+  "tips": [
+   "Mantém a defesa e reage; ela precisa de confirmar os golpes para ser perigosa.",
+   "Em heat, f,f+2 e WR+1 não podem ser contrariados por power crush nem parry.",
+   "O tracking dela é fraco: o sidestep funciona bem para os dois lados.",
+   "O b+1 não tem tracking e o db+3 castiga-se com launcher no block."
+  ]
+ },
+ {
+  "char": "Xiaoyu",
+  "url": "https://tekkendocs.com/t8/xiaoyu/guide",
+  "author": "kanda",
+  "version": "3.01",
+  "traps": [
+   [
+    "f,f,F+3",
+    "AOP.2,1"
+   ],
+   [
+    "f,f,F+3",
+    "AOP.uf+3"
+   ],
+   [
+    "f,f,F+3",
+    "AOP.4"
+   ],
+   [
+    "b+3",
+    "BT.2,2,1"
+   ],
+   [
+    "1",
+    "4"
+   ],
+   [
+    "f+4",
+    "4"
+   ],
+   [
+    "db+3",
+    "4"
+   ],
+   [
+    "BT.db+4",
+    "4"
+   ],
+   [
+    "f,f+4",
+    "HYP.2"
+   ],
+   [
+    "f,f+4",
+    "HYP.3"
+   ],
+   [
+    "f,f+4",
+    "HYP.4"
+   ]
+  ],
+  "duck": [
+   "BT.f+2+3 (agachar evita o mixup de agarrões)"
+  ],
+  "step": [
+   [
+    "f+2,1,4",
+    "SSL",
+    "O último golpe falha com SSL; é -13 no block."
+   ],
+   [
+    "H.f+2,1,2",
+    "SSR",
+    "Só o último golpe é evitado com SSR; não faças mash ou levas CH."
+   ],
+   [
+    "1,d+2,1+2",
+    "SSR",
+    "O último golpe falha com SSR."
+   ],
+   [
+    "1,d+2",
+    "SSL",
+    "SSL com bloqueio vence a maioria dos seguimentos."
+   ],
+   [
+    "HYP",
+    "SSR",
+    "SSR a agachar evita as opções do Hypnotist, menos f+2,1,4."
+   ]
+  ],
+  "checks": [
+   [
+    "df+3",
+    "Baixo com combo completo; bons jogadores bloqueiam-no a reagir."
+   ],
+   [
+    "BT.4",
+    "Depois de df+3,b pode ser fuzzy guard; não faças mash contra o cancelamento."
+   ],
+   [
+    "BT.f+3+4,3+4",
+    "Esmaga highs; acerta com um mid ou espera e castiga, é -11."
+   ],
+   [
+    "BT.f+2+3",
+    "Agacha ou usa jab agachado para evitar o mixup de agarrões."
+   ],
+   [
+    "f,f+1+2,1+2",
+    "O segundo golpe é muito atrasável e lança em CH; não carregues depois do primeiro."
+   ],
+   [
+    "BT.d+3,4",
+    "Faz low parry ao baixo, senão o high seguinte dá mini combo em CH."
+   ]
+  ],
+  "punish": [
+   "BT.f+3+4,3+4",
+   "SS.4",
+   "df+3",
+   "BT.d+4",
+   "AOP.3+4",
+   "b+4,1",
+   "b+1+2",
+   "db+2",
+   "BT.d+3",
+   "AOP.2,1",
+   "BT.1+2,1+2",
+   "f,f+1,4",
+   "f+2,1,4",
+   "ub+4",
+   "b+1",
+   "1,d+2,1+2",
+   "BT.b+1+2",
+   "f,f+1+2,1+2"
+  ],
+  "tips": [
+   "Sê paciente e não faças mash; ela evade muito e fica pior quando não consegue atacar.",
+   "Faz backdash: o alcance curto dela faz muitos golpes falhar.",
+   "Descobre no modo prática que mids acertam no AOP e Butterfly; lows genéricos funcionam.",
+   "Faz low parry aos lows dela, que têm seguimento high."
+  ]
+ },
+ {
+  "char": "Hwoarang",
+  "url": "https://tekkendocs.com/t8/hwoarang/guide",
+  "author": "Kicking Machine",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "FF3",
+    "ff4"
+   ],
+   [
+    "RFF 3~4",
+    "b4"
+   ],
+   [
+    "RFF 3~4",
+    "df2"
+   ]
+  ],
+  "duck": [
+   "RFS d+4,3,4 (último golpe é high)",
+   "WS 2,3 (segundo golpe é high)",
+   "RFF 2,3 (segundo golpe é high)"
+  ],
+  "step": [
+   [
+    "Flamingo",
+    "either",
+    "Em Flamingo muitas opções evitam-se com sidewalk ou agachar na altura certa."
+   ],
+   [
+    "Geral",
+    "either",
+    "Tem muita vantagem de frames mas é muito vulnerável a sidestep."
+   ]
+  ],
+  "checks": [
+   [
+    "ff3",
+    "Depois deste golpe o b4 funciona quase sempre; espera-o."
+   ],
+   [
+    "df1,3",
+    "Seguido de b1, que é -15 no block; muitos carregam depois do df1,3, por isso castiga."
+   ],
+   [
+    "db4",
+    "Seguido de RFS f+4,4: se tentares castigar no block, ele lança-te com CH."
+   ]
+  ],
+  "punish": [
+   "b3",
+   "b1",
+   "WS 3",
+   "df3,4",
+   "d+3+4",
+   "RFS d+4,3,4",
+   "RFF 2,3",
+   "u2",
+   "ff4"
+  ],
+  "tips": [
+   "Joga com timing: apanhar um counter hit no tempo certo é muito eficaz contra ele.",
+   "Usa sidestep; ele é muito vulnerável, sobretudo em Flamingo.",
+   "Agacha no momento certo contra as strings dele para conseguires launch fácil.",
+   "Não ataques à toa com ele em heat; counter hits como db+4 custam muita vida."
+  ]
+ },
+ {
+  "char": "Paul",
+  "url": "https://tekkendocs.com/t8/paul/guide",
+  "author": "Romanjelly",
+  "version": "3.02.02",
+  "traps": [
+   [
+    "qcf3",
+    "2,3"
+   ],
+   [
+    "qcf3",
+    "1,2"
+   ],
+   [
+    "f1+2",
+    "df1,1,2"
+   ],
+   [
+    "b4",
+    "f2"
+   ],
+   [
+    "f2",
+    "f1+4"
+   ],
+   [
+    "f4",
+    "f1+4"
+   ]
+  ],
+  "duck": [
+   "df1,1,2 (segundo golpe é high; agacha e lança)",
+   "3,2 (agacha o último golpe)",
+   "qcb3,2,1 (último golpe high ou mid; fuzzy duck)"
+  ],
+  "step": [
+   [
+    "df1",
+    "SSR",
+    "SSR a agachar evita as extensões com backsway (qcb2, qcb1, qcb1+2, qcb4, qcb3)."
+   ],
+   [
+    "Geral",
+    "SSR",
+    "Muitos golpes dele não têm tracking para a esquerda dele; o df1 é a excepção."
+   ],
+   [
+    "H.d1,2",
+    "SSR",
+    "No block, SSR e launcher castigam o guard break."
+   ],
+   [
+    "B3",
+    "notSSR",
+    "Ele usa B3 para apanhar quem dá SSR, sobretudo depois do B4."
+   ]
+  ],
+  "checks": [
+   [
+    "df1,1,2",
+    "O segundo golpe é high; agacha e lança antes do último, senão levas deathfist."
+   ],
+   [
+    "qcf1",
+    "Seguido de df2, que passa por baixo de muitos jabs; evita o jab de retaliação."
+   ],
+   [
+    "H.d1,2",
+    "Guard break: jab agachado ou jab no block, ou SSR e launcher."
+   ],
+   [
+    "H.b2,1",
+    "Guard break comum na parede; segura atrás e usa jab ou jab agachado."
+   ],
+   [
+    "qcb3,2,1",
+    "Fuzzy duck; se agachares lança com WS, se bloqueares usa o castigo de 13F."
+   ],
+   [
+    "f2",
+    "Seguido de d1+2, que já não passa por baixo de jabs; um jab interrompe-o."
+   ]
+  ],
+  "punish": [
+   "qcf2",
+   "d4,2,1+2",
+   "d1+2",
+   "f1+4",
+   "db1+2",
+   "qcb1+2",
+   "qcf3",
+   "b4",
+   "ss3",
+   "DPD df+4",
+   "d1",
+   "ws1,2",
+   "qcb3,2,1",
+   "qcb3,2,3"
+  ],
+  "tips": [
+   "Dá SSR: muitos golpes dele não seguem para esse lado.",
+   "Fica longe ou muito perto; a meia distância é a mais perigosa.",
+   "Não faças tech roll logo na parede; o 50/50 dele é muito forte.",
+   "Considera bloquear em pé; os lows dele fazem pouco dano ou têm alcance curto."
+  ]
+ },
+ {
+  "char": "Law",
+  "url": "https://tekkendocs.com/t8/law/guide",
+  "author": "Landon D (contribuidor: Ninjakilla_212)",
+  "version": "2.06",
+  "traps": [
+   [
+    "f1+2",
+    "ws4"
+   ],
+   [
+    "wr3",
+    "1+2"
+   ],
+   [
+    "db3",
+    "b4"
+   ],
+   [
+    "f1+2",
+    "b4"
+   ]
+  ],
+  "duck": [
+   "4,3 (agacha o segundo golpe)"
+  ],
+  "step": [
+   [
+    "1",
+    "SSR",
+    "SSR vence 1, f1+2, df1 e b1; ele só responde com lows, b4, 1+2 ou df2."
+   ],
+   [
+    "f1+2",
+    "SSR",
+    "SSR vence esta opção."
+   ],
+   [
+    "df1",
+    "SSR",
+    "SSR vence esta opção."
+   ],
+   [
+    "ws4",
+    "SSR",
+    "SSR com bloqueio depois do ws4 vence a maioria das opções de DSS."
+   ],
+   [
+    "ff3",
+    "SSL",
+    "Na aproximação (ff3, b2, uf2, f3,1), vai para a esquerda."
+   ],
+   [
+    "db+3",
+    "SSR",
+    "Tem tracking forte para o lado esquerdo dele."
+   ]
+  ],
+  "checks": [
+   [
+    "4,u3",
+    "É -1; quem o conhece castiga o d2,3 seguinte."
+   ],
+   [
+    "4,3",
+    "É -8 no block e o segundo golpe é high; agacha-o."
+   ],
+   [
+    "uf1,3",
+    "Faz low parry ao segundo golpe, que é baixo."
+   ],
+   [
+    "ws4",
+    "Faz SSR ao bloquear e vence a opção que ele usar contra o sidestep."
+   ],
+   [
+    "b4",
+    "Depois de db3 ou f1+2: jab agachado vence o b4."
+   ]
+  ],
+  "punish": [
+   "1,2,3",
+   "b+1,2,2",
+   "1+2",
+   "d+2,3",
+   "b+1+2",
+   "UF+4,3",
+   "4,3",
+   "db+3",
+   "SS.3",
+   "uf+1,3",
+   "4,u3"
+  ],
+  "tips": [
+   "Afasta-te: perto dele é muito perigoso; a aproximação vem de ff3, b2, uf2 e f3,1.",
+   "Depois do ws4 ou de golpes que entram em DSS, SSR com bloqueio é muito bom.",
+   "SSR vence os golpes pequenos dele.",
+   "A parry dele não funciona contra joelhos, cotovelos, ombros e armas."
+  ]
+ },
+ {
+  "char": "Steve",
+  "url": "https://tekkendocs.com/t8/steve/guide",
+  "author": "SEAGERR",
+  "version": "2.09",
+  "traps": [
+   [
+    "f,f,f+2",
+    "QCF+1"
+   ],
+   [
+    "UB+2",
+    "LNH+1"
+   ],
+   [
+    "PAB d+1",
+    "PAB F1+2"
+   ]
+  ],
+  "duck": [
+   "B+1,2 (fuzzy duck; atenção ao B1,2~1 em CH)",
+   "3,1,f,1,1 (último golpe é high)",
+   "PAB B+1,1,2,1 (segundo golpe é high)",
+   "FLK 1,D,1 (último golpe é high)"
+  ],
+  "step": [
+   [
+    "QCF+1",
+    "SSL",
+    "Muito vulnerável a SSL a agachar; os mids dele têm pouco tracking à esquerda."
+   ],
+   [
+    "DF+2",
+    "SSL",
+    "Pouco tracking à esquerda."
+   ],
+   [
+    "ALB.2",
+    "SSR",
+    "É mais fraco contra SSR."
+   ],
+   [
+    "Wr,2",
+    "SSL",
+    "É linear; SSL a agachar vence os seguimentos mais comuns."
+   ],
+   [
+    "LNH+1",
+    "none",
+    "É o único mid homing dele; o sidestep não o evita."
+   ]
+  ],
+  "checks": [
+   [
+    "FLK 1,D+1",
+    "É 0 no block; botões lentos levam B1 em CH ou 1,2,1."
+   ],
+   [
+    "ALB.2",
+    "É -3 no block e o B+1 é a continuação comum."
+   ],
+   [
+    "LNH+1",
+    "Depois de strings a +3 não é garantido; um jab interrompe-o."
+   ],
+   [
+    "UB+3",
+    "Reconhece o setup (depois de df+1 ou 1,2,1); cuidado com o B+1 seguinte."
+   ]
+  ],
+  "punish": [
+   "QCF+1",
+   "DF+2",
+   "1+2",
+   "B+1",
+   "d+2,1",
+   "PAB D+1",
+   "D+1",
+   "1,2,1,2",
+   "2,1,2",
+   "LNH 2",
+   "PAB 1,2,1",
+   "PAB DF+2",
+   "PAB D+2",
+   "PAB U+2",
+   "PAB B+2",
+   "DB3,2",
+   "B+3,2"
+  ],
+  "tips": [
+   "Sê paciente: ele tem bons mids e highs mas lows fracos.",
+   "Não agaches na parede; QCF+1 e LNH+1 são mortais lá.",
+   "Ele só tem punhos: personagens com parry são fortes contra ele.",
+   "Contra B+1 o castigo a agachar é possível mas difícil; B+1 em CH lança."
+  ]
+ },
+ {
+  "char": "Alisa",
+  "url": "https://tekkendocs.com/t8/alisa/guide",
+  "author": "Nick RM",
+  "version": "3.00",
+  "traps": [
+   [
+    "DES D+1",
+    "DES 1"
+   ],
+   [
+    "DES F1+2",
+    "DBT 1+2"
+   ],
+   [
+    "WR2",
+    "DES 1"
+   ]
+  ],
+  "duck": [
+   "WS1,2,3 (agachar e castigar o 2.º golpe)",
+   "1,1 (agachar e lançar)",
+   "3,2 (agachar e lançar)"
+  ],
+  "step": [
+   [
+    "B1,1+2",
+    "either",
+    "Mover logo após bloquear o 2.º golpe, ou interromper com golpe rápido."
+   ],
+   [
+    "B3+4,3+4",
+    "either",
+    "Mover em qualquer direcção após o 1.º golpe evita o resto."
+   ],
+   [
+    "WR2",
+    "either",
+    "Telegrafado; pode ser evitado com sidestep ou agachado numa leitura."
+   ]
+  ],
+  "checks": [
+   [
+    "B1,1+2",
+    "Dois golpes com atraso, o último lança em CH; interrompe ou castiga só o último."
+   ],
+   [
+    "2,3,3",
+    "O 3.º golpe pode ser atrasado e lança em CH; não carregues e pondera o risco."
+   ],
+   [
+    "B3+4,3+4",
+    "Muito usado; move-te após o 1.º golpe."
+   ],
+   [
+    "F,F+3,4,4",
+    "Quase sempre completo e -10 no block."
+   ],
+   [
+    "WS1,2,3",
+    "String de 3 golpes -10; agacha o 2.º golpe e lança."
+   ],
+   [
+    "CLK D+3",
+    "Baixo lento (i30) para quem espera CLK 3; interrompe com golpe pequeno ou power crush."
+   ]
+  ],
+  "punish": [
+   "B3+4",
+   "DF1,4",
+   "B4,4",
+   "D+3"
+  ],
+  "tips": [
+   "Agacha de vez em quando: muitos dos melhores botões dela em neutro são altos ou baixos.",
+   "Mantém-te colado: ela quer espaço para os ataques de alta recompensa.",
+   "Deixa espaços na tua pressão por causa dos panic moves; usa golpes homing.",
+   "Contra DES e DBT, roda as opções defensivas; usa jabs e evita heat burst por causa de DBT 3."
+  ]
+ },
+ {
+  "char": "Anna",
+  "url": "https://tekkendocs.com/t8/anna/guide",
+  "author": "Joi",
+  "version": "3.00.02",
+  "traps": [
+   [
+    "DF4",
+    "DB2"
+   ],
+   [
+    "DF4",
+    "1+2"
+   ],
+   [
+    "DF4",
+    "DF1,2"
+   ],
+   [
+    "SS3",
+    "B2,2"
+   ],
+   [
+    "SS3",
+    "DF1,2"
+   ],
+   [
+    "HAM 1",
+    "DB2"
+   ],
+   [
+    "HAM 1",
+    "DF4"
+   ],
+   [
+    "HAM 1",
+    "1+2"
+   ],
+   [
+    "CJM 1+2",
+    "WS3"
+   ]
+  ],
+  "duck": [
+   "DF1,2,4 (agachar e lançar; não se evita com sidestep)",
+   "HAM 2,1,2 (pode ser agachado)",
+   "1,2,1,2 (apanha quem agacha, mas é inseguro)"
+  ],
+  "step": [
+   [
+    "FC DF2",
+    "SSL",
+    "Perdeu tracking à esquerda; vai para a esquerda."
+   ],
+   [
+    "FC DF1",
+    "SSL",
+    "Tracking à direita dela; vai à esquerda."
+   ],
+   [
+    "Geral",
+    "SSL",
+    "A maioria dos pokes principais, FC e CJM evita-se para a esquerda."
+   ],
+   [
+    "HAM",
+    "SSR",
+    "As strings de HAM (excepto HAM 3 e HAM 4) evitam-se para a direita."
+   ],
+   [
+    "DF1,2,3",
+    "SSR",
+    "Evita o golpe final para a direita quando é muito atrasado."
+   ],
+   [
+    "WS2",
+    "either",
+    "Evita-se dos dois lados, salvo após HAM 1+2 ou HAM 2,1,2."
+   ],
+   [
+    "CJM 1",
+    "SSL",
+    "Fraco à esquerda, mas com atraso apanha esse lado."
+   ]
+  ],
+  "checks": [
+   [
+    "DF1,2,4",
+    "Alto atrasável com tracking; agacha e lança em vez de sidestep."
+   ],
+   [
+    "DF1,2,3",
+    "Mid atrasável, -12 no block; SSR se for muito atrasado e castiga."
+   ],
+   [
+    "1,2,1,4",
+    "O 3.º golpe pode ser atrasado; garantido se o 3.º acertar em CH."
+   ],
+   [
+    "HAM 2,1,2",
+    "Mixup real com HAM 2,2: sem SSR, adivinha entre agachar e bloquear."
+   ],
+   [
+    "FF3,2",
+    "Mixup com FF3,3 depois do 1.º golpe; adivinha mid ou baixo, ou usa power crush."
+   ],
+   [
+    "D3,4,1",
+    "String baixo-alto-mid -3 que pode lançar em CH."
+   ],
+   [
+    "B1,2,2",
+    "String mid-alto-mid garantida em CH."
+   ]
+  ],
+  "punish": [
+   "DF4",
+   "HAM 2,2",
+   "HAM 3",
+   "HAM 4",
+   "WS2",
+   "QCF2,1",
+   "FC DF2",
+   "D4",
+   "DF1,2,3",
+   "FC DF1",
+   "CJM 2,1"
+  ],
+  "tips": [
+   "DF4 e HAM 3/HAM 2,2 parecem seguros mas castigam-se bem; treina os castigos.",
+   "Um jab baixo pode interromper a transição dela para HAM.",
+   "Desde a Season 3, FC DF1 e FC DF2 são mais fáceis de evitar para a esquerda.",
+   "Mantém distância: ela é mais forte de perto."
+  ]
+ },
+ {
+  "char": "Armor King",
+  "url": "https://tekkendocs.com/t8/armor-king/guide",
+  "author": "ArmorKingTV21",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "2,1",
+    "d2"
+   ],
+   [
+    "df1",
+    "d2"
+   ],
+   [
+    "df4",
+    "d2"
+   ],
+   [
+    "ss2",
+    "ws2"
+   ]
+  ],
+  "duck": [
+   "df1,2 (2.º golpe alto)",
+   "df2,1 (agachar e lançar o 2.º golpe)",
+   "ff3 (alto, agacha na aproximação)",
+   "f2,1 (agachar e lançar o 2.º golpe)",
+   "db2,4,2 (agachar o 2.º golpe)"
+  ],
+  "step": [
+   [
+    "ff,n,2",
+    "SSR",
+    "Evita-se facilmente para a direita na aproximação."
+   ],
+   [
+    "df4",
+    "either",
+    "Linear e fraco contra sidestep."
+   ],
+   [
+    "ff3",
+    "SSR",
+    "É alto: SSR e agachar funcionam."
+   ],
+   [
+    "Geral",
+    "SSR",
+    "O lado fraco dele; cuidado com b3+4 (-9) que tem tracking."
+   ],
+   [
+    "f3,2,1",
+    "SSL",
+    "Evita o golpe final para a esquerda."
+   ]
+  ],
+  "checks": [
+   [
+    "df1,2",
+    "2.º golpe alto; em CH dá agarrão agachado; agacha-o e lança."
+   ],
+   [
+    "f3,2,1",
+    "Interromper com jab leva CH; usa mids rápidos."
+   ],
+   [
+    "b2,1,2",
+    "O 2.º golpe é -12 e não é seguro."
+   ],
+   [
+    "uf2,1",
+    "uf2 sozinho é -12, o 2.º golpe -13; castiga sempre."
+   ],
+   [
+    "d2,4,3",
+    "2.º golpe -14."
+   ],
+   [
+    "3,4,1",
+    "Atrasável; o 3.º bloqueado é -13."
+   ],
+   [
+    "b1,2",
+    "Entra em stance mesmo bloqueado; sem stance é -12."
+   ]
+  ],
+  "punish": [
+   "b2,1,2",
+   "uf2,1",
+   "f1+2",
+   "ff,n,2",
+   "b3",
+   "d2,4,3",
+   "3,4,1",
+   "db2,4,2",
+   "d3+4,3",
+   "f3,2,1",
+   "ub1+2"
+  ],
+  "tips": [
+   "SSR vence boa parte dos golpes dele, mas cuidado com golpes homing lentos como b3+4.",
+   "Treina os throw breaks: os agarrões dele têm tracking em heat.",
+   "Pressiona-o de perto: ele escapa com ub1+2 (-14) e db3 (-26).",
+   "Atenção ao giant swing junto à parede."
+  ]
+ },
+ {
+  "char": "Asuka",
+  "url": "https://tekkendocs.com/t8/asuka/guide",
+  "author": "fergus2k8",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "f+4",
+    "df+1,2"
+   ],
+   [
+    "WR1+2",
+    "df+1,2"
+   ],
+   [
+    "f,f+1",
+    "d+3+4"
+   ]
+  ],
+  "duck": [
+   "df+1,2 (2.º golpe)",
+   "WS+1,4 (agachar o golpe alto)",
+   "f,f+2,1 (agachar o golpe alto)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSR",
+    "Mais fraca ao SSR, sobretudo nos pokes principais de perto."
+   ]
+  ],
+  "checks": [
+   [
+    "3~4",
+    "Baixo lento que dá combo se não reagires."
+   ],
+   [
+    "1,1,3",
+    "String fácil de interromper."
+   ],
+   [
+    "db+4,4,3",
+    "O 2.º baixo pode levar low parry em reacção."
+   ],
+   [
+    "df+2",
+    "Bloqueado, seguido do sabaki f+2+3, apanha quem ataca com socos."
+   ]
+  ],
+  "punish": [
+   "b+4,2,3",
+   "SS.2",
+   "b+3",
+   "f+2",
+   "uf+1,2",
+   "d+1+2",
+   "f,f+2,1+2"
+  ],
+  "tips": [
+   "Faz backdash fora da parede: d+1+2 tem alcance limitado.",
+   "SSR de perto é geralmente boa ideia.",
+   "Sê paciente: ela quer que faças mash.",
+   "Treina castigos para b+3, f+2 e SS+2."
+  ]
+ },
+ {
+  "char": "Azucena",
+  "url": "https://tekkendocs.com/t8/azucena/guide",
+  "author": "Koenji",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "db+3",
+    "BT.1+2"
+   ],
+   [
+    "d+1",
+    "ws+1"
+   ],
+   [
+    "1,1",
+    "LIB.2"
+   ],
+   [
+    "ws4,1",
+    "LIB.2"
+   ]
+  ],
+  "duck": [
+   "f+3,2 (2.º golpe)",
+   "df+1,4,1 (agachar, mas cuidado com df+1,4,1~2)",
+   "3,3 (2.º golpe)",
+   "df+4,1 (2.º golpe)",
+   "WS+4,1,3 (agachar o 2.º e castigar)"
+  ],
+  "step": [
+   [
+    "df+1,4",
+    "SSL",
+    "Fraca ao SSL, mesmo com frames a favor (até +4); também 2,1."
+   ],
+   [
+    "2,1",
+    "SSL",
+    "Fraca ao SSL."
+   ],
+   [
+    "WR.3,2",
+    "either",
+    "Linear; sidestep castiga, ou jab a meio da corrida."
+   ],
+   [
+    "df+1,4,1",
+    "SSR",
+    "SSR e bloquear evita as duas opções."
+   ]
+  ],
+  "checks": [
+   [
+    "db+3",
+    "Seguido de BT.1+2, que lança se trocares com jab; espera e castiga."
+   ],
+   [
+    "1,1",
+    "No hit, seguido de LIB.2: não dá para usar armor; só vale sabaki de soco."
+   ],
+   [
+    "f+3,2",
+    "Agacha o 2.º golpe, mas ela pode escolher f+3,4."
+   ],
+   [
+    "d+1+2",
+    "Agarrão baixo; para quebrar mantém para baixo."
+   ]
+  ],
+  "punish": [
+   "db+1+2",
+   "db+3+4",
+   "FC.df+4",
+   "db+4",
+   "f+3,4",
+   "4,3"
+  ],
+  "tips": [
+   "Joga agressivo de perto: o neutro dela é fraco.",
+   "Anda para a esquerda (SWL): ela é relativamente fraca a esse movimento.",
+   "Cuidado com o db+3+4 fora de situações de pressão.",
+   "Depois de bloquear WR.3,2, um jab agachado protege contra muitas opções."
+  ]
+ },
+ {
+  "char": "Claudio",
+  "url": "https://tekkendocs.com/t8/claudio/guide",
+  "author": "Tetsu",
+  "version": "03.02.02",
+  "traps": [
+   [
+    "f+4",
+    "df+2"
+   ],
+   [
+    "f,f,f+2",
+    "b+3,n,3"
+   ],
+   [
+    "SS.4",
+    "df+3,1"
+   ],
+   [
+    "uf+2",
+    "df+2"
+   ]
+  ],
+  "duck": [
+   "f,f,f+2 (alto, baixa e castiga com launch)",
+   "3,2 (segundo golpe alto)"
+  ],
+  "step": [
+   [
+    "d+1,2",
+    "SSL",
+    "O segundo golpe evita-se para a esquerda (também ws1,2)."
+   ],
+   [
+    "STB.d+1,2",
+    "either",
+    "Pode ser evitado entre os dois golpes."
+   ]
+  ],
+  "checks": [
+   [
+    "db+3",
+    "Baixo lento, -15 no block; a maioria lança. Em CH dá ws1,1 garantido."
+   ],
+   [
+    "b+1",
+    "Empurra-te para o uf+4; respeitar o espaçamento."
+   ],
+   [
+    "df+3,2",
+    "Na parede, seguido de d+1+2: o ombro vence jabs."
+   ],
+   [
+    "STB.db+1+2",
+    "Esmaga altos; seguro no block, não gastar jab se o esperares."
+   ]
+  ],
+  "punish": [
+   "df+2",
+   "db+3",
+   "SS.4",
+   "db+4,3",
+   "uf+4",
+   "3,2",
+   "f,f,f+2",
+   "STB.d+1,2"
+  ],
+  "tips": [
+   "Não agaches demais: os baixos dele são pouco perigosos comparados com os mids.",
+   "Usa golpes rápidos; as melhores ferramentas dele são lentas.",
+   "Fica perto: ele domina a meia distância.",
+   "Castiga uf+4 com o teu castigo de 12 ou 13 frames."
+  ]
+ },
+ {
+  "char": "Clive",
+  "url": "https://tekkendocs.com/t8/clive/guide",
+  "author": "Kwstakys",
+  "version": "03.02.01",
+  "traps": [
+   [
+    "f+2,1",
+    "1,f+2"
+   ],
+   [
+    "FC df+2",
+    "1+2"
+   ],
+   [
+    "PHX 3+4",
+    "1+2"
+   ],
+   [
+    "PHX 2",
+    "1+2"
+   ]
+  ],
+  "duck": [
+   "f2,1 (baixa o segundo golpe)",
+   "df1,2 (baixa o segundo golpe)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "either",
+    "Faz sidestep quando ele está +1 a +5; ele tem poucas opções para apanhar o passo."
+   ],
+   [
+    "2,2,1+2",
+    "either",
+    "Há 10 frames para interromper ou fazer sidestep."
+   ]
+  ],
+  "checks": [
+   [
+    "PHX 2",
+    "Segue para f3, que esmaga muitos jabs e alguns mids."
+   ],
+   [
+    "b2",
+    "Tens 10 frames para interromper; não fiques paciente por causa do +4."
+   ]
+  ],
+  "punish": [
+   "f3",
+   "db4",
+   "2,2,2",
+   "FC df+2",
+   "df1,2",
+   "SS.2,1",
+   "d1",
+   "PHX 4",
+   "PHX 3,2",
+   "PHX 3,1+2",
+   "b+1+2"
+  ],
+  "tips": [
+   "Faz sidestep quando ele está positivo e não tem como apanhar o passo.",
+   "Interrompe o rekka e joga com a cabeça dele.",
+   "Treina no modo prática como defender a stance PHX.",
+   "Espera pelo f3 em pânico: está a -14 e castiga-se."
+  ]
+ },
+ {
+  "char": "Devil Jin",
+  "url": "https://tekkendocs.com/t8/devil-jin/guide",
+  "author": "Vermilion",
+  "version": "2.03.00",
+  "traps": [
+   [
+    "1",
+    "1,1,2"
+   ],
+   [
+    "df+1",
+    "df+2"
+   ],
+   [
+    "b+1+2",
+    "df+1"
+   ],
+   [
+    "db+2",
+    "ws4"
+   ],
+   [
+    "db+2",
+    "ws1"
+   ]
+  ],
+  "duck": [
+   "df+1,2 (extensão alta)",
+   "1,1,2 (o terceiro golpe pode ser agachado)",
+   "MCR.1+2 (alto, tem de ser agachado)",
+   "f,n,d,df+2 (alto, baixa a certas distâncias)"
+  ],
+  "step": [
+   [
+    "f,f+2",
+    "either",
+    "Fácil de evitar com sidestep imediato; tracking fraco."
+   ],
+   [
+    "uf+4",
+    "SSR",
+    "Segue para a direita dele; sem tracking para a esquerda."
+   ],
+   [
+    "f,n,d,DF+4",
+    "SSR",
+    "Hellsweep sem tracking à direita dele; SSR e agachar logo a seguir."
+   ],
+   [
+    "b,f+2,1,2",
+    "either",
+    "O último golpe pode ser evitado no block mas não no hit."
+   ],
+   [
+    "db+1+2",
+    "either",
+    "Carregado, muito linear; o sidestep anula-o."
+   ]
+  ],
+  "checks": [
+   [
+    "f,n,d,df+2",
+    "No block segue com uf+1 no espaçamento ideal; respeitar."
+   ],
+   [
+    "b,f+2,1,2",
+    "Golpes 2 e 3 atrasáveis; sidestep ao terceiro."
+   ],
+   [
+    "MCR.1+2",
+    "Depois de uf+1: alto que não se bloqueia; tem de ser agachado."
+   ],
+   [
+    "f+3",
+    "Fecha distâncias grandes (para MCR.2,2); atenção ao movimento."
+   ],
+   [
+    "db+1+2",
+    "Carregado parte a guarda com 1,1,2 garantido; faz sidestep."
+   ]
+  ],
+  "punish": [
+   "1,1,2",
+   "f,n,d,DF+4",
+   "u+4",
+   "b+3",
+   "ws2",
+   "d+3+4",
+   "db+2",
+   "df+1,2",
+   "MCR.2,2",
+   "d+3"
+  ],
+  "tips": [
+   "Mantém pressão constante; a meia distância ele sente-se forte.",
+   "Aprende para que lado cada golpe persegue e faz sidestep em conformidade.",
+   "Contra defesa sólida ele recorre ao hellsweep; lê a paciência dele.",
+   "Expõe-no no lado desconfortável para forçar erros de execução."
+  ]
+ },
+ {
+  "char": "Fahkumram",
+  "url": "https://tekkendocs.com/t8/fahkumram/guide",
+  "author": "Leemishima",
+  "version": "3.00.02",
+  "traps": [
+   [
+    "1",
+    "1,1"
+   ],
+   [
+    "f,f,f+3",
+    "3"
+   ],
+   [
+    "f,f+3",
+    "df+3+4"
+   ],
+   [
+    "3,4",
+    "d+2"
+   ]
+  ],
+  "duck": [
+   "3,1 (baixa o 2.º golpe e castiga)",
+   "df+1,4 (baixa o 2.º golpe e castiga)",
+   "RAM.1+3 (agarrão que não se bloqueia; baixa e castiga)"
+  ],
+  "step": [
+   [
+    "3+4",
+    "SSL",
+    "Segundo o guia, evita-se para a esquerda."
+   ],
+   [
+    "b,f+4",
+    "SSR",
+    "Segundo o guia, evita-se para a direita."
+   ],
+   [
+    "RAM.2",
+    "either",
+    "Não se bloqueia, mas evita-se ou interrompe-se com sidestep."
+   ],
+   [
+    "GRF.f+2,1,2",
+    "either",
+    "O último golpe é +2 no block; vai para o lado."
+   ]
+  ],
+  "checks": [
+   [
+    "GRF.f+2,1,2",
+    "Último golpe +2 no block; faz sidestep."
+   ],
+   [
+    "RAM.3,4",
+    "Power crush ou parry vencem esta opção."
+   ],
+   [
+    "RAM.4",
+    "Baixo a -13; bloqueia ou low parry."
+   ]
+  ],
+  "punish": [
+   "f,f+3",
+   "d+4",
+   "b+3+4",
+   "df+4,3",
+   "RAM.4",
+   "f+3+4",
+   "1,1",
+   "d+2",
+   "3,1",
+   "df+1,4",
+   "3",
+   "3+4"
+  ],
+  "tips": [
+   "O sidewalk dele é fraco, mas faz bons sidesteps; explora isso.",
+   "Todos os baixos dele estão a -13 ou pior: castiga.",
+   "Tem alcance enorme: controla a distância e castiga os whiffs.",
+   "Respeita o tracking: 3+4 e df+1 para a esquerda, df+4 e b,f+4 para a direita."
+  ]
+ },
+ {
+  "char": "Heihachi",
+  "url": "https://tekkendocs.com/t8/heihachi/guide",
+  "author": "Trunkiez",
+  "version": "3.02",
+  "traps": [
+   [
+    "f+4",
+    "df+1"
+   ],
+   [
+    "f,n,d,df+4",
+    "b+4"
+   ],
+   [
+    "1",
+    "1,b+2,2"
+   ],
+   [
+    "db+2",
+    "ws4,4"
+   ],
+   [
+    "db+2",
+    "f,f+1+2"
+   ]
+  ],
+  "duck": [
+   "df+1,1 (2.º golpe alto; baixa e lança)",
+   "1,2,4 (3.º golpe pode ser agachado)",
+   "b+3,2 (2.º golpe alto)",
+   "RAI.2 (alto, mas com RAI.1 vira 50/50)",
+   "f,n,d,df+2 (alto, fuzzy duck em neutro)"
+  ],
+  "step": [
+   [
+    "b+4",
+    "SSR",
+    "Persegue muito bem à esquerda: vai para a direita."
+   ],
+   [
+    "FUJ.2",
+    "SSR",
+    "SSR vence mesmo quando ele está positivo."
+   ],
+   [
+    "df+1",
+    "SSR",
+    "Quando ele carrega, SSR e lança."
+   ],
+   [
+    "1,b+2,4",
+    "none",
+    "Não se evita com sidestep de forma consistente; usar jab."
+   ],
+   [
+    "f,n,d,df+2",
+    "none",
+    "Sidestep arriscado porque ele pode fazer wavedash e realinhar."
+   ]
+  ],
+  "checks": [
+   [
+    "df+4,2",
+    "Pode ser atrasado; o segundo golpe dá CH launch se pressionares."
+   ],
+   [
+    "df+1,1",
+    "-2; segue com 1,b+2,2 ou parry se pressionares."
+   ],
+   [
+    "1,b+2,4",
+    "Pode ser interrompido com jab; deixa-o a +5 se não reagires."
+   ],
+   [
+    "ws2",
+    "Mid evasivo; surpreende depois de o forçares a agachar."
+   ],
+   [
+    "f,n,d,df+4",
+    "Só o primeiro golpe: não carregues, b+4 é frame trap forte."
+   ]
+  ],
+  "punish": [
+   "f,n,d,df+4",
+   "db+2",
+   "FC.df+4",
+   "3,2",
+   "ws4,4",
+   "f,f+2",
+   "df+1,2",
+   "b+3,3",
+   "b+1,4",
+   "df+4,2",
+   "uf+1",
+   "RAI.1",
+   "f+1+2",
+   "1,b+2,2"
+  ],
+  "tips": [
+   "Tradicionalmente SSL, mas b+4 e FUJ.2 seguem à esquerda; faz SSR.",
+   "Os baixos dele castigam-se bem; tem paciência e lança.",
+   "A activação de Warrior Instinct acerta baixo.",
+   "Fora de WI, parry vence RAI.1 e RAI.2."
+  ]
+ },
+ {
+  "char": "Jack-8",
+  "url": "https://tekkendocs.com/t8/jack-8/guide",
+  "author": "Fisherboat",
+  "version": "03.02.01",
+  "traps": [
+   [
+    "2",
+    "f+2"
+   ],
+   [
+    "SS.2",
+    "f+2"
+   ],
+   [
+    "db+1",
+    "ws4"
+   ],
+   [
+    "GMH.4",
+    "db+1"
+   ],
+   [
+    "GMH.3",
+    "db+1"
+   ],
+   [
+    "f,f,f+1+2",
+    "db+1"
+   ]
+  ],
+  "duck": [
+   "ws2,4 (alto)",
+   "f+1,1 (2.º golpe alto)",
+   "FC.df+1,2,1,1 (último golpe alto)",
+   "ub+1+2 (alto)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSL",
+    "Os golpes dele são fracos contra SSL."
+   ],
+   [
+    "3",
+    "none",
+    "A sequência é quase toda contínua; carregar ou agachar perde para 3,1+2."
+   ]
+  ],
+  "checks": [
+   [
+    "1,1",
+    "Se carregares entre os golpes, ele apanha com GMH.1 ou GMH.3 em CH."
+   ],
+   [
+    "2",
+    "Jab seguido de agarrão; se fizeres jab de volta, d+1+2."
+   ],
+   [
+    "FC.df+1,2,1,1",
+    "Se não baixares o último golpe alto, df+2 garantido."
+   ],
+   [
+    "ub+1+2",
+    "Se acertar em aberto, ele corre e continua a pressão."
+   ],
+   [
+    "db+1",
+    "Quem retaliar depois do hit leva ws4 em frame trap."
+   ]
+  ],
+  "punish": [
+   "f,F+1+2",
+   "b+1+2",
+   "3,1+2",
+   "ws2,1",
+   "1,1",
+   "f+3+4",
+   "db+4",
+   "1+2",
+   "f,f+1+2",
+   "db+1",
+   "f+2",
+   "ws2,4",
+   "b+4,4"
+  ],
+  "tips": [
+   "O sidestep dele é fraco e o hitbox é grande; usa SSL.",
+   "Ataca primeiro com golpes rápidos: a defesa dele é fraca.",
+   "Mantém a calma: ele precisa de muitos db+1 para ganhar só com baixos.",
+   "Não carregues em momentos errados, senão sofres dano enorme."
+  ]
+ },
+ {
+  "char": "Jin",
+  "url": "https://tekkendocs.com/t8/jin/guide",
+  "author": "BOK DIBI",
+  "version": "2.03.01",
+  "traps": [
+   [
+    "1,2,3",
+    "uf+2"
+   ],
+   [
+    "d+2",
+    "ws4,4"
+   ],
+   [
+    "d+2",
+    "ws1,2"
+   ],
+   [
+    "d+2",
+    "FC.df+4"
+   ]
+  ],
+  "duck": [
+   "ZEN.3+4",
+   "df+1,4 (o 2.º golpe pode ser agachado)"
+  ],
+  "step": [
+   [
+    "f,F+2",
+    "either",
+    "Golpe linear; evita-se de curta a média distância."
+   ],
+   [
+    "uf+2",
+    "SSR",
+    "Evita-se para a direita; usado após bloquear 1,2,3."
+   ],
+   [
+    "1,2,3",
+    "either",
+    "Evita ou interrompe o 3.º golpe; ele alterna para 1,2,4 ou 1,2,1."
+   ],
+   [
+    "ZEN.3+4",
+    "either",
+    "Evita-se com sidestep, e também se baixa."
+   ],
+   [
+    "d+2",
+    "either",
+    "Golpe chave linear; também f+4 e os golpes ZEN."
+   ],
+   [
+    "2,1,4",
+    "either",
+    "Se ele atrasar o 3.º golpe, evita-se o último."
+   ]
+  ],
+  "checks": [
+   [
+    "db+4",
+    "Depois de db+4, o jab 1,2 apanha quem carregar num botão."
+   ],
+   [
+    "1,2,3",
+    "Quem ataca após bloquear 1,2,3 leva uf+2; interrompe ou evita o 3.º golpe."
+   ],
+   [
+    "ZEN.3+4",
+    "Positivo no block com transição para ZEN; baixa, evita ou anda de lado."
+   ]
+  ],
+  "punish": [
+   "uf+4",
+   "ZEN.u+1",
+   "uf+2",
+   "2,1,4",
+   "2,4",
+   "d+2"
+  ],
+  "tips": [
+   "Não dês espaço: o Jin recupera terreno depressa.",
+   "Os golpes chave e os ZEN são lineares: sidestep e sidewalk resultam.",
+   "Na parede a pressão ZEN é forte; reage com jab ou sidestep, com paciência.",
+   "Castiga os golpes de pânico (uf+4, ZEN.u+1) e prefere low parry a bloquear d+2."
+  ]
+ },
+ {
+  "char": "Kuma",
+  "url": "https://tekkendocs.com/t8/kuma/guide",
+  "author": "Nino",
+  "version": "2.09",
+  "traps": [],
+  "duck": [
+   "b+2,1 (2.º golpe alto)",
+   "1,2 (2.º golpe alto)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSR",
+    "Kuma e Panda são fracos contra SSR."
+   ],
+   [
+    "H.df+2+3",
+    "SSR",
+    "As duas versões evitam-se para a direita."
+   ],
+   [
+    "db+1,2",
+    "either",
+    "Golpes carregados evitam-se facilmente para os dois lados."
+   ],
+   [
+    "f,f+1+2",
+    "either",
+    "Tracking fraco, mas é positivo no block."
+   ]
+  ],
+  "checks": [
+   [
+    "u+1+2",
+    "Quem carrega no jab leva high crush e launch; não faças jab."
+   ],
+   [
+    "f+1",
+    "Depois dele, jab é apanhado por high crush (b,f+2 ou db+4)."
+   ],
+   [
+    "b+2,1",
+    "2.º golpe alto, baixa-se; b+2,2 é mid -10."
+   ]
+  ],
+  "punish": [
+   "b+2,2",
+   "1,1",
+   "1,1,1",
+   "df+1,2",
+   "df+1,2,1+2",
+   "2,1,2",
+   "HBS.1+2",
+   "SIT.2"
+  ],
+  "tips": [
+   "O Kuma é grande e move-se mal para o lado: SSR funciona.",
+   "Os golpes carregados evitam-se facilmente para qualquer lado.",
+   "Os teus golpes baixos podem falhar por ele ter pernas curtas.",
+   "Muitas strings dele são muito negativas (-10 a -16): bloqueia e castiga."
+  ]
+ },
+ {
+  "char": "Kunimitsu",
+  "url": "https://tekkendocs.com/t8/kunimitsu/guide",
+  "author": "Koenji",
+  "version": "3.02.01",
+  "traps": [
+   [
+    "1",
+    "1,2,4"
+   ],
+   [
+    "f,f,F+2",
+    "df+1"
+   ],
+   [
+    "f+4",
+    "SET.2"
+   ]
+  ],
+  "duck": [
+   "3,4 (1.º e 2.º golpes)",
+   "1,2,2 (último golpe, mas 1,2,4 apanha quem agacha)",
+   "SET.1,2,2 (2.º golpe, atrasável)",
+   "BT.1,4 (1.º e 2.º golpes altos)"
+  ],
+  "step": [
+   [
+    "1,1,2",
+    "SSR",
+    "O último golpe de 1,1,2 e de 1,1,4 evita-se para a direita."
+   ],
+   [
+    "SET.1,2,2",
+    "SSR",
+    "O 3.º golpe evita-se para a direita."
+   ],
+   [
+    "KAT.1,2",
+    "SSR",
+    "O 1.º golpe evita-se; só segue se o 2.º for atrasado."
+   ],
+   [
+    "f+4",
+    "SSR",
+    "SSR após bloquear f+4 evita as opções da SET."
+   ],
+   [
+    "d+1+2",
+    "SSL",
+    "SSL evita ws1 e ws4 depois de d+1+2."
+   ],
+   [
+    "Geral",
+    "SSL",
+    "De perto, SSL lida com os pokes principais; de longe, SSR."
+   ]
+  ],
+  "checks": [
+   [
+    "1",
+    "Contra 1,1,2/1,1,4 faz SSR e bloqueia 1,1,1; cuidado com 1 para 1,2,4."
+   ],
+   [
+    "u+2",
+    "Lento e cancelável; um hopkick vence o baixo e o cancelamento."
+   ],
+   [
+    "d+1+2",
+    "Neutro no hit; SSL evita ws1 e ws4."
+   ],
+   [
+    "d+1",
+    "ws4 arrisca levar ws2,1; usa jab agachado ou golpe i10."
+   ],
+   [
+    "df+1,2",
+    "2.º golpe atrasável; castiga com i10, cuidado com df+1,2,2."
+   ]
+  ],
+  "punish": [
+   "d+1+2",
+   "u+2",
+   "f,f+4,2",
+   "SS.4",
+   "KAT.3",
+   "uf+3",
+   "1,2,4",
+   "d+3+4",
+   "db+4",
+   "1,2,2"
+  ],
+  "tips": [
+   "De longe faz SSR; de perto faz SSL.",
+   "Faz SSR depois de 2,2 e 1,1 para evitar as opções KAT.",
+   "Desafia a SET com df+2.",
+   "Ela tem poucas opções contra quem se mexe: usa movimento lateral."
+  ]
+ },
+ {
+  "char": "Lars",
+  "url": "https://tekkendocs.com/t8/lars/guide",
+  "author": "KayDash",
+  "version": "2.06",
+  "traps": [
+   [
+    "1",
+    "1,1,1"
+   ],
+   [
+    "DEN.1",
+    "1,1,1"
+   ],
+   [
+    "b+1",
+    "df+2"
+   ],
+   [
+    "df+1",
+    "b+4"
+   ],
+   [
+    "db+4",
+    "FC.df+2"
+   ]
+  ],
+  "duck": [
+   "df+1,1 (2.º golpe alto)",
+   "db+1,3 (o 2.º golpe falha se estiveres agachado)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSR",
+    "Muito fraco para o lado direito; b+1 e f,f,f+1 impedem sidesteps."
+   ],
+   [
+    "2,1",
+    "SSR",
+    "SSR anula o mixup orbital no block."
+   ],
+   [
+    "SEN.3+4",
+    "either",
+    "Segue-se 1,1,1; faz sidestep, bloqueia ou usa FC rápido."
+   ]
+  ],
+  "checks": [
+   [
+    "DEN.3",
+    "Mid longo +5 que entra em SEN; na SEN em block não há mixup real."
+   ],
+   [
+    "df+1,1",
+    "Baixa-se; df+1,3 (mid) apanha quem agacha."
+   ],
+   [
+    "SEN.3+4",
+    "0 no block e fica agachado; sidestep, bloqueia ou usa FC rápido."
+   ],
+   [
+    "2,1",
+    "-8 no block, mas o orbital vence alguns golpes; faz SSR."
+   ],
+   [
+    "db+4",
+    "+5 no hit; não carregues (FC.df+2 apanha); no block, launch."
+   ]
+  ],
+  "punish": [
+   "db+4",
+   "db+1,3",
+   "df+3,3",
+   "db+1+2",
+   "f,f+4,2",
+   "f,f+4,3",
+   "df+1,3",
+   "db+2,3",
+   "uf+3",
+   "1,1,1"
+  ],
+  "tips": [
+   "Os baixos dele são maus no block: bloqueia e castiga com launcher.",
+   "Aprende que golpes entram em SEN; no block a SEN não é mixup real.",
+   "Não fiques parado; ele esmaga jogadores passivos.",
+   "Move-te para o lado: ele é linear."
+  ]
+ },
+ {
+  "char": "Lee",
+  "url": "https://tekkendocs.com/t8/lee/guide",
+  "author": "Super Akouma",
+  "version": "2.00.01",
+  "traps": [
+   [
+    "HMS.u+4",
+    "df+3,2,3"
+   ],
+   [
+    "f,f+2",
+    "df+3,2,3"
+   ],
+   [
+    "1",
+    "2,2,3"
+   ]
+  ],
+  "duck": [
+   "df+4,4",
+   "4,4,4",
+   "HMS.1,1,1",
+   "4,3,4 (2.º golpe)",
+   "HMS.3"
+  ],
+  "step": [
+   [
+    "HMS",
+    "either",
+    "Sidestep a agachar bem cronometrado vence quase toda a stance."
+   ],
+   [
+    "1+2",
+    "either",
+    "Evita-se com leitura."
+   ],
+   [
+    "b,b+4",
+    "either",
+    "Homing mas lento e geralmente linear."
+   ]
+  ],
+  "checks": [
+   [
+    "f,f+4",
+    "Aparece quando esperas um jab; high crush e launch seguro."
+   ],
+   [
+    "HMS.1+2",
+    "Mid seguro seguido de HMS.3 (power crush) ou parry de soco."
+   ],
+   [
+    "d+4,4,4,4",
+    "O último golpe é -11 com muito pushback; castigos maiores falham."
+   ]
+  ],
+  "punish": [
+   "d+4",
+   "d+4,4,4,4",
+   "b+3,3",
+   "d+3",
+   "FC.df+4",
+   "4,4,4",
+   "4,3,4"
+  ],
+  "tips": [
+   "Os melhores golpes do Lee são altos; high crush resulta.",
+   "Os counter hits dele castigam-se; não exageres.",
+   "O tracking é fraco; 1+2 evita-se com leitura.",
+   "Baixa o golpe final das strings e castiga depressa."
+  ]
+ },
+ {
+  "char": "Leo",
+  "url": "https://tekkendocs.com/t8/leo/guide",
+  "author": "AyoRichie e StrikeMist",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "2,2",
+    "df+2"
+   ],
+   [
+    "f,f,f+3",
+    "db+2,4"
+   ],
+   [
+    "f+4",
+    "KNK.2"
+   ],
+   [
+    "df+2+3",
+    "ws3,1,2"
+   ]
+  ],
+  "duck": [
+   "db+2,4",
+   "1,2,1 (3.º golpe alto ou baixo)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSR",
+    "Os botões seguros altos e mids falham quase todos contra SSR."
+   ],
+   [
+    "uf+2,1",
+    "SSR",
+    "O 2.º golpe evita-se para a direita."
+   ],
+   [
+    "b+1,4",
+    "SSL",
+    "O 2.º golpe evita-se para a esquerda."
+   ],
+   [
+    "1",
+    "SSR",
+    "SSR castiga jabs descuidados."
+   ]
+  ],
+  "checks": [
+   [
+    "ws3,1",
+    "O mixup em BOK é falso; d+4 vence todas as opções e esmaga ws3,1,2."
+   ],
+   [
+    "BOK.2",
+    "Depois de b+1,1+2: elimina quem usa checks altos; BOK.1+2 tem armadura contra mids."
+   ],
+   [
+    "b+1,4",
+    "No block, mixup entre KNK.2 (alto), KNK.3 e KNK.4 (baixos)."
+   ],
+   [
+    "d+1+2",
+    "Usa mids verdadeiros que acertem o Leo na BOK."
+   ]
+  ],
+  "punish": [
+   "qcf+1",
+   "BOK.3+4",
+   "df+2",
+   "df+2+3",
+   "b+1+4",
+   "b+4,1",
+   "db+4,1",
+   "KNK.3",
+   "KNK.4",
+   "KNK.3+4",
+   "BOK.1,2",
+   "BOK.1+2",
+   "d+4"
+  ],
+  "tips": [
+   "Faz SSR: muitos golpes seguros falham e ele tem de arriscar baixos ou golpes lentos.",
+   "Sê paciente e não dês counter hits.",
+   "O Heat Smash no block não precisa de reacção; só o baixo qcf+1 é armadilha.",
+   "Na BOK procura mids que acertem; um d+4 genérico vence vários mixups."
+  ]
+ },
+ {
+  "char": "Leroy",
+  "url": "https://tekkendocs.com/t8/leroy/guide",
+  "author": "SYRAXSLAYER",
+  "version": "3.03.1",
+  "traps": [
+   [
+    "2,1",
+    "2,1"
+   ],
+   [
+    "SS.4",
+    "1,1,1+2,1"
+   ],
+   [
+    "db+3",
+    "HRM.4"
+   ],
+   [
+    "d+3,2",
+    "HRM.1+2"
+   ]
+  ],
+  "duck": [
+   "2,1,2 (terceiro golpe)",
+   "df+1,1+2 (segundo golpe)",
+   "d+3,2 (extensão alta; mantém agachado)",
+   "db+1,3",
+   "f+4,4 (extensão alta)",
+   "HRM.1,2 (extensão alta)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSL",
+    "Principal contra o Leroy; a maioria dos golpes mais fortes perde para esta direcção."
+   ],
+   [
+    "2,1",
+    "SSL",
+    "Apanha steps nos dois lados; o sidewalk esquerdo é a resposta."
+   ],
+   [
+    "db+3",
+    "either",
+    "Perde muitas vezes para sidewalk em ambas as direcções."
+   ],
+   [
+    "f+1+2",
+    "none",
+    "Power crush que segue muito bem os dois lados."
+   ],
+   [
+    "HRM",
+    "SSR",
+    "Contra HRM até +5, SSR a agachar ou low parry; só o HRM.4 o trava."
+   ]
+  ],
+  "checks": [
+   [
+    "f+2,3,4",
+    "Muitas vezes atrasado para pescar CH; bloquear e castigar com i10-i11."
+   ],
+   [
+    "db+3",
+    "Depois de bloquear, agarra; ele só pode quebrar e perde a pressão."
+   ],
+   [
+    "1+2",
+    "Só -2 no block; tem paciência, segue-se muitas vezes b+1+2."
+   ]
+  ],
+  "punish": [
+   "df+2,1+2",
+   "f,f+2,2",
+   "2,1,2,1",
+   "f+2,3",
+   "b+1+2",
+   "d+2",
+   "FC.df+4",
+   "f+1+2",
+   "1,1,1+2,1",
+   "HRM.3,4",
+   "HRM.4,1+2",
+   "db+2+3"
+  ],
+  "tips": [
+   "SSL/SWL é a melhor resposta geral contra o Leroy.",
+   "Joga com paciência: parries e sabakis dele têm muita recuperação se falharem.",
+   "Fora da parede, o mixup dele tem má relação risco/recompensa.",
+   "Contra HRM com vantagem até +5, agacha com SSR ou low parry."
+  ]
+ },
+ {
+  "char": "Lili",
+  "url": "https://tekkendocs.com/t8/lili/guide",
+  "author": "DewGlider",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "qcf+3+4",
+    "f+1+2"
+   ],
+   [
+    "qcf+3+4",
+    "df+4,4"
+   ],
+   [
+    "WR.1+2",
+    "df+4"
+   ],
+   [
+    "WR.1+2",
+    "df+1"
+   ],
+   [
+    "df+3",
+    "df+4"
+   ],
+   [
+    "df+3",
+    "df+4,4"
+   ],
+   [
+    "1,2",
+    "df+4,4"
+   ]
+  ],
+  "duck": [
+   "ws1,2,4 (segundo golpe)",
+   "db+4 (varrimento lento)",
+   "3+4 (duplo alto)",
+   "qcf+3+4 (duplo alto)"
+  ],
+  "step": [
+   [
+    "df+3+4",
+    "either",
+    "Contornar com sidewalk ou backdash, ou interromper com jab agachado."
+   ],
+   [
+    "f+3",
+    "none",
+    "Golpe homing."
+   ],
+   [
+    "3+4",
+    "none",
+    "Golpe homing."
+   ],
+   [
+    "qcf+3+4",
+    "either",
+    "Duplo alto que se evita com sidestep."
+   ],
+   [
+    "BT.4,3+4",
+    "either",
+    "Lento; evita-se para os dois lados."
+   ],
+   [
+    "df+3",
+    "either",
+    "Não segue bem."
+   ]
+  ],
+  "checks": [
+   [
+    "df+4,4",
+    "Bloquear ou low parry no baixo; a extensão é só baixa e telegrafada."
+   ],
+   [
+    "3,1",
+    "Um parry de soco resolve 3,1 e 3,2."
+   ],
+   [
+    "db+3",
+    "Esmaga altos e lança em CH; usado contra spam de jabs."
+   ]
+  ],
+  "punish": [
+   "d+3+4",
+   "1,1,3",
+   "d+2,2,4",
+   "qcf+1,2",
+   "FC.df+3",
+   "3,1",
+   "df+4,4",
+   "BT.3,4",
+   "d+3",
+   "f,f+4",
+   "b+1,4",
+   "BT.d+2"
+  ],
+  "tips": [
+   "Os golpes chave dela rondam os 20f; launchers rápidos e counter hits funcionam bem.",
+   "Faz sidestep e backdash com regularidade.",
+   "Contra Feisty Rabbit, fica em guarda.",
+   "Bloqueia sobretudo mids; os lows são menos perigosos."
+  ]
+ },
+ {
+  "char": "Miary Zo",
+  "url": "https://tekkendocs.com/t8/miary-zo/guide",
+  "author": "Koenji",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "1",
+    "1,2,2"
+   ],
+   [
+    "WR.3",
+    "BAO.1,4"
+   ],
+   [
+    "WR.2,1",
+    "MOR.1,2"
+   ],
+   [
+    "u+1+2",
+    "ws1,4"
+   ]
+  ],
+  "duck": [
+   "1,2,2 (também se evita com SSR)",
+   "MOR.1,2 (segundo golpe)",
+   "b+3,4,2 (segundo e terceiro golpes)",
+   "df+1,1 (segundo golpe)",
+   "b+1,4 (segundo golpe)",
+   "3,2 (segundo golpe)",
+   "b+2,3,2 (terceiro golpe)",
+   "BAO.1 (sozinho é alto)",
+   "uf+3 (seguro, mas baixa-se e lança)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSL",
+    "Evita a maioria dos golpes chave; atenção a d+3 e u+3."
+   ],
+   [
+    "d+3",
+    "notSSL",
+    "Segue o SSL."
+   ],
+   [
+    "u+3",
+    "notSSL",
+    "Segue o lado esquerdo."
+   ],
+   [
+    "b+4",
+    "notSSL",
+    "Segue bem quem vai para a esquerda."
+   ],
+   [
+    "db+1+2",
+    "SSL",
+    "Segue quem vai para a direita."
+   ],
+   [
+    "1,2,2",
+    "SSR",
+    "Perde para SSR ou agachar."
+   ],
+   [
+    "f+4,2",
+    "either",
+    "Sem tracking."
+   ]
+  ],
+  "checks": [
+   [
+    "1,1,2",
+    "Cancela em MOR e evita highs; não castigues com high."
+   ],
+   [
+    "uf+2",
+    "Agachar primeiro e depois guardar de pé cobre uf+2,3 (baixo) e uf+2,4 (mid)."
+   ],
+   [
+    "1",
+    "Jab que leva a 1,2,2 como frame trap, sobretudo na parede."
+   ],
+   [
+    "uf+3",
+    "Seguro; agacha e lança a seguir."
+   ],
+   [
+    "MOR.1,2",
+    "Mixup com MOR.1,4: agacha primeiro; 1,4 faz pouco dano sem CH."
+   ]
+  ],
+  "punish": [
+   "b+1,4",
+   "b+3,4,2",
+   "d+1+2",
+   "d+3",
+   "3,1",
+   "FC.df+4",
+   "f+3+4,2",
+   "ub+1",
+   "b+1+2",
+   "f+2"
+  ],
+  "tips": [
+   "Contra BAO bastam um jab e a guarda agachada.",
+   "SSL é boa escolha geral.",
+   "Cuidado com o df+2 previsível: backdash, SSR ou launch.",
+   "Quando estás à frente, deixa-a vir; ela tem dificuldade contra passivos."
+  ]
+ },
+ {
+  "char": "Nina",
+  "url": "https://tekkendocs.com/t8/nina/guide",
+  "author": "Lalo (contribuidores: Jodd, Koifish)",
+  "version": "3.01",
+  "traps": [
+   [
+    "db+3",
+    "f+3+4,2"
+   ],
+   [
+    "db+3",
+    "df+1,2"
+   ],
+   [
+    "WR.1+2",
+    "f+3+4,2"
+   ],
+   [
+    "WR.1+2",
+    "df+1,2"
+   ],
+   [
+    "SS.4",
+    "df+2"
+   ],
+   [
+    "d+4,1",
+    "df+2"
+   ],
+   [
+    "df+1",
+    "df+2"
+   ],
+   [
+    "df+1",
+    "f+3+4,2"
+   ],
+   [
+    "H.b+1+2",
+    "ws4"
+   ]
+  ],
+  "duck": [
+   "4,4 (segundo golpe, sem jail)",
+   "b+2,2,2 (último golpe, fuzzy duck)",
+   "d+4,1 (alto)",
+   "d+3,4,3 (segundo golpe)",
+   "f+3 (highs sem jail)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSR",
+    "Sem heat, normalmente SSR; com heat, SSL (o heat smash e o qcf+2 seguem a direita)."
+   ],
+   [
+    "qcb",
+    "SSR",
+    "Backsway evasivo."
+   ]
+  ],
+  "checks": [
+   [
+    "SS.1",
+    "Carregar é arriscado (+10); backdash após bloquear para evitar o ciclo."
+   ],
+   [
+    "d+4,1",
+    "Castiga sempre com 13f/11f ou launcher rápido; ela cancela em sidestep."
+   ],
+   [
+    "df+1,2",
+    "Jab agachado vence tudo excepto a extensão mid (-14)."
+   ],
+   [
+    "FC.df+4",
+    "Quando ela fica agachada, espera e bloqueia o varrimento."
+   ],
+   [
+    "SS.4",
+    "É +6 no hit; df+2 a seguir é frame trap."
+   ]
+  ],
+  "punish": [
+   "ub+1",
+   "qcf+3",
+   "db+1+2",
+   "SS.2",
+   "SS.4",
+   "f+1+2",
+   "uf+2,1",
+   "f+2,1",
+   "2,3",
+   "db+4,3",
+   "d+2",
+   "d+2,2",
+   "b+1+4",
+   "f+3+4,1"
+  ],
+  "tips": [
+   "Contra df+1,2 usa jab agachado; contra SS.1 não carregues, faz backdash.",
+   "Ela brilha a alcance 0; usa golpes de afastamento e cuidado com o slide qcf+3.",
+   "Atenção ao FC.df+4 sempre que ela fica agachada.",
+   "Castiga d+4,1, senão ela abusa."
+  ]
+ },
+ {
+  "char": "Raven",
+  "url": "https://tekkendocs.com/t8/raven/guide",
+  "author": "JacobKaas",
+  "version": "3.00.01",
+  "traps": [
+   [
+    "BT.b+3",
+    "BT.f+3"
+   ],
+   [
+    "f,f,f+3",
+    "BT.f+3"
+   ],
+   [
+    "b+1",
+    "SZN.3,2"
+   ],
+   [
+    "FC.df+3",
+    "BT.2,2,1"
+   ],
+   [
+    "BT.f+4",
+    "BT.f+3"
+   ]
+  ],
+  "duck": [
+   "db+2,1 (segundo golpe alto)",
+   "3,3,4 (último golpe, sem jail)",
+   "b+3,4,2 (golpes finais)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSR",
+    "SSR cobre a maioria das opções em neutro."
+   ],
+   [
+    "BT",
+    "SSL",
+    "Fraco contra SSL, e SSL a agachar."
+   ],
+   [
+    "f,f,f+3",
+    "either",
+    "Evita-se para os dois lados."
+   ],
+   [
+    "db+2",
+    "none",
+    "Bom tracking; não vale a pena sidestep em neutro (também df+1)."
+   ]
+  ],
+  "checks": [
+   [
+    "db+3",
+    "Baixo saltado lento (28f); engana quem não conhece o matchup."
+   ],
+   [
+    "df+1",
+    "Com -2 ele agacha para evitar highs rápidos; ws2 castiga jabs."
+   ],
+   [
+    "uf+3+4",
+    "Extensão mid -25 é launcher; extensão baixa: low parry."
+   ],
+   [
+    "BT.f+4",
+    "-9 e deixa-o em BT (tal como FC.df+3); segue-se muitas vezes parry."
+   ]
+  ],
+  "punish": [
+   "b+1+2",
+   "f+1+2",
+   "FC.df+3+4",
+   "db+3",
+   "d+4",
+   "f+4",
+   "df+2",
+   "WS1",
+   "BT.1+2",
+   "SZN.4"
+  ],
+  "tips": [
+   "Não faças sidestep demais em neutro; espera que ele use um golpe que perca o turno.",
+   "Não sejas passivo: um hopkick de vez em quando trava o jogo de stance.",
+   "Ele tem muitos golpes castigáveis, incluindo os clones roxos.",
+   "Interrompe strings com soulzone no block com mid de 15f ou menos."
+  ]
+ },
+ {
+  "char": "Reina",
+  "url": "https://tekkendocs.com/t8/reina/guide",
+  "author": "Heavenly",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "f+4",
+    "1+2"
+   ],
+   [
+    "SEN.3",
+    "1,1,2"
+   ],
+   [
+    "f,n,4",
+    "SEN.2"
+   ]
+  ],
+  "duck": [
+   "1,2,3,4 (o 4 é high; jab agachado depois do 3 evita-o)",
+   "df+4,2,3 (o 3 é high)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSL",
+    "Lado fraco da Reina; a maioria dos golpes é linear e perde para SSL."
+   ],
+   [
+    "f,f+2",
+    "SSL",
+    "Ir para a esquerda no neutro vence o FF2."
+   ],
+   [
+    "f,n,d,df+4,2",
+    "SSR",
+    "Para WRA: SSR a agachar evita quase todas as opções."
+   ]
+  ],
+  "checks": [
+   [
+    "3+4",
+    "Não respondas logo com jab (apanha ws3+4); mid atrasado trava a ofensiva."
+   ],
+   [
+    "f,n,d,df+4",
+    "Jab depois do EWGK (-9) é apanhado por FC.df+3."
+   ],
+   [
+    "db+4,1+2",
+    "Baixo de -13 com extensão mid de -12 que apanha quem pressiona."
+   ],
+   [
+    "df+4,2",
+    "Jab em df+4 deixa-a ganhar com df+4,2; jab agachado depois evita o 3 high."
+   ],
+   [
+    "f+2",
+    "Jab perde para UNS (esmaga altos); mid rápido responde, mas f+2,3 apanha."
+   ],
+   [
+    "1,2,3,4",
+    "Nunca deixes passar; jab agachado depois do 3 castiga o 3 e cobre o 4."
+   ]
+  ],
+  "punish": [
+   "df+1,2",
+   "df+2",
+   "f,n,d,df+3",
+   "f,n,d,df+4,2",
+   "SS.4",
+   "db+4",
+   "db+4,1+2",
+   "b+1+2",
+   "uf+4",
+   "f,n,4",
+   "3,4",
+   "FC.df+3",
+   "1,2,3"
+  ],
+  "tips": [
+   "O lado fraco dela é SSL; ir para a esquerda anula grande parte da ofensiva.",
+   "Não tentes ganhar no neutro; deixa-a comprometer-se e mexe-te.",
+   "Agarrar um FF2 falhado tem pouco risco.",
+   "Pressiona: os botões de pânico dela são fracos, excepto o eléctrico."
+  ]
+ },
+ {
+  "char": "Shaheen",
+  "url": "https://tekkendocs.com/t8/shaheen/guide",
+  "author": "alihandal21 (contribuidor: Oracle99)",
+  "version": "03.01.01",
+  "traps": [
+   [
+    "1",
+    "1,2,3"
+   ],
+   [
+    "1",
+    "1,2,4"
+   ],
+   [
+    "SNK.1+2",
+    "ws4"
+   ],
+   [
+    "f,f,F+2",
+    "df+2"
+   ],
+   [
+    "f,f,F+2",
+    "f+4"
+   ],
+   [
+    "2,3",
+    "SNK.df+1,2"
+   ],
+   [
+    "ws1",
+    "db+2,1"
+   ]
+  ],
+  "duck": [
+   "FC.df+4,1 (segundo golpe, mesmo no hit; baixa e lança)",
+   "db+2,1 (baixa o segundo golpe e lança)",
+   "f+2,4,4 (low parry no 2.º ou baixa e fica agachado para o 3.º)",
+   "SNK.df+1,2 (segundo golpe)"
+  ],
+  "step": [
+   [
+    "SNK.1+2",
+    "SSR",
+    "Evita-se para a direita; SSR vence muitas opções da stance."
+   ],
+   [
+    "Geral",
+    "SSR",
+    "O lado fraco dele é a direita; o df+1 segue esse lado, por isso SSR com bloqueio."
+   ],
+   [
+    "uf+3",
+    "either",
+    "Fraco a sidestep dos dois lados."
+   ],
+   [
+    "SS.1+2",
+    "none",
+    "Realinha; recua em vez de pressionar."
+   ]
+  ],
+  "checks": [
+   [
+    "f+2,4,4",
+    "Low parry no 2.º golpe ou baixa; atrasos no 2.º apanham até bons jogadores."
+   ],
+   [
+    "2,1",
+    "Jab depois de 2,1 é apanhado pelo db+4, que evita highs e lança."
+   ],
+   [
+    "db+2",
+    "Interrompe entre golpes; sem interrupção há mix SNK."
+   ],
+   [
+    "SNK.df+1,2",
+    "Bloqueado (-4), o b+3+4 power crush apanha quem tenta o turno."
+   ],
+   [
+    "d+3",
+    "Jab baixo vence as opções SNK excepto SNK.3; a transição é falsa no hit."
+   ],
+   [
+    "SS.1+2",
+    "Não pressiones; recua. Contra jabs, parry depois é boa opção."
+   ],
+   [
+    "SNK.1+2",
+    "Recua e agacha; tudo falha excepto ws2."
+   ],
+   [
+    "df+4,3",
+    "Wallsplat seguro perto da parede; b+3+4 vem a seguir se bloqueado."
+   ]
+  ],
+  "punish": [
+   "d+1",
+   "d+3",
+   "FC.df+4",
+   "d+3+4",
+   "db+2,1",
+   "1,2,2",
+   "1,2,4"
+  ],
+  "tips": [
+   "Jab baixo nas transições para SNK (db+2, d+3, FC.df+4, H.f+1+2).",
+   "Cria espaço e usa mids rápidos; não o deixes agachar na tua cara.",
+   "Aprende o teu combo depois de bloquear o slide.",
+   "Usa SSR com bloqueio quando ele não usa bem o df+1."
+  ]
+ },
+ {
+  "char": "Victor",
+  "url": "https://tekkendocs.com/t8/victor/guide",
+  "author": "Yung_P",
+  "version": "3.00.02",
+  "traps": [
+   [
+    "1",
+    "1,1"
+   ],
+   [
+    "1",
+    "1,2"
+   ],
+   [
+    "1,1",
+    "1+2"
+   ],
+   [
+    "1,2",
+    "1+2"
+   ],
+   [
+    "db+4",
+    "ws1+2"
+   ],
+   [
+    "PRF.1",
+    "ws1+2"
+   ],
+   [
+    "ws1+2",
+    "1+2"
+   ],
+   [
+    "uf+1,1",
+    "PRF.1+2"
+   ]
+  ],
+  "duck": [
+   "qcf+2 (alto; baixa e castiga se estiveres perto)",
+   "2,2,2 (o terceiro golpe é alto)",
+   "IAI.1,1+2 (alto; IAI.1,2 apanha quem agacha)"
+  ],
+  "step": [
+   [
+    "f,f,f+2",
+    "SSR",
+    "Muito fraco a SSR; os golpes em corrida perdem para SSR."
+   ],
+   [
+    "f,f,f+1+2",
+    "SSR",
+    "Baixo de -14 vulnerável a SSR."
+   ],
+   [
+    "d+2",
+    "SSR",
+    "Linear; perde a SSR salvo se ele estiver +8."
+   ],
+   [
+    "f+1+2",
+    "SSR",
+    "Perde a SSR; segue SSL na ponta da lâmina."
+   ],
+   [
+    "IAI.d+2",
+    "SSR",
+    "Hitbox grande mas fraco a SSR."
+   ],
+   [
+    "PRF.1",
+    "SSR",
+    "Baixo fraco a SSR."
+   ],
+   [
+    "ub+2",
+    "SSL",
+    "Perde limpo para SSL."
+   ]
+  ],
+  "checks": [
+   [
+    "uf+1,1",
+    "Cancelado para IAI: desafia com mid rápido; jab ou high fraco perdem."
+   ],
+   [
+    "qcf+2",
+    "Baixa cedo e castiga; se longe, ele responde com IAI.3."
+   ],
+   [
+    "2,2,2",
+    "Baixar o terceiro golpe mostra conhecimento do matchup."
+   ],
+   [
+    "f+4,1",
+    "Perto da parede; identifica e castiga; existe também f+4,2."
+   ],
+   [
+    "IAI.1,2",
+    "Castigar com i13 no 2.º golpe faz flutuar o 3.º."
+   ],
+   [
+    "1+2",
+    "Fica -9 no block; é a tua vez."
+   ],
+   [
+    "H.2+3",
+    "Heat smash baixo/mid; cuidado de costas para a parede."
+   ]
+  ],
+  "punish": [
+   "db+4",
+   "f,f,f+1+2",
+   "FC.1+2",
+   "IAI.d+1+2",
+   "uf+1,1",
+   "IAI.1,1",
+   "IAI.1,2",
+   "IAI.1,2,2",
+   "u+1+2",
+   "uf+4",
+   "b+1+4",
+   "H.2+3",
+   "PRF.1"
+  ],
+  "tips": [
+   "SSR é a melhor opção defensiva; a maioria dos golpes principais perde para ela.",
+   "Não baixes lows no neutro; só em IAI com leitura.",
+   "Aproxima-te com cuidado; ele castiga excessos com b+1+2 e db+4.",
+   "Quase todos os golpes usam armas, por isso low parry tem pouco valor."
+  ]
+ },
+ {
+  "char": "Yoshimitsu",
+  "url": "https://tekkendocs.com/t8/yoshimitsu/guide",
+  "author": "TrizzyTheRapper",
+  "version": "3.01.01",
+  "traps": [
+   [
+    "f,f,f+3",
+    "DGF.f+1+2"
+   ],
+   [
+    "3,1",
+    "DGF.f+1+2"
+   ],
+   [
+    "H.2+3",
+    "DGF.4"
+   ],
+   [
+    "KIN.f+1+2",
+    "FLE.1+2"
+   ],
+   [
+    "b+1",
+    "1+4"
+   ]
+  ],
+  "duck": [
+   "3,1 (o último golpe baixa-se)"
+  ],
+  "step": [
+   [
+    "Geral",
+    "SSL",
+    "O guia aconselha SSL quando ele não usa f+1+2 nem golpes homing."
+   ],
+   [
+    "f,f+3",
+    "SSR",
+    "Para KIN: SSR a agachar como opção depois do block."
+   ]
+  ],
+  "checks": [
+   [
+    "3~4",
+    "Se entrar em DGF, um jab castiga sempre; senão está -6."
+   ],
+   [
+    "f,f,f+3",
+    "Jab vence tudo o que não seja frame trap como DGF.f+1+2 ou DGF.2,4."
+   ],
+   [
+    "df+1",
+    "Seguido de CD.2, vai por baixo dos highs; interrompe com mid ou bloqueia e castiga com i13."
+   ],
+   [
+    "db+4",
+    "Seguido de CD.2: interrompe com mid ou castiga após bloquear."
+   ],
+   [
+    "db+3,3,4",
+    "Baixos com jail; um castigo rápido como ws4 trava o mid final."
+   ],
+   [
+    "b+1",
+    "Em CH combina com 1+4; se pressionares após o block é frame trap."
+   ],
+   [
+    "FC.df+1",
+    "Não se bloqueia: espera no chão e castiga com getup kick ou launcher."
+   ],
+   [
+    "NSS.FC.df+1,2",
+    "Espera o 2.º golpe para castigar."
+   ]
+  ],
+  "punish": [
+   "1+4",
+   "FC.df+4",
+   "NSS.FC.df+3",
+   "NSS.FC.df+1,2",
+   "KIN.d+1",
+   "KIN.2",
+   "uf+3",
+   "db+4",
+   "NSS.f+1+2"
+  ],
+  "tips": [
+   "Usa um golpe que o flash não acerte bem.",
+   "Tem golpes homing ou um agarrão à mão para travar os manji spins.",
+   "Defender em tartaruga é boa estratégia: ele tem dificuldade em abrir quem defende.",
+   "Faz SSL quando ele não usa f+1+2 nem homing."
+  ]
+ }
+]
