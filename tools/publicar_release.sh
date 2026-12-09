@@ -11,7 +11,7 @@ NOTES=${1:-}
 FILE="TekkenCompanion-$NAME.apk"
 TMP=$(mktemp -d)
 cp "$APK" "$TMP/$FILE"
-python -c "import json,sys;print(json.dumps({'versionCode':int(sys.argv[1]),'versionName':sys.argv[2],'apk':sys.argv[3],'notes':sys.argv[4]},ensure_ascii=False))" "$CODE" "$NAME" "$FILE" "$NOTES" > "$TMP/version.json"
+python -c "import json,sys;print(json.dumps({'versionCode':int(sys.argv[1]),'versionName':sys.argv[2],'apk':sys.argv[3],'notes':sys.argv[4]}))" "$CODE" "$NAME" "$FILE" "$NOTES" > "$TMP/version.json"
 cd "$TMP"
 git init -q -b dist
 git add .
