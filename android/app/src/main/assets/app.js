@@ -265,8 +265,10 @@ document.addEventListener("click", e => {
   if (movesClick(d)) return;
   const scroll = view.scrollTop;
   let keep = false;
+  if (d.fopp !== undefined && !d.tab) { state.fightOpp = d.fopp; return refreshProfile(); }
   if (d.tab) {
-    state.tab = d.tab; state.char = null; state.form = false;
+    // o ⚔️ do ecrã de um adversário filtra as lutas contra ele; os separadores de baixo mostram todas
+    state.fightOpp = d.fopp || ""; state.tab = d.tab; state.char = null; state.form = false;
     // ao abrir as lutas ou a evolução, actualiza se a base tiver mais de 2 minutos
     if ((d.tab === "progress" || d.tab === "stats") && hasBridge() && myId() && !(hist().at > Date.now() - 120000)) syncWavu();
   }

@@ -235,15 +235,19 @@ function fightsBox(){
     <button class="wide" id="ewgfbtn">Pedir ao ewgf.gg</button></details>`;
   let results = "";
   // Com um personagem escolhido, só contam as lutas feitas com ele.
-  const mine = myChar(), list = mine ? h.fights.filter(f => f.mc === mine) : h.fights;
-  if (h.fights.length && !list.length) results = `<div class="box muted">Ainda não há lutas guardadas com ${esc(mine)}. Escolhe outro personagem no separador Personagens.</div>`;
+  // Aberto a partir do ecrã de um adversário: só as lutas contra ele.
+  const mine = myChar(), vs = state.fightOpp || "";
+  const list = h.fights.filter(f => (!mine || f.mc === mine) && (!vs || f.oc === vs));
+  const scope = `${mine ? `com <b>${esc(mine)}</b>` : ""}${vs ? ` contra <b>${esc(vs)}</b>` : ""}`;
+  const clear = vs ? ` <button class="chip" data-fopp="" aria-label="Ver contra todos" title="Ver contra todos">✕ ${esc(vs)}</button>` : "";
+  if (h.fights.length && !list.length) results = `<div class="box muted">Ainda não há lutas guardadas ${scope}.${clear}</div>`;
   if (list.length) {
     const s = summary(asFights({fights:list}));
     const wins = s.last.filter(f => f.won === true).length, losses = s.last.filter(f => f.won === false).length;
     const record = g => `${g.filter(f => f.won === true).length}V ${g.filter(f => f.won === false).length}D`;
     const top = s.chars[0] && CHARS.find(c => c.name === s.chars[0][0].char);
     results = `<div class="box"><div class="big"><span class="g">${wins}V</span> <span class="b">${losses}D</span></div>
-        <div class="muted">${mine ? `Só com <b>${esc(mine)}</b> (${list.length} de ${h.fights.length} lutas) · ` : ""}últimas ${s.last.length} · actualizado em ${new Date(h.at).toLocaleString("pt-PT")}</div>
+        <div class="muted">${scope ? `Só ${scope} (${list.length} de ${h.fights.length} lutas) · ` : ""}últimas ${s.last.length} · actualizado em ${new Date(h.at).toLocaleString("pt-PT")}${clear}</div>
         ${s.last.map(f => { const known = CHARS.some(c => c.name === f.char);
           return `<${known ? `button data-mopp="${esc(f.char)}" data-mine2="${esc(f.myChar)}"` : "div"} class="tip row fightrow"><div><strong>${esc(f.opponent)}</strong>
             <div class="muted">${esc(f.myChar)} vs ${esc(f.char)} · ${shortDate(f.time)}${known ? " · ▶ matchup" : ""}</div></div>
